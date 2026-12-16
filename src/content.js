@@ -6,8 +6,8 @@ export const story = {
   intro: 'He preparado una aventura que mezcla todo lo que te gusta. Sin Chan será tu guía —lo cual seguramente sea una pésima idea— y la luna guarda tu regalo.',
   finalTitle: '¡Has llegado hasta la luna!',
   finalMessage: 'Ni villanos, ni preguntas imposibles, ni un conejo con demasiada energía han podido contigo. Gracias por hacer que cualquier aventura sea mejor cuando la vivimos juntos.',
-  gift: 'Vale por una cita sorpresa para dos',
-  giftDetail: 'Lugar secreto · Fecha a elegir juntos · Besos incluidos',
+  gift: 'Vale por una maqueta a escoger',
+  giftDetail: 'Besos incluidos',
 }
 
 export const marvelMovies = [
