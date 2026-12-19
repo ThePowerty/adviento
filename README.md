@@ -1,8 +1,26 @@
 # Rumbo a la luna
 
-Una aventura de Adviento hecha con React y Vite. Sin Chan acompaña al jugador por catorce mundos: plataformas hasta la luna, Marvel, anime, openings, memoria, entrenamiento ninja, combate de jutsus, laboratorio de Maomao, misión de Anya, Keroro, pimientos, búsqueda del tesoro, escape room y desafíos matemáticos. Cada mundo incluye instrucciones y una pantalla de celebración al completarlo.
+Una aventura de Adviento hecha con React y Vite. Tras introducir la contraseña puedes elegir cualquiera de los once mundos del menú. Cada mundo incluye instrucciones y una celebración desde la que puedes repetir la partida o volver al menú. Al completar los once mundos en la misma sesión, el menú da acceso al regalo final.
 
-El juego de openings reproduce los MP3 locales con el reproductor del navegador. Para añadirlos, guarda cada fragmento ya recortado en `src/openings/<youtubeId>.mp3`. Los identificadores y los segundos de cada corte están en `openingQuestions`, en `src/content.js`. Añade solo archivos que puedas publicar. Si falta un MP3, el juego ofrece el mismo fragmento en YouTube.
+## Biblioteca de preguntas
+
+Las preguntas están en archivos JSON dentro de `src/questions/`. Cada partida selecciona preguntas al azar sin repetirlas y mezcla las opciones de respuesta. Durante la misma sesión, jugar otra vez o abrir el mismo mundo desde el menú prioriza las preguntas ausentes de la partida anterior, manteniendo la distribución de tipos de Murdle. Solo se recuperan preguntas de la ronda anterior cuando hacen falta para completar la nueva. Los datos se incluyen en la compilación de Vite para funcionar también en GitHub Pages.
+
+| Archivo | Biblioteca | Por partida |
+| --- | ---: | ---: |
+| `marvel.json` | 62 películas | 12 |
+| `anime.json` | 450 preguntas de 30 series | 20 al azar de toda la biblioteca |
+| `openings.json` | 37 audios locales | 6 |
+| `maomao.json` | 80 enigmas | 5 |
+| `murdles.json` | 60 Murdles y 50 Murdokus | 3 Murdles y 2 Murdokus |
+
+Para ampliar una biblioteca, abre el archivo y añade un objeto con un `id` único, siguiendo el formato de los registros existentes. En Marvel, la pregunta usa `visual` y `clue`. En anime, usa `series`, `badge` y `question`. Tanto Marvel como anime usan `answer` y `options` (la respuesta correcta debe estar entre las opciones). En los openings, la respuesta correcta es `series`.
+
+El juego de openings utiliza exclusivamente los 37 archivos MP3 locales de 30 series disponibles. Para añadir otro tema, incorpora su registro a `src/questions/openings.json` y guarda el MP3 recortado a 13 segundos y 128 kbps en `src/openings/<youtubeId>.mp3`, usando los tiempos `start` y `end` del registro.
+
+Los Murdles incluyen casos de tres y cuatro sospechosos, con pistas negativas y disyunciones exclusivas. Los Murdokus mantienen el tablero de 4×4 con cuadrículas de distinta dificultad. Las pruebas verifican la deducción y la solución única de cada expediente.
+
+Los límites por partida se configuran en `src/questions/index.js`. Puedes comprobar la biblioteca con `npm run test:questions`. Después de editar las preguntas, vuelve a compilar o publicar la web para que los cambios sean visibles.
 
 ## Personalizar
 

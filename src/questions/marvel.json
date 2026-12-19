@@ -1,0 +1,982 @@
+[
+  {
+    "id": "marvel-001",
+    "visual": [
+      "🛡️",
+      "⭐",
+      "🧊"
+    ],
+    "clue": "Un héroe fuera de su tiempo",
+    "answer": "Capitán América: El primer vengador",
+    "options": [
+      "Capitán América: El primer vengador",
+      "Iron Man",
+      "Los Vengadores"
+    ]
+  },
+  {
+    "id": "marvel-002",
+    "visual": [
+      "🔨",
+      "⚡",
+      "🌈"
+    ],
+    "clue": "Un martillo que no levanta cualquiera",
+    "answer": "Thor",
+    "options": [
+      "Doctor Strange",
+      "Thor",
+      "Eternals"
+    ]
+  },
+  {
+    "id": "marvel-003",
+    "visual": [
+      "🕷️",
+      "🏙️",
+      "🎒"
+    ],
+    "clue": "Instituto por la mañana, héroe por la tarde",
+    "answer": "Spider-Man: Homecoming",
+    "options": [
+      "Spider-Man: Homecoming",
+      "Venom",
+      "Ant-Man"
+    ]
+  },
+  {
+    "id": "marvel-004",
+    "visual": [
+      "🟣",
+      "🧤",
+      "💎"
+    ],
+    "clue": "Seis piedras, un chasquido",
+    "answer": "Vengadores: Infinity War",
+    "options": [
+      "Guardianes de la Galaxia",
+      "Vengadores: Endgame",
+      "Vengadores: Infinity War"
+    ]
+  },
+  {
+    "id": "marvel-005",
+    "visual": [
+      "🐆",
+      "👑",
+      "🌍"
+    ],
+    "clue": "Un reino oculto y vibranium",
+    "answer": "Black Panther",
+    "options": [
+      "Black Panther",
+      "Black Widow",
+      "Capitana Marvel"
+    ]
+  },
+  {
+    "id": "marvel-006",
+    "visual": [
+      "🚀",
+      "🦝",
+      "🌳"
+    ],
+    "clue": "La familia más caótica de la galaxia",
+    "answer": "Guardianes de la Galaxia",
+    "options": [
+      "The Marvels",
+      "Guardianes de la Galaxia",
+      "Eternals"
+    ]
+  },
+  {
+    "id": "marvel-007",
+    "visual": [
+      "🦾",
+      "❤️",
+      "🔥"
+    ],
+    "clue": "Una armadura construida en una cueva",
+    "answer": "Iron Man",
+    "options": [
+      "Iron Man",
+      "Vengadores: La era de Ultrón",
+      "Ant-Man"
+    ]
+  },
+  {
+    "id": "marvel-008",
+    "visual": [
+      "🌀",
+      "⏳",
+      "🧙"
+    ],
+    "clue": "El tiempo también puede ser un arma",
+    "answer": "Doctor Strange",
+    "options": [
+      "Thor: Ragnarok",
+      "Doctor Strange",
+      "Eternals"
+    ]
+  },
+  {
+    "id": "marvel-009",
+    "visual": [
+      "🐜",
+      "🔬",
+      "🏢"
+    ],
+    "clue": "A veces, el héroe más pequeño causa el mayor impacto",
+    "answer": "Ant-Man",
+    "options": [
+      "Ant-Man",
+      "Spider-Man: Lejos de casa",
+      "Iron Man 3"
+    ]
+  },
+  {
+    "id": "marvel-010",
+    "visual": [
+      "⭐",
+      "✈️",
+      "🐈"
+    ],
+    "clue": "Una piloto, energía cósmica y un gato nada corriente",
+    "answer": "Capitana Marvel",
+    "options": [
+      "Black Widow",
+      "Capitana Marvel",
+      "The Marvels"
+    ]
+  },
+  {
+    "id": "marvel-011",
+    "visual": [
+      "⏳",
+      "🦸",
+      "🤞"
+    ],
+    "clue": "Lo que sea necesario para deshacer un chasquido",
+    "answer": "Vengadores: Endgame",
+    "options": [
+      "Vengadores: Endgame",
+      "Vengadores: Infinity War",
+      "Capitán América: Civil War"
+    ]
+  },
+  {
+    "id": "marvel-012",
+    "visual": [
+      "🐉",
+      "💍",
+      "🥋"
+    ],
+    "clue": "Diez anillos, una familia y una leyenda",
+    "answer": "Shang-Chi y la leyenda de los Diez Anillos",
+    "options": [
+      "Doctor Strange",
+      "Shang-Chi y la leyenda de los Diez Anillos",
+      "Black Panther: Wakanda Forever"
+    ]
+  },
+  {
+    "id": "marvel-013",
+    "visual": [
+      "🛡️",
+      "🦾",
+      "⚖️"
+    ],
+    "clue": "Steve y Tony discrepan sobre quién debe supervisar las misiones de los héroes",
+    "answer": "Capitán América: Civil War",
+    "options": [
+      "Capitán América: Civil War",
+      "Vengadores: Endgame",
+      "Capitán América: El primer vengador"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-014",
+    "visual": [
+      "🤖",
+      "🌍",
+      "💥"
+    ],
+    "clue": "La creación de Ultrón amenaza a la humanidad y los héroes luchan en Sokovia",
+    "answer": "Vengadores: La era de Ultrón",
+    "options": [
+      "Iron Man 3",
+      "Vengadores: La era de Ultrón",
+      "Los Vengadores"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-015",
+    "visual": [
+      "🔨",
+      "💀",
+      "🌋"
+    ],
+    "clue": "Hela reclama Asgard y amenaza el hogar del dios del trueno",
+    "answer": "Thor: Ragnarok",
+    "options": [
+      "Thor",
+      "Thor: Ragnarok",
+      "Doctor Strange"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-016",
+    "visual": [
+      "🐜",
+      "🐝",
+      "🔬"
+    ],
+    "clue": "Scott Lang comparte protagonismo con Hope van Dyne",
+    "answer": "Ant-Man y la Avispa",
+    "options": [
+      "Ant-Man",
+      "Ant-Man y la Avispa",
+      "Capitana Marvel"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-017",
+    "visual": [
+      "🕷️",
+      "✈️",
+      "🔮"
+    ],
+    "clue": "El viaje escolar de Peter a Europa se complica por la aparición de Mysterio",
+    "answer": "Spider-Man: Lejos de casa",
+    "options": [
+      "Spider-Man: Homecoming",
+      "Spider-Man: Lejos de casa",
+      "Venom"
+    ],
+    "source": "https://www.space.com/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-018",
+    "visual": [
+      "🕸️",
+      "🕵️",
+      "🟥"
+    ],
+    "clue": "Natasha y Yelena se enfrentan al pasado que comparten en la Habitación Roja",
+    "answer": "Black Widow",
+    "options": [
+      "Black Widow",
+      "Capitana Marvel",
+      "Black Panther"
+    ],
+    "source": "https://www.space.com/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-019",
+    "visual": [
+      "🌌",
+      "👨‍👦",
+      "🪐"
+    ],
+    "clue": "Peter Quill conoce a su padre, Ego, en una nueva aventura espacial",
+    "answer": "Guardianes de la Galaxia Vol. 2",
+    "options": [
+      "Guardianes de la Galaxia",
+      "Guardianes de la Galaxia Vol. 2",
+      "Eternals"
+    ],
+    "source": "https://www.gamesradar.com/how-to-watch-marvel-movies-in-order-mcu/"
+  },
+  {
+    "id": "marvel-020",
+    "visual": [
+      "🦾",
+      "🎄",
+      "📺"
+    ],
+    "clue": "Tony Stark investiga una serie de atentados atribuidos al Mandarín",
+    "answer": "Iron Man 3",
+    "options": [
+      "Iron Man",
+      "Iron Man 3",
+      "Vengadores: La era de Ultrón"
+    ],
+    "source": "https://www.space.com/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-021",
+    "visual": [
+      "🦾",
+      "⚡",
+      "🏎️"
+    ],
+    "clue": "Ivan Vanko ataca con látigos eléctricos durante una carrera en Mónaco.",
+    "answer": "Iron Man 2",
+    "options": [
+      "Iron Man 2",
+      "Iron Man 3",
+      "Iron Man"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-022",
+    "visual": [
+      "🔨",
+      "🌑",
+      "🌀"
+    ],
+    "clue": "Malekith busca el Éter durante una alineación de los nueve reinos.",
+    "answer": "Thor: El mundo oscuro",
+    "options": [
+      "Thor: El mundo oscuro",
+      "Thor: Ragnarok",
+      "Doctor Strange"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-023",
+    "visual": [
+      "🛡️",
+      "🦾",
+      "🛩️"
+    ],
+    "clue": "Steve Rogers descubre una conspiración dentro de S.H.I.E.L.D. y se enfrenta a su antiguo amigo.",
+    "answer": "Capitán América: El Soldado de Invierno",
+    "options": [
+      "Capitán América: El Soldado de Invierno",
+      "Capitán América: Civil War",
+      "Black Widow"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-024",
+    "visual": [
+      "🏙️",
+      "🌀",
+      "👽"
+    ],
+    "clue": "Loki abre un portal sobre Nueva York y los héroes se reúnen por primera vez.",
+    "answer": "Los Vengadores",
+    "options": [
+      "Los Vengadores",
+      "Vengadores: La era de Ultrón",
+      "Vengadores: Endgame"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-025",
+    "visual": [
+      "🟢",
+      "💉",
+      "🏙️"
+    ],
+    "clue": "Bruce Banner se enfrenta a la Abominación en Harlem.",
+    "answer": "El increíble Hulk",
+    "options": [
+      "El increíble Hulk",
+      "Thor: Ragnarok",
+      "Iron Man 2"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-026",
+    "visual": [
+      "🧙",
+      "🟥",
+      "🌌"
+    ],
+    "clue": "América Chávez atraviesa universos mientras Wanda busca a sus hijos.",
+    "answer": "Doctor Strange en el multiverso de la locura",
+    "options": [
+      "Doctor Strange en el multiverso de la locura",
+      "Doctor Strange",
+      "Spider-Man: No Way Home"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-027",
+    "visual": [
+      "🌍",
+      "☀️",
+      "🪐"
+    ],
+    "clue": "Sersi y otros seres inmortales deben decidir el destino del planeta ante el surgimiento de un Celestial.",
+    "answer": "Eternals",
+    "options": [
+      "Eternals",
+      "Guardianes de la Galaxia Vol. 2",
+      "Capitana Marvel"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-028",
+    "visual": [
+      "🐆",
+      "🌊",
+      "🪶"
+    ],
+    "clue": "Shuri se enfrenta al rey de Talokan, Namor.",
+    "answer": "Black Panther: Wakanda Forever",
+    "options": [
+      "Black Panther: Wakanda Forever",
+      "Black Panther",
+      "Eternals"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-029",
+    "visual": [
+      "🦝",
+      "🧬",
+      "🚀"
+    ],
+    "clue": "El pasado de Rocket y los experimentos del Alto Evolucionador están en el centro de la historia.",
+    "answer": "Guardianes de la Galaxia Vol. 3",
+    "options": [
+      "Guardianes de la Galaxia Vol. 3",
+      "Guardianes de la Galaxia Vol. 2",
+      "Eternals"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-030",
+    "visual": [
+      "🔨",
+      "❤️",
+      "🐐"
+    ],
+    "clue": "Jane Foster empuña Mjolnir mientras Gorr persigue a los dioses.",
+    "answer": "Thor: Love and Thunder",
+    "options": [
+      "Thor: Love and Thunder",
+      "Thor: El mundo oscuro",
+      "Thor: Ragnarok"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-031",
+    "visual": [
+      "🐜",
+      "🌀",
+      "👑"
+    ],
+    "clue": "La familia de Scott queda atrapada en el Reino Cuántico y se enfrenta a Kang.",
+    "answer": "Ant-Man y la Avispa: Quantumanía",
+    "options": [
+      "Ant-Man y la Avispa: Quantumanía",
+      "Ant-Man y la Avispa",
+      "Vengadores: Infinity War"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-032",
+    "visual": [
+      "⭐",
+      "🔄",
+      "✨"
+    ],
+    "clue": "Carol Danvers, Kamala Khan y Monica Rambeau intercambian posiciones cuando usan sus poderes.",
+    "answer": "The Marvels",
+    "options": [
+      "The Marvels",
+      "Capitana Marvel",
+      "Eternals"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-033",
+    "visual": [
+      "🕷️",
+      "🪄",
+      "🌌"
+    ],
+    "clue": "Un hechizo sale mal y reúne a tres versiones de Peter Parker.",
+    "answer": "Spider-Man: No Way Home",
+    "options": [
+      "Spider-Man: No Way Home",
+      "Spider-Man: Lejos de casa",
+      "Doctor Strange"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-034",
+    "visual": [
+      "🔴",
+      "🗡️",
+      "🟡"
+    ],
+    "clue": "Wade Wilson emprende una misión multiversal acompañado por un mutante de garras de adamantium.",
+    "answer": "Deadpool y Lobezno",
+    "options": [
+      "Deadpool y Lobezno",
+      "Deadpool 2",
+      "Logan"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-035",
+    "visual": [
+      "🧲",
+      "♟️",
+      "🏛️"
+    ],
+    "clue": "La Hermandad de Magneto amenaza una cumbre internacional en la Estatua de la Libertad.",
+    "answer": "X-Men",
+    "options": [
+      "X-Men",
+      "X-Men 2",
+      "X-Men: La decisión final"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-036",
+    "visual": [
+      "🧪",
+      "🏔️",
+      "🗡️"
+    ],
+    "clue": "William Stryker ataca la escuela y los mutantes investigan una instalación en la presa de Alkali Lake.",
+    "answer": "X-Men 2",
+    "options": [
+      "X-Men 2",
+      "X-Men: Primera generación",
+      "X-Men"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-037",
+    "visual": [
+      "💉",
+      "🔥",
+      "🧲"
+    ],
+    "clue": "Una cura para los mutantes provoca un conflicto mientras Jean manifiesta el poder del Fénix.",
+    "answer": "X-Men: La decisión final",
+    "options": [
+      "X-Men: La decisión final",
+      "X-Men 2",
+      "X-Men: Días del futuro pasado"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-038",
+    "visual": [
+      "🧲",
+      "🤝",
+      "🚢"
+    ],
+    "clue": "Charles y Erik forman un equipo joven durante la crisis de los misiles de Cuba.",
+    "answer": "X-Men: Primera generación",
+    "options": [
+      "X-Men: Primera generación",
+      "X-Men: Apocalipsis",
+      "X-Men"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-039",
+    "visual": [
+      "🤖",
+      "⏳",
+      "🗡️"
+    ],
+    "clue": "Lobezno viaja mentalmente a 1973 para evitar un futuro dominado por Centinelas.",
+    "answer": "X-Men: Días del futuro pasado",
+    "options": [
+      "X-Men: Días del futuro pasado",
+      "X-Men: La decisión final",
+      "X-Men: Primera generación"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-040",
+    "visual": [
+      "🟣",
+      "🏺",
+      "⚡"
+    ],
+    "clue": "En Sabah Nur despierta y reúne a cuatro jinetes para transformar el mundo.",
+    "answer": "X-Men: Apocalipsis",
+    "options": [
+      "X-Men: Apocalipsis",
+      "X-Men: Fénix Oscura",
+      "X-Men: Primera generación"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-041",
+    "visual": [
+      "🔥",
+      "🚀",
+      "🧠"
+    ],
+    "clue": "Jean Grey absorbe una fuerza cósmica durante un rescate espacial.",
+    "answer": "X-Men: Fénix Oscura",
+    "options": [
+      "X-Men: Fénix Oscura",
+      "X-Men: Apocalipsis",
+      "X-Men 2"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-042",
+    "visual": [
+      "🗡️",
+      "🧬",
+      "🎖️"
+    ],
+    "clue": "Logan y Victor Creed comparten un pasado militar y un programa secreto cambia el esqueleto de Logan.",
+    "answer": "X-Men Orígenes: Lobezno",
+    "options": [
+      "X-Men Orígenes: Lobezno",
+      "Lobezno inmortal",
+      "Logan"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-043",
+    "visual": [
+      "🇯🇵",
+      "🗡️",
+      "🤖"
+    ],
+    "clue": "Logan visita Japón y se enfrenta al Samurái de Plata.",
+    "answer": "Lobezno inmortal",
+    "options": [
+      "Lobezno inmortal",
+      "Logan",
+      "X-Men Orígenes: Lobezno"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-044",
+    "visual": [
+      "🛻",
+      "🧒",
+      "🗡️"
+    ],
+    "clue": "Un Lobezno envejecido y Charles Xavier protegen a Laura, una niña con garras.",
+    "answer": "Logan",
+    "options": [
+      "Logan",
+      "Lobezno inmortal",
+      "Deadpool y Lobezno"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-045",
+    "visual": [
+      "🔴",
+      "💉",
+      "🍕"
+    ],
+    "clue": "Wade se somete a un experimento, busca a Ajax y quiere recuperar la vida junto a Vanessa.",
+    "answer": "Deadpool",
+    "options": [
+      "Deadpool",
+      "Deadpool 2",
+      "Deadpool y Lobezno"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-046",
+    "visual": [
+      "🔴",
+      "🕰️",
+      "💪"
+    ],
+    "clue": "Cable viaja desde el futuro y Wade intenta proteger a Russell con ayuda de X-Force.",
+    "answer": "Deadpool 2",
+    "options": [
+      "Deadpool 2",
+      "Deadpool",
+      "X-Men: Días del futuro pasado"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-047",
+    "visual": [
+      "🏥",
+      "🐻",
+      "🌙"
+    ],
+    "clue": "Un grupo de adolescentes mutantes queda encerrado en una instalación vigilada por la doctora Reyes.",
+    "answer": "Los nuevos mutantes",
+    "options": [
+      "Los nuevos mutantes",
+      "X-Men: Primera generación",
+      "X-Men: Apocalipsis"
+    ],
+    "source": "https://www.space.com/x-men-movies-in-order"
+  },
+  {
+    "id": "marvel-048",
+    "visual": [
+      "🟥",
+      "🌎",
+      "⭐"
+    ],
+    "clue": "Sam Wilson investiga un incidente internacional que implica al presidente Thaddeus Ross.",
+    "answer": "Capitán América: Brave New World",
+    "options": [
+      "Capitán América: Brave New World",
+      "Capitán América: Civil War",
+      "Capitán América: El Soldado de Invierno"
+    ],
+    "source": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order"
+  },
+  {
+    "id": "marvel-049",
+    "visual": [
+      "🕶️",
+      "🧪",
+      "🌊"
+    ],
+    "clue": "David Banner realiza experimentos en secreto y su hijo Bruce debe enfrentarse a las consecuencias de su herencia.",
+    "answer": "Hulk",
+    "options": [
+      "Hulk",
+      "El increíble Hulk",
+      "Iron Man"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hulk_%28film%29"
+  },
+  {
+    "id": "marvel-050",
+    "visual": [
+      "🕷️",
+      "🎃",
+      "🏙️"
+    ],
+    "clue": "Peter Parker recibe sus poderes y combate al Duende Verde de Norman Osborn.",
+    "answer": "Spider-Man",
+    "options": [
+      "Spider-Man",
+      "Spider-Man 2",
+      "The Amazing Spider-Man"
+    ],
+    "source": "https://www.sonypictures.com/movies/spiderman"
+  },
+  {
+    "id": "marvel-051",
+    "visual": [
+      "🕷️",
+      "🐙",
+      "🚆"
+    ],
+    "clue": "Un accidente convierte a Otto Octavius en un villano con cuatro brazos mecánicos.",
+    "answer": "Spider-Man 2",
+    "options": [
+      "Spider-Man 2",
+      "Spider-Man 3",
+      "Spider-Man: No Way Home"
+    ],
+    "source": "https://www.sonypictures.com.au/movies/rediscover-spider-man"
+  },
+  {
+    "id": "marvel-052",
+    "visual": [
+      "🕷️",
+      "⚫",
+      "🏖️"
+    ],
+    "clue": "Peter adquiere un traje negro y Harry Osborn y el Hombre de Arena complican su vida.",
+    "answer": "Spider-Man 3",
+    "options": [
+      "Spider-Man 3",
+      "Venom",
+      "Spider-Man 2"
+    ],
+    "source": "https://www.sonypictures.com/movies/spiderman3"
+  },
+  {
+    "id": "marvel-053",
+    "visual": [
+      "🕷️",
+      "🦎",
+      "🧪"
+    ],
+    "clue": "Peter investiga a Curt Connors, quien se transforma en el Lagarto.",
+    "answer": "The Amazing Spider-Man",
+    "options": [
+      "The Amazing Spider-Man",
+      "Spider-Man",
+      "The Amazing Spider-Man 2"
+    ],
+    "source": "https://www.sonypictures.com/movies/theamazingspiderman"
+  },
+  {
+    "id": "marvel-054",
+    "visual": [
+      "🕷️",
+      "⚡",
+      "🕰️"
+    ],
+    "clue": "Electro amenaza Nueva York y Gwen Stacy acompaña a Peter en su lucha.",
+    "answer": "The Amazing Spider-Man 2",
+    "options": [
+      "The Amazing Spider-Man 2",
+      "The Amazing Spider-Man",
+      "Spider-Man: Homecoming"
+    ],
+    "source": "https://www.sonypictures.com.au/movies/rediscover-spider-man"
+  },
+  {
+    "id": "marvel-055",
+    "visual": [
+      "🕷️",
+      "🎨",
+      "🎧"
+    ],
+    "clue": "Miles Morales descubre sus poderes y conoce a otras personas arácnidas de distintas dimensiones.",
+    "answer": "Spider-Man: Un nuevo universo",
+    "options": [
+      "Spider-Man: Un nuevo universo",
+      "Spider-Man: Cruzando el multiverso",
+      "Spider-Man: No Way Home"
+    ],
+    "source": "https://www.sonypictures.com/movies/spidermanintothespiderverse"
+  },
+  {
+    "id": "marvel-056",
+    "visual": [
+      "🕷️",
+      "🌌",
+      "⬛"
+    ],
+    "clue": "Miles conoce la Sociedad Araña de Miguel O'Hara mientras la Mancha gana poder.",
+    "answer": "Spider-Man: Cruzando el multiverso",
+    "options": [
+      "Spider-Man: Cruzando el multiverso",
+      "Spider-Man: Un nuevo universo",
+      "Doctor Strange en el multiverso de la locura"
+    ],
+    "source": "https://www.sonypictures.com/movies/spidermanacrossthespiderverse"
+  },
+  {
+    "id": "marvel-057",
+    "visual": [
+      "⚫",
+      "📰",
+      "🚀"
+    ],
+    "clue": "El periodista Eddie Brock se une a un simbionte tras investigar la Fundación Vida.",
+    "answer": "Venom",
+    "options": [
+      "Venom",
+      "Venom: Habrá matanza",
+      "Spider-Man 3"
+    ],
+    "source": "https://www.sonypictures.com/movies/venom"
+  },
+  {
+    "id": "marvel-058",
+    "visual": [
+      "⚫",
+      "🔴",
+      "⛪"
+    ],
+    "clue": "Eddie y su simbionte se enfrentan al peligroso Carnage de Cletus Kasady.",
+    "answer": "Venom: Habrá matanza",
+    "options": [
+      "Venom: Habrá matanza",
+      "Venom",
+      "Venom: El último baile"
+    ],
+    "source": "https://www.sonypictures.com/movies/venomlettherebecarnage"
+  },
+  {
+    "id": "marvel-059",
+    "visual": [
+      "⚫",
+      "🛸",
+      "🏃"
+    ],
+    "clue": "Eddie y Venom huyen de fuerzas humanas y alienígenas mientras se aproxima su despedida.",
+    "answer": "Venom: El último baile",
+    "options": [
+      "Venom: El último baile",
+      "Venom: Habrá matanza",
+      "Venom"
+    ],
+    "source": "https://www.sonypictures.com/movies/venomthelastdance"
+  },
+  {
+    "id": "marvel-060",
+    "visual": [
+      "🔥",
+      "🪨",
+      "🧬"
+    ],
+    "clue": "Cuatro científicos adquieren poderes después de una exposición a radiación cósmica y se enfrentan a Victor von Doom.",
+    "answer": "Los 4 fantásticos",
+    "options": [
+      "Los 4 fantásticos",
+      "Los 4 fantásticos y Silver Surfer",
+      "Los 4 fantásticos (2015)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29"
+  },
+  {
+    "id": "marvel-061",
+    "visual": [
+      "🏄",
+      "🌌",
+      "💍"
+    ],
+    "clue": "La llegada de un mensajero plateado amenaza la Tierra en vísperas de una boda.",
+    "answer": "Los 4 fantásticos y Silver Surfer",
+    "options": [
+      "Los 4 fantásticos y Silver Surfer",
+      "Los 4 fantásticos",
+      "Guardianes de la Galaxia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fantastic_Four%3A_Rise_of_the_Silver_Surfer"
+  },
+  {
+    "id": "marvel-062",
+    "visual": [
+      "🧪",
+      "🌍",
+      "🔥"
+    ],
+    "clue": "Un grupo de jóvenes científicos viaja a otra dimensión durante un experimento de teletransporte.",
+    "answer": "Los 4 fantásticos (2015)",
+    "options": [
+      "Los 4 fantásticos (2015)",
+      "Los 4 fantásticos",
+      "Los 4 fantásticos y Silver Surfer"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fantastic_Four_in_film"
+  }
+]

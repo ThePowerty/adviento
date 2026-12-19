@@ -1,0 +1,5830 @@
+[
+  {
+    "id": "anime-001",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Cómo se llama el capitán de los Piratas del Sombrero de Paja?",
+    "answer": "Monkey D. Luffy",
+    "options": [
+      "Roronoa Zoro",
+      "Monkey D. Luffy",
+      "Gol D. Roger"
+    ]
+  },
+  {
+    "id": "anime-002",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué tiene de especial Asta en un mundo dominado por la magia?",
+    "answer": "No tiene poder mágico",
+    "options": [
+      "Es de la realeza",
+      "No tiene poder mágico",
+      "Puede detener el tiempo"
+    ]
+  },
+  {
+    "id": "anime-003",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Cuál es la gran especialidad de Maomao?",
+    "answer": "Medicinas y venenos",
+    "options": [
+      "Caligrafía",
+      "Artes marciales",
+      "Medicinas y venenos"
+    ]
+  },
+  {
+    "id": "anime-004",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Quién es el primer maestro del Equipo 7?",
+    "answer": "Kakashi Hatake",
+    "options": [
+      "Iruka Umino",
+      "Jiraiya",
+      "Kakashi Hatake"
+    ]
+  },
+  {
+    "id": "anime-005",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿De qué planeta procede el pelotón de Keroro?",
+    "answer": "Kerón",
+    "options": [
+      "Namek",
+      "Kerón",
+      "Tamaran"
+    ]
+  },
+  {
+    "id": "anime-006",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué poder tiene Anya?",
+    "answer": "Leer la mente",
+    "options": [
+      "Ver el futuro",
+      "Leer la mente",
+      "Ser invisible"
+    ]
+  },
+  {
+    "id": "anime-007",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Cómo se llama el sistema de energía de la serie?",
+    "answer": "Nen",
+    "options": [
+      "Nen",
+      "Ki",
+      "Chakra"
+    ]
+  },
+  {
+    "id": "anime-008",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Cómo se llama la hermana de Tanjiro?",
+    "answer": "Nezuko",
+    "options": [
+      "Shinobu",
+      "Mitsuri",
+      "Nezuko"
+    ]
+  },
+  {
+    "id": "anime-009",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Qué usa Mash para superar la falta de magia?",
+    "answer": "Una fuerza física absurda",
+    "options": [
+      "Artefactos mágicos",
+      "Una fuerza física absurda",
+      "Pociones secretas"
+    ]
+  },
+  {
+    "id": "anime-010",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Cómo se llama el don heredado por Deku?",
+    "answer": "One For All",
+    "options": [
+      "One For All",
+      "All For One",
+      "Explosion"
+    ]
+  },
+  {
+    "id": "anime-011",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué nombre recibe el protagonista tras reencarnarse?",
+    "answer": "Rimuru Tempest",
+    "options": [
+      "Veldora Tempest",
+      "Rimuru Tempest",
+      "Benimaru"
+    ]
+  },
+  {
+    "id": "anime-012",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué mar legendario sueña con encontrar Sanji?",
+    "answer": "All Blue",
+    "options": [
+      "Grand Blue",
+      "All Blue",
+      "East Blue"
+    ]
+  },
+  {
+    "id": "anime-013",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿A qué orden de caballeros mágicos se une Asta?",
+    "answer": "Toros Negros",
+    "options": [
+      "Amanecer Dorado",
+      "Toros Negros",
+      "Rosas Azules"
+    ]
+  },
+  {
+    "id": "anime-014",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué alto funcionario de la corte recurre a menudo al talento de Maomao?",
+    "answer": "Jinshi",
+    "options": [
+      "Gaoshun",
+      "Lihaku",
+      "Jinshi"
+    ]
+  },
+  {
+    "id": "anime-015",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué aldea representa la hoja del protector frontal de Naruto?",
+    "answer": "Konoha",
+    "options": [
+      "Suna",
+      "Konoha",
+      "Kiri"
+    ]
+  },
+  {
+    "id": "anime-016",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Con qué familia terrestre termina viviendo Keroro?",
+    "answer": "La familia Hinata",
+    "options": [
+      "La familia Nohara",
+      "La familia Hinata",
+      "La familia Forger"
+    ]
+  },
+  {
+    "id": "anime-017",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué identidad secreta oculta Yor Forger?",
+    "answer": "Es una asesina",
+    "options": [
+      "Es una espía",
+      "Es una asesina",
+      "Es una telépata"
+    ]
+  },
+  {
+    "id": "anime-018",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Cómo se llama el mejor amigo de Gon?",
+    "answer": "Killua Zoldyck",
+    "options": [
+      "Kurapika",
+      "Leorio Paradinight",
+      "Killua Zoldyck"
+    ]
+  },
+  {
+    "id": "anime-019",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué respiración aprende primero Tanjiro?",
+    "answer": "Respiración del Agua",
+    "options": [
+      "Respiración del Agua",
+      "Respiración del Trueno",
+      "Respiración del Viento"
+    ]
+  },
+  {
+    "id": "anime-020",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Cuál es el dulce favorito de Mash Burnedead?",
+    "answer": "Los profiteroles",
+    "options": [
+      "Los dorayakis",
+      "Los profiteroles",
+      "Los taiyakis"
+    ]
+  },
+  {
+    "id": "anime-021",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué héroe era conocido como el Símbolo de la Paz?",
+    "answer": "All Might",
+    "options": [
+      "Endeavor",
+      "Hawks",
+      "All Might"
+    ]
+  },
+  {
+    "id": "anime-022",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Cómo se llama el dragón que se hace amigo de Rimuru?",
+    "answer": "Veldora",
+    "options": [
+      "Veldora",
+      "Diablo",
+      "Gabiru"
+    ]
+  },
+  {
+    "id": "anime-023",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Quién se encarga principalmente de la navegación en el barco de los Sombrero de Paja?",
+    "answer": "Nami",
+    "options": [
+      "Nami",
+      "Robin",
+      "Usopp"
+    ],
+    "source": "https://www.crunchyroll.com/id/news/guides/2023/9/2/the-history-of-one-pieces-best-pirates-a-straw-hat-crew-character-guide"
+  },
+  {
+    "id": "anime-024",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Cuántas hojas tiene el trébol del grimorio de Asta?",
+    "answer": "Cinco",
+    "options": [
+      "Tres",
+      "Cuatro",
+      "Cinco"
+    ],
+    "source": "https://www.viz.com/black-clover"
+  },
+  {
+    "id": "anime-025",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué tarea desempeña Maomao para comprobar la comida del palacio?",
+    "answer": "Catadora de alimentos",
+    "options": [
+      "Catadora de alimentos",
+      "Guardia imperial",
+      "Costurera"
+    ],
+    "source": "https://www.ntv.co.jp/english/pc/2023/10/The-Apothecary-Diaries.html"
+  },
+  {
+    "id": "anime-026",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué cargo sueña con ocupar Naruto al comienzo de la serie?",
+    "answer": "Hokage",
+    "options": [
+      "Kazekage",
+      "Hokage",
+      "Raikage"
+    ],
+    "source": "https://cpg.viz.com/brands/naruto"
+  },
+  {
+    "id": "anime-027",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Cuál es uno de los pasatiempos favoritos de Keroro?",
+    "answer": "Montar maquetas de Gundam",
+    "options": [
+      "Montar maquetas de Gundam",
+      "Coleccionar mapas piratas",
+      "Criar dragones"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-028",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué nombre en clave utiliza Loid Forger como espía?",
+    "answer": "Twilight",
+    "options": [
+      "Daybreak",
+      "Twilight",
+      "Nightfall"
+    ],
+    "source": "https://www.viz.com/blog/posts/a-family-full-of-secrets"
+  },
+  {
+    "id": "anime-029",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿De qué clan procede Kurapika?",
+    "answer": "Kurta",
+    "options": [
+      "Kurta",
+      "Zoldyck",
+      "Uchiha"
+    ],
+    "source": "https://www.viz.com/blog/posts/welcome-to-hunter-x-hunter"
+  },
+  {
+    "id": "anime-030",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué cazador lleva una máscara de jabalí?",
+    "answer": "Inosuke Hashibira",
+    "options": [
+      "Zenitsu Agatsuma",
+      "Inosuke Hashibira",
+      "Giyu Tomioka"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-031",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿En qué academia estudia Mash para intentar ser un Visionario Divino?",
+    "answer": "Easton",
+    "options": [
+      "Easton",
+      "U.A.",
+      "Eden"
+    ],
+    "source": "https://www.crunchyroll.com/watch/GK9U3EPG4/mash-burnedead-and-the-mysterious-maze"
+  },
+  {
+    "id": "anime-032",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿En qué instituto se forma Izuku Midoriya como héroe?",
+    "answer": "U.A.",
+    "options": [
+      "Shiketsu",
+      "U.A.",
+      "Easton"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/10/4/my-hero-academia-final-season-where-to-watch-trailers"
+  },
+  {
+    "id": "anime-033",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué tipo de dragón es Veldora?",
+    "answer": "Dragón de la Tormenta",
+    "options": [
+      "Dragón de Fuego",
+      "Dragón de Hielo",
+      "Dragón de la Tormenta"
+    ],
+    "source": "https://www.crunchyroll.com/news/features/2018/12/21/true-blue-goo-rimurus-power-fantasy-is-just-being-kind"
+  },
+  {
+    "id": "anime-034",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Quién es el médico de los Sombrero de Paja?",
+    "answer": "Tony Tony Chopper",
+    "options": [
+      "Tony Tony Chopper",
+      "Franky",
+      "Brook"
+    ],
+    "source": "https://www.bandainamcoent.com/news/one-piece-odyssey-straw-hat-crew"
+  },
+  {
+    "id": "anime-035",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué miembro de la tripulación se especializa en arqueología?",
+    "answer": "Nico Robin",
+    "options": [
+      "Nico Robin",
+      "Nami",
+      "Vivi"
+    ],
+    "source": "https://www.bandainamcoent.com/news/one-piece-odyssey-straw-hat-crew"
+  },
+  {
+    "id": "anime-036",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué carpintero es un cíborg?",
+    "answer": "Franky",
+    "options": [
+      "Franky",
+      "Usopp",
+      "Jinbe"
+    ],
+    "source": "https://www.bandainamcoent.com/news/one-piece-odyssey-straw-hat-crew"
+  },
+  {
+    "id": "anime-037",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué músico de la tripulación es un esqueleto viviente?",
+    "answer": "Brook",
+    "options": [
+      "Brook",
+      "Sanji",
+      "Zoro"
+    ],
+    "source": "https://www.bandainamcoent.com/news/one-piece-odyssey-straw-hat-crew"
+  },
+  {
+    "id": "anime-038",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Cómo se llama el barco que sucede al Going Merry?",
+    "answer": "Thousand Sunny",
+    "options": [
+      "Thousand Sunny",
+      "Red Force",
+      "Moby Dick"
+    ],
+    "source": "https://www.bandainamcoent.com/news/one-piece-odyssey-straw-hat-crew"
+  },
+  {
+    "id": "anime-039",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Quién ocupa el puesto de timonel de los Sombrero de Paja?",
+    "answer": "Jinbe",
+    "options": [
+      "Jinbe",
+      "Chopper",
+      "Usopp"
+    ],
+    "source": "https://www.bandainamcoent.com/news/one-piece-odyssey-straw-hat-crew"
+  },
+  {
+    "id": "anime-040",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué miembro combate habitualmente con tres espadas?",
+    "answer": "Roronoa Zoro",
+    "options": [
+      "Roronoa Zoro",
+      "Sanji",
+      "Brook"
+    ],
+    "source": "https://www.bandainamcoent.com/news/one-piece-odyssey-straw-hat-crew"
+  },
+  {
+    "id": "anime-041",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Quién dirige los Toros Negros cuando Asta entra en la orden?",
+    "answer": "Yami Sukehiro",
+    "options": [
+      "Yami Sukehiro",
+      "William Vangeance",
+      "Fuegoleon Vermillion"
+    ],
+    "source": "https://bclover.jp/season1/character/"
+  },
+  {
+    "id": "anime-042",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué tipo de magia utiliza Noelle Silva?",
+    "answer": "Agua",
+    "options": [
+      "Agua",
+      "Fuego",
+      "Tierra"
+    ],
+    "source": "https://bclover.jp/season1/character/"
+  },
+  {
+    "id": "anime-043",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Cuál es la especialidad mágica de Finral?",
+    "answer": "Magia espacial",
+    "options": [
+      "Magia espacial",
+      "Magia de fuego",
+      "Magia de hielo"
+    ],
+    "source": "https://bclover.jp/season1/character/"
+  },
+  {
+    "id": "anime-044",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Quién utiliza magia de hilos en los Toros Negros?",
+    "answer": "Vanessa Enoteca",
+    "options": [
+      "Vanessa Enoteca",
+      "Noelle Silva",
+      "Mimosa Vermillion"
+    ],
+    "source": "https://bclover.jp/season1/character/"
+  },
+  {
+    "id": "anime-045",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué compañero de Asta se especializa en magia de relámpagos?",
+    "answer": "Luck Voltia",
+    "options": [
+      "Luck Voltia",
+      "Magna Swing",
+      "Gauche Adlai"
+    ],
+    "source": "https://bclover.jp/season1/character/"
+  },
+  {
+    "id": "anime-046",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué compañero de Asta se caracteriza por emplear magia de fuego y llevar gafas de sol?",
+    "answer": "Magna Swing",
+    "options": [
+      "Magna Swing",
+      "Finral Roulacase",
+      "Luck Voltia"
+    ],
+    "source": "https://bclover.jp/season1/character/"
+  },
+  {
+    "id": "anime-047",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Quién es el capitán del Amanecer Dorado al principio de la serie?",
+    "answer": "William Vangeance",
+    "options": [
+      "William Vangeance",
+      "Yami Sukehiro",
+      "Jack el Destripador"
+    ],
+    "source": "https://bclover.jp/season1/character/"
+  },
+  {
+    "id": "anime-048",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Cómo se llama la consorte a la que Maomao sirve como catadora en el Pabellón de Jade?",
+    "answer": "Gyokuyou",
+    "options": [
+      "Gyokuyou",
+      "Lishu",
+      "Ah-Duo"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters"
+  },
+  {
+    "id": "anime-049",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Cómo se llama el padre adoptivo de Maomao?",
+    "answer": "Luomen",
+    "options": [
+      "Luomen",
+      "Jinshi",
+      "Lihaku"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters"
+  },
+  {
+    "id": "anime-050",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Quién acompaña y asiste a Jinshi habitualmente?",
+    "answer": "Gaoshun",
+    "options": [
+      "Gaoshun",
+      "Lakan",
+      "Basen"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters"
+  },
+  {
+    "id": "anime-051",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué joven sirvienta se hace amiga de Maomao y comparte noticias del palacio?",
+    "answer": "Xiaolan",
+    "options": [
+      "Xiaolan",
+      "Hongniang",
+      "Suirei"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters"
+  },
+  {
+    "id": "anime-052",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué consorte ocupa el Pabellón de Cristal?",
+    "answer": "Lihua",
+    "options": [
+      "Lihua",
+      "Gyokuyou",
+      "Lishu"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters"
+  },
+  {
+    "id": "anime-053",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué militar estratega está relacionado con el pasado familiar de Maomao?",
+    "answer": "Lakan",
+    "options": [
+      "Lakan",
+      "Lihaku",
+      "Gaoshun"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters"
+  },
+  {
+    "id": "anime-054",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Quién dirige a las damas de compañía de Gyokuyou en el Pabellón de Jade?",
+    "answer": "Hongniang",
+    "options": [
+      "Hongniang",
+      "Xiaolan",
+      "Lihua"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/6/4/the-apothecary-diaries-characters"
+  },
+  {
+    "id": "anime-055",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Cómo se llama el rival y compañero de Naruto que pertenece al clan Uchiha?",
+    "answer": "Sasuke",
+    "options": [
+      "Sasuke",
+      "Shikamaru",
+      "Neji"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-056",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué bestia con cola está sellada en Naruto al nacer?",
+    "answer": "Kurama",
+    "options": [
+      "Kurama",
+      "Shukaku",
+      "Gyuki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-057",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué técnica crea muchas copias físicas del protagonista?",
+    "answer": "Clones de sombra",
+    "options": [
+      "Clones de sombra",
+      "Chidori",
+      "Amaterasu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-058",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Quién es el maestro de Rock Lee?",
+    "answer": "Might Guy",
+    "options": [
+      "Might Guy",
+      "Asuma",
+      "Kakashi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-059",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué joven de la Arena controla la arena con su chakra?",
+    "answer": "Gaara",
+    "options": [
+      "Gaara",
+      "Kankuro",
+      "Temari"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-060",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Cuál es la especialidad de Shikamaru Nara?",
+    "answer": "Manipular sombras",
+    "options": [
+      "Manipular sombras",
+      "Controlar insectos",
+      "Magia de agua"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-061",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué organización criminal viste mantos negros con nubes rojas?",
+    "answer": "Akatsuki",
+    "options": [
+      "Akatsuki",
+      "ANBU",
+      "Los Sannin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-062",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué joven humano entabla amistad con Keroro y le gustan los fenómenos paranormales?",
+    "answer": "Fuyuki Hinata",
+    "options": [
+      "Fuyuki Hinata",
+      "Koyuki Azumaya",
+      "Mutsumi Saburo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-063",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Quién es la hermana mayor de Fuyuki?",
+    "answer": "Natsumi Hinata",
+    "options": [
+      "Natsumi Hinata",
+      "Momoka Nishizawa",
+      "Aki Hinata"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-064",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué miembro rojo del pelotón se especializa en combate militar?",
+    "answer": "Giroro",
+    "options": [
+      "Giroro",
+      "Tamama",
+      "Dororo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-065",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué miembro del pelotón destaca por sus inventos y tecnología?",
+    "answer": "Kururu",
+    "options": [
+      "Kururu",
+      "Giroro",
+      "Keroro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-066",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué soldado del pelotón practica técnicas ninja?",
+    "answer": "Dororo",
+    "options": [
+      "Dororo",
+      "Kururu",
+      "Tamama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-067",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué joven humana siente afecto por Fuyuki y convive con Tamama?",
+    "answer": "Momoka Nishizawa",
+    "options": [
+      "Momoka Nishizawa",
+      "Natsumi Hinata",
+      "Koyuki Azumaya"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-068",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Quién es la madre de Fuyuki y Natsumi?",
+    "answer": "Aki Hinata",
+    "options": [
+      "Aki Hinata",
+      "Momoka Nishizawa",
+      "Koyuki Azumaya"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sgt._Frog"
+  },
+  {
+    "id": "anime-069",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Cómo se llama el perro de la familia Forger?",
+    "answer": "Bond",
+    "options": [
+      "Bond",
+      "Franky",
+      "Max"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-070",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué habilidad especial tiene Bond?",
+    "answer": "Ver el futuro",
+    "options": [
+      "Ver el futuro",
+      "Leer la mente",
+      "Teletransportarse"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-071",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿En qué colegio estudia Anya?",
+    "answer": "Academia Eden",
+    "options": [
+      "Academia Eden",
+      "Academia Easton",
+      "Academia U.A."
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-072",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Cómo se llama el hijo de Donovan Desmond que estudia con Anya?",
+    "answer": "Damian",
+    "options": [
+      "Damian",
+      "Yuri",
+      "Emile"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-073",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Quién es la mejor amiga de Anya en el colegio?",
+    "answer": "Becky Blackbell",
+    "options": [
+      "Becky Blackbell",
+      "Fiona Frost",
+      "Sylvia Sherwood"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-074",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué hermano de Yor trabaja para el Servicio de Seguridad Estatal?",
+    "answer": "Yuri Briar",
+    "options": [
+      "Yuri Briar",
+      "Franky Franklin",
+      "Henry Henderson"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-075",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Cómo se llama la misión para la que Loid forma su familia de tapadera?",
+    "answer": "Operación Strix",
+    "options": [
+      "Operación Strix",
+      "Operación Eden",
+      "Operación Twilight"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-076",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Cómo se llama el padre de Gon?",
+    "answer": "Ging Freecss",
+    "options": [
+      "Ging Freecss",
+      "Silva Zoldyck",
+      "Isaac Netero"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-077",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Qué personaje quiere convertirse en médico?",
+    "answer": "Leorio",
+    "options": [
+      "Leorio",
+      "Hisoka",
+      "Kurapika"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-078",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Qué familia es conocida por su profesión de asesinos?",
+    "answer": "Zoldyck",
+    "options": [
+      "Zoldyck",
+      "Kurta",
+      "Freecss"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-079",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Qué competidor usa cartas y una técnica llamada Bungee Gum?",
+    "answer": "Hisoka",
+    "options": [
+      "Hisoka",
+      "Illumi",
+      "Knuckle"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-080",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Quién presidió la Asociación de Cazadores durante el Examen de la serie de 2011?",
+    "answer": "Isaac Netero",
+    "options": [
+      "Isaac Netero",
+      "Ging Freecss",
+      "Morel"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-081",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Cómo se llama la cazadora que entrena a Gon y Killua en Greed Island?",
+    "answer": "Biscuit Krueger",
+    "options": [
+      "Biscuit Krueger",
+      "Machí",
+      "Shizuku"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-082",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Cuál es el nombre del rey de las hormigas quimera?",
+    "answer": "Meruem",
+    "options": [
+      "Meruem",
+      "Neferpitou",
+      "Shaiapouf"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-083",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué respiración utiliza Zenitsu Agatsuma?",
+    "answer": "Respiración del Trueno",
+    "options": [
+      "Respiración del Trueno",
+      "Respiración del Agua",
+      "Respiración de la Niebla"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-084",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Cómo se llama el Pilar de la Llama del arco del Tren Infinito?",
+    "answer": "Kyojuro Rengoku",
+    "options": [
+      "Kyojuro Rengoku",
+      "Tengen Uzui",
+      "Giyu Tomioka"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-085",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué Pilar utiliza venenos y la Respiración del Insecto?",
+    "answer": "Shinobu Kocho",
+    "options": [
+      "Shinobu Kocho",
+      "Mitsuri Kanroji",
+      "Muichiro Tokito"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-086",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Quién es el Pilar del Sonido durante el arco del Distrito del Entretenimiento?",
+    "answer": "Tengen Uzui",
+    "options": [
+      "Tengen Uzui",
+      "Obanai Iguro",
+      "Sanemi Shinazugawa"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-087",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué Pilar de la Respiración de la Roca lleva habitualmente un rosario?",
+    "answer": "Gyomei Himejima",
+    "options": [
+      "Gyomei Himejima",
+      "Giyu Tomioka",
+      "Kyojuro Rengoku"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-088",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Cómo se llama el protagonista que lleva unos pendientes hanafuda?",
+    "answer": "Tanjiro Kamado",
+    "options": [
+      "Tanjiro Kamado",
+      "Zenitsu Agatsuma",
+      "Genya Shinazugawa"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-089",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué personaje es el progenitor de los demonios contra los que lucha el cuerpo de cazadores?",
+    "answer": "Muzan Kibutsuji",
+    "options": [
+      "Muzan Kibutsuji",
+      "Akaza",
+      "Doma"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-090",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Cómo se llama el padre adoptivo de Mash?",
+    "answer": "Regro Burnedead",
+    "options": [
+      "Regro Burnedead",
+      "Wahlberg Baigan",
+      "Rayne Ames"
+    ],
+    "source": "https://mashleanime.com/1st/character/"
+  },
+  {
+    "id": "anime-091",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Quién es el compañero de habitación de Mash en Easton?",
+    "answer": "Finn Ames",
+    "options": [
+      "Finn Ames",
+      "Dot Barrett",
+      "Lance Crown"
+    ],
+    "source": "https://mashleanime.com/1st/character/"
+  },
+  {
+    "id": "anime-092",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Qué estudiante utiliza magia de gravedad y tiene una hermana llamada Anna?",
+    "answer": "Lance Crown",
+    "options": [
+      "Lance Crown",
+      "Finn Ames",
+      "Dot Barrett"
+    ],
+    "source": "https://mashleanime.com/1st/character/"
+  },
+  {
+    "id": "anime-093",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Qué estudiante pelirrojo utiliza magia explosiva?",
+    "answer": "Dot Barrett",
+    "options": [
+      "Dot Barrett",
+      "Lance Crown",
+      "Finn Ames"
+    ],
+    "source": "https://mashleanime.com/1st/character/"
+  },
+  {
+    "id": "anime-094",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Cuál es el nombre completo de Lemon, compañera de Mash en Easton?",
+    "answer": "Lemon Irvine",
+    "options": [
+      "Lemon Irvine",
+      "Lemon Crown",
+      "Lemon Ames"
+    ],
+    "source": "https://mashleanime.com/1st/character/"
+  },
+  {
+    "id": "anime-095",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Cómo se llama el hermano mayor de Finn?",
+    "answer": "Rayne Ames",
+    "options": [
+      "Rayne Ames",
+      "Lance Crown",
+      "Wirth Mádl"
+    ],
+    "source": "https://mashleanime.com/1st/character/"
+  },
+  {
+    "id": "anime-096",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Cómo se llama el director de Easton?",
+    "answer": "Wahlberg Baigan",
+    "options": [
+      "Wahlberg Baigan",
+      "Orter Mádl",
+      "Regro Burnedead"
+    ],
+    "source": "https://mashleanime.com/1st/character/"
+  },
+  {
+    "id": "anime-097",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué estudiante de la clase 1-A posee el don Explosión?",
+    "answer": "Katsuki Bakugo",
+    "options": [
+      "Katsuki Bakugo",
+      "Eijiro Kirishima",
+      "Denki Kaminari"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-098",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué estudiante puede producir hielo y fuego?",
+    "answer": "Shoto Todoroki",
+    "options": [
+      "Shoto Todoroki",
+      "Tenya Iida",
+      "Fumikage Tokoyami"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-099",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué don tiene Ochaco Uraraka?",
+    "answer": "Gravedad Cero",
+    "options": [
+      "Gravedad Cero",
+      "Endurecimiento",
+      "Electrificación"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-100",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Cómo se llama el profesor de la clase 1-A cuyo don anula los de otros?",
+    "answer": "Shota Aizawa",
+    "options": [
+      "Shota Aizawa",
+      "Present Mic",
+      "Endeavor"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-101",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué estudiante posee motores en las piernas?",
+    "answer": "Tenya Iida",
+    "options": [
+      "Tenya Iida",
+      "Izuku Midoriya",
+      "Minoru Mineta"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-102",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué compañero puede endurecer su cuerpo?",
+    "answer": "Eijiro Kirishima",
+    "options": [
+      "Eijiro Kirishima",
+      "Hanta Sero",
+      "Koji Koda"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-103",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Cómo se llama el padre de Shoto Todoroki como héroe profesional?",
+    "answer": "Endeavor",
+    "options": [
+      "Endeavor",
+      "Hawks",
+      "Best Jeanist"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-104",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Cómo se llama la habilidad que ayuda a Rimuru a analizar y entender su entorno al principio?",
+    "answer": "Gran Sabio",
+    "options": [
+      "Gran Sabio",
+      "Chakra",
+      "One For All"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-105",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Cómo se llama el lobo que se convierte en compañero de Rimuru?",
+    "answer": "Ranga",
+    "options": [
+      "Ranga",
+      "Gabiru",
+      "Gobta"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-106",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué ogro se convierte en comandante militar de Rimuru?",
+    "answer": "Benimaru",
+    "options": [
+      "Benimaru",
+      "Souei",
+      "Hakuro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-107",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué ogra de pelo rosa destaca por sus habilidades textiles y mágicas?",
+    "answer": "Shuna",
+    "options": [
+      "Shuna",
+      "Shion",
+      "Milim"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-108",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué demonio primordial negro se convierte en subordinado de Rimuru?",
+    "answer": "Diablo",
+    "options": [
+      "Diablo",
+      "Guy Crimson",
+      "Ranga"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-109",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué poderosa señora demonio de pelo rosa se hace amiga de Rimuru?",
+    "answer": "Milim Nava",
+    "options": [
+      "Milim Nava",
+      "Ramiris",
+      "Hinata Sakaguchi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-110",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué goblin de bajo rango se convierte en un destacado combatiente bajo las órdenes de Rimuru?",
+    "answer": "Gobta",
+    "options": [
+      "Gobta",
+      "Gabiru",
+      "Geld"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-111",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué miembro de los Sombrero de Paja destaca por su puntería con el tirachinas?",
+    "answer": "Usopp",
+    "options": [
+      "Usopp",
+      "Franky",
+      "Brook"
+    ],
+    "source": "https://www.netflix.com/tudum/articles/one-piece-guide"
+  },
+  {
+    "id": "anime-112",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué pirata le confía a Luffy su sombrero de paja cuando era niño?",
+    "answer": "Shanks",
+    "options": [
+      "Shanks",
+      "Buggy",
+      "Gol D. Roger"
+    ],
+    "source": "https://www.netflix.com/tudum/articles/one-piece-guide"
+  },
+  {
+    "id": "anime-113",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Cómo se llama el restaurante flotante en el que trabaja Sanji antes de unirse a Luffy?",
+    "answer": "Baratie",
+    "options": [
+      "Baratie",
+      "Thousand Sunny",
+      "Red Force"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sanji_(One_Piece)"
+  },
+  {
+    "id": "anime-114",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Cómo se llama el primer barco de la tripulación de Luffy?",
+    "answer": "Going Merry",
+    "options": [
+      "Going Merry",
+      "Oro Jackson",
+      "Moby Dick"
+    ],
+    "source": "https://www.netflix.com/tudum/articles/one-piece-guide"
+  },
+  {
+    "id": "anime-115",
+    "series": "One Piece",
+    "badge": "☠️",
+    "question": "¿Qué nombre recibe inicialmente la Fruta del Diablo de Luffy, antes de conocerse su verdadera naturaleza?",
+    "answer": "Gomu Gomu no Mi",
+    "options": [
+      "Gomu Gomu no Mi",
+      "Bara Bara no Mi",
+      "Mera Mera no Mi"
+    ],
+    "source": "https://www.netflix.com/tudum/articles/one-piece-guide"
+  },
+  {
+    "id": "anime-116",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué naturaleza de magia utiliza Yuno al inicio de su aventura?",
+    "answer": "Viento",
+    "options": [
+      "Viento",
+      "Agua",
+      "Fuego"
+    ],
+    "source": "https://www.bclover.jp/en/character/yuno.php"
+  },
+  {
+    "id": "anime-117",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Cómo se llama el espíritu del viento que acompaña a Yuno?",
+    "answer": "Sylph (Bell)",
+    "options": [
+      "Sylph (Bell)",
+      "Salamander",
+      "Undine"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Black_Clover_characters"
+  },
+  {
+    "id": "anime-118",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué título sueñan con alcanzar Asta y Yuno desde su infancia?",
+    "answer": "Rey Mago",
+    "options": [
+      "Rey Mago",
+      "Rey de los Piratas",
+      "Rey del Reino del Trébol"
+    ],
+    "source": "https://www.viz.com/black-clover"
+  },
+  {
+    "id": "anime-119",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué tipo de magia utiliza Julius Novachrono?",
+    "answer": "Magia del tiempo",
+    "options": [
+      "Magia del tiempo",
+      "Magia del hielo",
+      "Magia de hilos"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Black_Clover_characters"
+  },
+  {
+    "id": "anime-120",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "question": "¿Qué tipo de magia usa Mimosa Vermillion para curar y detectar?",
+    "answer": "Magia de plantas",
+    "options": [
+      "Magia de plantas",
+      "Magia de rayos",
+      "Magia de fuego"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Black_Clover_characters"
+  },
+  {
+    "id": "anime-121",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué sirvienta del palacio siente especial curiosidad por los insectos?",
+    "answer": "Shisui",
+    "options": [
+      "Shisui",
+      "Hongniang",
+      "Xiaolan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters"
+  },
+  {
+    "id": "anime-122",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Cuál de las cuatro consortes de alto rango es la más joven al principio de la serie?",
+    "answer": "Lishu",
+    "options": [
+      "Lishu",
+      "Lihua",
+      "Ah-Duo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters"
+  },
+  {
+    "id": "anime-123",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué consorte ocupa el Pabellón de Granate al inicio de la historia?",
+    "answer": "Ah-Duo",
+    "options": [
+      "Ah-Duo",
+      "Gyokuyou",
+      "Lishu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters"
+  },
+  {
+    "id": "anime-124",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Qué militar del palacio se interesa especialmente por una de las cortesanas de la Casa Verdigris?",
+    "answer": "Lihaku",
+    "options": [
+      "Lihaku",
+      "Gaoshun",
+      "Basen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters"
+  },
+  {
+    "id": "anime-125",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "question": "¿Cómo se llama la cortesana de la Casa Verdigris que conquista la atención de Lihaku?",
+    "answer": "Pairin",
+    "options": [
+      "Pairin",
+      "Meimei",
+      "Joka"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_The_Apothecary_Diaries_characters"
+  },
+  {
+    "id": "anime-126",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué legendario Sannin enseña a Naruto a utilizar el Rasengan?",
+    "answer": "Jiraiya",
+    "options": [
+      "Jiraiya",
+      "Orochimaru",
+      "Tsunade"
+    ],
+    "source": "https://naruto-official.com/en/news/01_1643"
+  },
+  {
+    "id": "anime-127",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Quién se convierte en la Quinta Hokage de Konoha?",
+    "answer": "Tsunade",
+    "options": [
+      "Tsunade",
+      "Shizune",
+      "Kurenai"
+    ],
+    "source": "https://naruto-official.com/en/news/01_1868"
+  },
+  {
+    "id": "anime-128",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Qué Sannin abandona Konoha y busca alcanzar la inmortalidad mediante sus experimentos?",
+    "answer": "Orochimaru",
+    "options": [
+      "Orochimaru",
+      "Jiraiya",
+      "Hiruzen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-129",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿A qué clan pertenece Hinata?",
+    "answer": "Hyuga",
+    "options": [
+      "Hyuga",
+      "Uchiha",
+      "Nara"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-130",
+    "series": "Naruto",
+    "badge": "🍥",
+    "question": "¿Cómo se llama la técnica ocular característica del clan Hyuga?",
+    "answer": "Byakugan",
+    "options": [
+      "Byakugan",
+      "Sharingan",
+      "Rinnegan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Naruto_characters"
+  },
+  {
+    "id": "anime-131",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué miembro del pelotón lanza una descarga de energía por la boca llamada Tamama Impact?",
+    "answer": "Tamama",
+    "options": [
+      "Tamama",
+      "Giroro",
+      "Kururu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+  },
+  {
+    "id": "anime-132",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Cómo se llamaba Dororo antes de adoptar su nuevo nombre?",
+    "answer": "Zeroro",
+    "options": [
+      "Zeroro",
+      "Garuru",
+      "Tororo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+  },
+  {
+    "id": "anime-133",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué joven ninja humana comparte hogar y amistad con Dororo?",
+    "answer": "Koyuki Azumaya",
+    "options": [
+      "Koyuki Azumaya",
+      "Momoka Nishizawa",
+      "Aki Hinata"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+  },
+  {
+    "id": "anime-134",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué joven terrestre está asociado a Kururu y presenta un programa de radio bajo el nombre 623?",
+    "answer": "Mutsumi Saburo",
+    "options": [
+      "Mutsumi Saburo",
+      "Fuyuki Hinata",
+      "Paul Moriyama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+  },
+  {
+    "id": "anime-135",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "question": "¿Qué nombre dan los invasores keronenses a la Tierra?",
+    "answer": "Pekopon",
+    "options": [
+      "Pekopon",
+      "Kerón",
+      "Konoha"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters"
+  },
+  {
+    "id": "anime-136",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué informante ayuda a Loid con identidades, dispositivos y datos para sus misiones?",
+    "answer": "Franky Franklin",
+    "options": [
+      "Franky Franklin",
+      "Yuri Briar",
+      "Henry Henderson"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-137",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Cómo se llama la agente que actúa como supervisora de Twilight en WISE?",
+    "answer": "Sylvia Sherwood",
+    "options": [
+      "Sylvia Sherwood",
+      "Fiona Frost",
+      "Yor Briar"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-138",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué nombre en clave utiliza la agente Fiona Frost?",
+    "answer": "Nightfall",
+    "options": [
+      "Nightfall",
+      "Daybreak",
+      "Thorn Princess"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-139",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Qué profesor de la Academia Eden valora especialmente la elegancia?",
+    "answer": "Henry Henderson",
+    "options": [
+      "Henry Henderson",
+      "Donovan Desmond",
+      "Franky Franklin"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-140",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "question": "¿Cómo se llama la agencia de inteligencia para la que trabaja Loid?",
+    "answer": "WISE",
+    "options": [
+      "WISE",
+      "SSS",
+      "Academia Eden"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2024/4/18/spy-x-family-characters"
+  },
+  {
+    "id": "anime-141",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿En qué isla crece Gon antes de salir a buscar a su padre?",
+    "answer": "Isla Ballena",
+    "options": [
+      "Isla Ballena",
+      "Isla Kukuroo",
+      "Isla Yorknew"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gon_Freecss"
+  },
+  {
+    "id": "anime-142",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Quién dirige la Brigada Fantasma?",
+    "answer": "Chrollo Lucilfer",
+    "options": [
+      "Chrollo Lucilfer",
+      "Hisoka Morow",
+      "Illumi Zoldyck"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-143",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Cómo se llama el videojuego creado mediante Nen al que se adentran Gon y Killua?",
+    "answer": "Greed Island",
+    "options": [
+      "Greed Island",
+      "Heaven's Arena",
+      "Yorknew City"
+    ],
+    "source": "https://www.viz.com/blog/posts/welcome-to-hunter-x-hunter"
+  },
+  {
+    "id": "anime-144",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Qué cazador discípulo de Ging inspira a Gon a buscar a su padre?",
+    "answer": "Kite",
+    "options": [
+      "Kite",
+      "Knuckle",
+      "Morel"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-145",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "question": "¿Cómo se llama la técnica de Nen de Gon basada en piedra, papel y tijera?",
+    "answer": "Jajanken",
+    "options": [
+      "Jajanken",
+      "Bungee Gum",
+      "Godspeed"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+  },
+  {
+    "id": "anime-146",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Quién es el Pilar del Agua que encuentra a Tanjiro y Nezuko al comienzo de la historia?",
+    "answer": "Giyu Tomioka",
+    "options": [
+      "Giyu Tomioka",
+      "Sanemi Shinazugawa",
+      "Obanai Iguro"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-147",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué título de Pilar tiene Mitsuri Kanroji?",
+    "answer": "Pilar del Amor",
+    "options": [
+      "Pilar del Amor",
+      "Pilar del Insecto",
+      "Pilar de la Niebla"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-148",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué joven Pilar domina la Respiración de la Niebla?",
+    "answer": "Muichiro Tokito",
+    "options": [
+      "Muichiro Tokito",
+      "Gyomei Himejima",
+      "Tengen Uzui"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-149",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Qué joven discípula de las hermanas Kocho utiliza la Respiración de la Flor?",
+    "answer": "Kanao Tsuyuri",
+    "options": [
+      "Kanao Tsuyuri",
+      "Aoi Kanzaki",
+      "Mitsuri Kanroji"
+    ],
+    "source": "https://demonslayer-anime.com/hta/character/"
+  },
+  {
+    "id": "anime-150",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "question": "¿Quién instruye a Tanjiro antes de la Selección Final para los cazadores?",
+    "answer": "Sakonji Urokodaki",
+    "options": [
+      "Sakonji Urokodaki",
+      "Kyojuro Rengoku",
+      "Kagaya Ubuyashiki"
+    ],
+    "source": "https://demonslayer-anime.com/risshihen/character/"
+  },
+  {
+    "id": "anime-151",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Qué estudiante dirige el grupo Magia Lupus y controla muñecos con su magia?",
+    "answer": "Abel Walker",
+    "options": [
+      "Abel Walker",
+      "Lance Crown",
+      "Dot Barrett"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Mashle_characters"
+  },
+  {
+    "id": "anime-152",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Qué miembro de Magia Lupus tiene un ojo especial que puede anular la magia?",
+    "answer": "Abyss Razor",
+    "options": [
+      "Abyss Razor",
+      "Wirth Mádl",
+      "Finn Ames"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Mashle_characters"
+  },
+  {
+    "id": "anime-153",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿Qué estudiante de Magia Lupus utiliza magia de barro?",
+    "answer": "Wirth Mádl",
+    "options": [
+      "Wirth Mádl",
+      "Abel Walker",
+      "Abyss Razor"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Mashle_characters"
+  },
+  {
+    "id": "anime-154",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿A qué residencia de Easton pertenece Mash?",
+    "answer": "Adler",
+    "options": [
+      "Adler",
+      "Lang",
+      "Orca"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Mashle_characters"
+  },
+  {
+    "id": "anime-155",
+    "series": "Mashle",
+    "badge": "🥐",
+    "question": "¿En qué residencia de Easton se encuentra el grupo Magia Lupus?",
+    "answer": "Lang",
+    "options": [
+      "Lang",
+      "Adler",
+      "Orca"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Mashle_characters"
+  },
+  {
+    "id": "anime-156",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué estudiante de la clase 1-A posee habilidades características de una rana?",
+    "answer": "Tsuyu Asui",
+    "options": [
+      "Tsuyu Asui",
+      "Ochaco Uraraka",
+      "Mina Ashido"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-157",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué estudiante está acompañado por la entidad de sombra llamada Dark Shadow?",
+    "answer": "Fumikage Tokoyami",
+    "options": [
+      "Fumikage Tokoyami",
+      "Hanta Sero",
+      "Denki Kaminari"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-158",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué alumno puede generar descargas eléctricas, aunque debe controlar la cantidad de energía?",
+    "answer": "Denki Kaminari",
+    "options": [
+      "Denki Kaminari",
+      "Tenya Iida",
+      "Eijiro Kirishima"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-159",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Qué compañera de clase utiliza conectores de audio que salen de sus lóbulos para captar vibraciones?",
+    "answer": "Kyoka Jiro",
+    "options": [
+      "Kyoka Jiro",
+      "Momo Yaoyorozu",
+      "Toru Hagakure"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-160",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "question": "¿Cómo se llama la niña cuyo don permite retroceder el estado físico de un ser vivo?",
+    "answer": "Eri",
+    "options": [
+      "Eri",
+      "Nejire Hado",
+      "Himiko Toga"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2026/6/8/my-hero-academia-heroes"
+  },
+  {
+    "id": "anime-161",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Cómo se llamaba Rimuru cuando todavía era humano en Japón?",
+    "answer": "Satoru Mikami",
+    "options": [
+      "Satoru Mikami",
+      "Yuuki Kagurazaka",
+      "Masayuki Honjo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-162",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué ogra de pelo violeta trabaja como secretaria y guardaespaldas de Rimuru?",
+    "answer": "Shion",
+    "options": [
+      "Shion",
+      "Shuna",
+      "Milim Nava"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-163",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué subordinado de pelo azul dirige una red de espías y realiza misiones de infiltración?",
+    "answer": "Souei",
+    "options": [
+      "Souei",
+      "Benimaru",
+      "Rigur"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-164",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué experimentado ogro espadachín entrena a Rimuru y otros guerreros?",
+    "answer": "Hakuro",
+    "options": [
+      "Hakuro",
+      "Diablo",
+      "Geld"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-165",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "question": "¿Qué guerrero procedente de los hombres lagarto se convierte en líder de un cuerpo de combate volador?",
+    "answer": "Gabiru",
+    "options": [
+      "Gabiru",
+      "Gobta",
+      "Ranga"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_That_Time_I_Got_Reincarnated_as_a_Slime_characters"
+  },
+  {
+    "id": "anime-166",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Quién es el protagonista que jura acabar con los titanes tras la caída de su hogar?",
+    "answer": "Eren Yeager",
+    "options": [
+      "Eren Yeager",
+      "Armin Arlert",
+      "Jean Kirschtein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-167",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué joven criada por la familia Yeager pertenece al clan Ackerman?",
+    "answer": "Mikasa Ackerman",
+    "options": [
+      "Mikasa Ackerman",
+      "Annie Leonhart",
+      "Historia Reiss"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-168",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué amigo de Eren destaca por su inteligencia y capacidad estratégica?",
+    "answer": "Armin Arlert",
+    "options": [
+      "Armin Arlert",
+      "Connie Springer",
+      "Reiner Braun"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-169",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Cómo se llama el distrito natal de Eren por el que comienza la invasión?",
+    "answer": "Shiganshina",
+    "options": [
+      "Shiganshina",
+      "Trost",
+      "Stohess"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-170",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Cuál de las tres grandes murallas es la situada más al exterior?",
+    "answer": "María",
+    "options": [
+      "María",
+      "Rose",
+      "Sina"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-171",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué rama del ejército se especializa en explorar el territorio exterior de las murallas?",
+    "answer": "Cuerpo de Exploración",
+    "options": [
+      "Cuerpo de Exploración",
+      "Policía Militar",
+      "Guarnición"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-172",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué equipo permite a los soldados moverse con cables y propulsión de gas?",
+    "answer": "Equipo de maniobras tridimensionales",
+    "options": [
+      "Equipo de maniobras tridimensionales",
+      "Armadura de titán",
+      "Artillería de asedio"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-173",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué tipo de titán rompe la puerta exterior de Shiganshina al comienzo de la historia?",
+    "answer": "Titán Colosal",
+    "options": [
+      "Titán Colosal",
+      "Titán Hembra",
+      "Titán Mandíbula"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-174",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Cómo se llama el célebre capitán conocido por su excepcional habilidad en combate?",
+    "answer": "Levi Ackerman",
+    "options": [
+      "Levi Ackerman",
+      "Erwin Smith",
+      "Keith Shadis"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-175",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Quién comanda el Cuerpo de Exploración durante gran parte de las primeras temporadas?",
+    "answer": "Erwin Smith",
+    "options": [
+      "Erwin Smith",
+      "Dot Pixis",
+      "Jean Kirschtein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-176",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué integrante del Cuerpo de Exploración muestra un enorme interés científico por los titanes?",
+    "answer": "Hange Zoë",
+    "options": [
+      "Hange Zoë",
+      "Annie Leonhart",
+      "Sasha Blouse"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-177",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Quién posee el poder del Titán Acorazado durante las primeras temporadas?",
+    "answer": "Reiner Braun",
+    "options": [
+      "Reiner Braun",
+      "Bertolt Hoover",
+      "Connie Springer"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-178",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Quién es conocida por devorar patatas incluso durante la instrucción militar?",
+    "answer": "Sasha Blouse",
+    "options": [
+      "Sasha Blouse",
+      "Mikasa Ackerman",
+      "Ymir"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-179",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué nombre falso utiliza Historia Reiss durante su etapa como aprendiz?",
+    "answer": "Christa Lenz",
+    "options": [
+      "Christa Lenz",
+      "Petra Ral",
+      "Hitch Dreyse"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-180",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "question": "¿Qué aprendiz sueña inicialmente con entrar en la Policía Militar para vivir en el interior de las murallas?",
+    "answer": "Jean Kirschtein",
+    "options": [
+      "Jean Kirschtein",
+      "Eren Yeager",
+      "Marco Bott"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_characters"
+  },
+  {
+    "id": "anime-181",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué estudiante de secundaria encuentra el cuaderno sobrenatural al comienzo de la historia?",
+    "answer": "Light Yagami",
+    "options": [
+      "Light Yagami",
+      "Touta Matsuda",
+      "Teru Mikami"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-182",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Cómo se llama el shinigami que deja caer un Death Note en el mundo humano?",
+    "answer": "Ryuk",
+    "options": [
+      "Ryuk",
+      "Rem",
+      "Sidoh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-183",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué alimento del mundo humano vuelve especialmente aficionado a Ryuk?",
+    "answer": "Manzanas",
+    "options": [
+      "Manzanas",
+      "Peras",
+      "Uvas"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-184",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Con qué letra es conocido el detective que investiga a Kira?",
+    "answer": "L",
+    "options": [
+      "L",
+      "M",
+      "N"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-185",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué nombre recibe públicamente la figura que castiga a criminales mediante el cuaderno?",
+    "answer": "Kira",
+    "options": [
+      "Kira",
+      "Near",
+      "Watari"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-186",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué debe conocer quien utiliza el Death Note, además del nombre de la víctima?",
+    "answer": "Su rostro",
+    "options": [
+      "Su rostro",
+      "Su domicilio",
+      "Su profesión"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-187",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Cuál es la causa de muerte habitual del cuaderno si no se especifica otra?",
+    "answer": "Un ataque al corazón",
+    "options": [
+      "Un ataque al corazón",
+      "Un accidente",
+      "Una fiebre"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-188",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué joven idol se convierte en la segunda Kira?",
+    "answer": "Misa Amane",
+    "options": [
+      "Misa Amane",
+      "Kiyomi Takada",
+      "Naomi Misora"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-189",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué shinigami protege a Misa Amane?",
+    "answer": "Rem",
+    "options": [
+      "Rem",
+      "Ryuk",
+      "Sidoh"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-190",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Quién dirige el equipo policial japonés y es el padre de Light?",
+    "answer": "Soichiro Yagami",
+    "options": [
+      "Soichiro Yagami",
+      "Shuichi Aizawa",
+      "Kanzo Mogi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-191",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué asistente facilita los recursos y la comunicación de L?",
+    "answer": "Watari",
+    "options": [
+      "Watari",
+      "Matsuda",
+      "Mikami"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-192",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué sucesor de L tiene predilección por jugar con puzles y otros juguetes?",
+    "answer": "Near",
+    "options": [
+      "Near",
+      "Mello",
+      "Matsuda"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-193",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué rival de Near es reconocible por su afición al chocolate?",
+    "answer": "Mello",
+    "options": [
+      "Mello",
+      "Light",
+      "Mikami"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-194",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué miembro joven del equipo de investigación admira a Light antes de descubrir la verdad?",
+    "answer": "Touta Matsuda",
+    "options": [
+      "Touta Matsuda",
+      "Shuichi Aizawa",
+      "Hideki Ide"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-195",
+    "series": "Death Note",
+    "badge": "📓",
+    "question": "¿Qué precio tiene obtener los ojos de un shinigami mediante el trato correspondiente?",
+    "answer": "La mitad de la esperanza de vida restante",
+    "options": [
+      "La mitad de la esperanza de vida restante",
+      "Diez años de vida",
+      "El Death Note propio"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Death_Note_characters"
+  },
+  {
+    "id": "anime-196",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué estudiante se traga un dedo maldito para salvar a sus compañeros?",
+    "answer": "Yuji Itadori",
+    "options": [
+      "Yuji Itadori",
+      "Megumi Fushiguro",
+      "Yuta Okkotsu"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-197",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué entidad es conocida como el Rey de las Maldiciones?",
+    "answer": "Ryomen Sukuna",
+    "options": [
+      "Ryomen Sukuna",
+      "Mahito",
+      "Hanami"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-198",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué estudiante utiliza la Técnica de las Diez Sombras para invocar shikigamis?",
+    "answer": "Megumi Fushiguro",
+    "options": [
+      "Megumi Fushiguro",
+      "Toge Inumaki",
+      "Aoi Todo"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-199",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué hechicera utiliza un martillo, clavos y una muñeca de paja en combate?",
+    "answer": "Nobara Kugisaki",
+    "options": [
+      "Nobara Kugisaki",
+      "Maki Zenin",
+      "Mai Zenin"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-200",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué profesor lleva habitualmente los ojos cubiertos y controla la técnica del Ilimitado?",
+    "answer": "Satoru Gojo",
+    "options": [
+      "Satoru Gojo",
+      "Kento Nanami",
+      "Masamichi Yaga"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-201",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué hechicero utiliza una técnica que divide a su objetivo en una proporción de siete a tres?",
+    "answer": "Kento Nanami",
+    "options": [
+      "Kento Nanami",
+      "Noritoshi Kamo",
+      "Atsuya Kusakabe"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-202",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué miembro del clan Zenin destaca por combatir con herramientas malditas y una gran fuerza física?",
+    "answer": "Maki Zenin",
+    "options": [
+      "Maki Zenin",
+      "Mai Zenin",
+      "Kasumi Miwa"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-203",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué estudiante debe moderar su vocabulario debido a su Técnica de Habla Maldita?",
+    "answer": "Toge Inumaki",
+    "options": [
+      "Toge Inumaki",
+      "Yuta Okkotsu",
+      "Megumi Fushiguro"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-204",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué criatura creada por el director Yaga es alumna de la escuela y tiene apariencia de oso?",
+    "answer": "Panda",
+    "options": [
+      "Panda",
+      "Rika",
+      "Hanami"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-205",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Quién es el protagonista de la película Jujutsu Kaisen 0?",
+    "answer": "Yuta Okkotsu",
+    "options": [
+      "Yuta Okkotsu",
+      "Yuji Itadori",
+      "Kento Nanami"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-206",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Cómo se llama la amiga de la infancia de Yuta vinculada a una poderosa maldición?",
+    "answer": "Rika Orimoto",
+    "options": [
+      "Rika Orimoto",
+      "Nobara Kugisaki",
+      "Maki Zenin"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-207",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué hechicero de Kioto utiliza Boogie Woogie para intercambiar posiciones?",
+    "answer": "Aoi Todo",
+    "options": [
+      "Aoi Todo",
+      "Noritoshi Kamo",
+      "Mechamaru"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-208",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Qué maldición puede alterar la forma del alma mediante su técnica?",
+    "answer": "Mahito",
+    "options": [
+      "Mahito",
+      "Jogo",
+      "Dagon"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-209",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Quién dirige la escuela de hechicería de Tokio al inicio de la serie?",
+    "answer": "Masamichi Yaga",
+    "options": [
+      "Masamichi Yaga",
+      "Satoru Gojo",
+      "Yoshinobu Gakuganji"
+    ],
+    "source": "https://jujutsukaisen.jp/en/character/"
+  },
+  {
+    "id": "anime-210",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "question": "¿Cómo se llama la hermana gemela de Maki Zenin?",
+    "answer": "Mai Zenin",
+    "options": [
+      "Mai Zenin",
+      "Momo Nishimiya",
+      "Kasumi Miwa"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2023/8/31/jujutsu-kaisen-characters"
+  },
+  {
+    "id": "anime-211",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Cómo se llama el joven cazador de demonios que se convierte en Chainsaw Man?",
+    "answer": "Denji",
+    "options": [
+      "Denji",
+      "Aki Hayakawa",
+      "Hirofumi Yoshida"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-212",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué demonio con apariencia de perro y una pequeña motosierra es compañero de Denji?",
+    "answer": "Pochita",
+    "options": [
+      "Pochita",
+      "Power",
+      "Kon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-213",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué objeto acciona Denji para activar su transformación?",
+    "answer": "Una cuerda situada en su pecho",
+    "options": [
+      "Una cuerda situada en su pecho",
+      "Un anillo rojo",
+      "Una espada maldita"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-214",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué mujer recluta a Denji para la División de Seguridad Pública?",
+    "answer": "Makima",
+    "options": [
+      "Makima",
+      "Himeno",
+      "Kobeni"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-215",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué compañera de Denji es el demonio poseído de la sangre?",
+    "answer": "Power",
+    "options": [
+      "Power",
+      "Makima",
+      "Himeno"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-216",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué compañero humano de Denji mantiene inicialmente un contrato con el Demonio Zorro?",
+    "answer": "Aki Hayakawa",
+    "options": [
+      "Aki Hayakawa",
+      "Kishibe",
+      "Hirofumi Yoshida"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-217",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué cazadora con un parche en el ojo tiene un contrato con el Demonio Fantasma?",
+    "answer": "Himeno",
+    "options": [
+      "Himeno",
+      "Kobeni",
+      "Akane Sawatari"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-218",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué cazadora de Seguridad Pública destaca por sus nervios y su sorprendente agilidad en combate?",
+    "answer": "Kobeni Higashiyama",
+    "options": [
+      "Kobeni Higashiyama",
+      "Power",
+      "Makima"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-219",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué veterano se encarga de entrenar a Denji y Power tras un ataque a Seguridad Pública?",
+    "answer": "Kishibe",
+    "options": [
+      "Kishibe",
+      "Aki Hayakawa",
+      "Katana Man"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-220",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué enemigo puede convertirse en un híbrido con hojas semejantes a espadas japonesas?",
+    "answer": "Katana Man",
+    "options": [
+      "Katana Man",
+      "Demonio Pistola",
+      "Demonio Fantasma"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-221",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué demonio es el objetivo de la venganza de Aki por la muerte de su familia?",
+    "answer": "Demonio Pistola",
+    "options": [
+      "Demonio Pistola",
+      "Demonio Zorro",
+      "Demonio Murciélago"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-222",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Cómo se llama la gata a la que Power quiere recuperar?",
+    "answer": "Meowy (Nyako)",
+    "options": [
+      "Meowy (Nyako)",
+      "Pochita",
+      "Kon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-223",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué organismo emplea a Denji como cazador de demonios?",
+    "answer": "Seguridad Pública",
+    "options": [
+      "Seguridad Pública",
+      "Asociación de Héroes",
+      "Comisión de Cazadores"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-224",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué determina en gran medida lo poderoso que puede llegar a ser un demonio?",
+    "answer": "El miedo que las personas sienten hacia su nombre",
+    "options": [
+      "El miedo que las personas sienten hacia su nombre",
+      "El número de humanos a los que protege",
+      "La edad del demonio"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-225",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "question": "¿Qué sacrificio hace Pochita para salvar a Denji al inicio de la serie?",
+    "answer": "Se convierte en su corazón",
+    "options": [
+      "Se convierte en su corazón",
+      "Le entrega un arma",
+      "Le borra los recuerdos"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+  },
+  {
+    "id": "anime-226",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué estudiante se convierte en un híbrido de humano y ghoul tras una operación?",
+    "answer": "Ken Kaneki",
+    "options": [
+      "Ken Kaneki",
+      "Hideyoshi Nagachika",
+      "Koutarou Amon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-227",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿De qué ghoul proceden los órganos trasplantados a Kaneki?",
+    "answer": "Rize Kamishiro",
+    "options": [
+      "Rize Kamishiro",
+      "Touka Kirishima",
+      "Eto Yoshimura"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-228",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Cómo se llama la cafetería que sirve como refugio para varios ghouls?",
+    "answer": "Anteiku",
+    "options": [
+      "Anteiku",
+      "Helter Skelter",
+      "Baratie"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-229",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué bebida humana pueden consumir con normalidad los ghouls?",
+    "answer": "Café",
+    "options": [
+      "Café",
+      "Leche",
+      "Zumo de naranja"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tokyo_Ghoul"
+  },
+  {
+    "id": "anime-230",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué camarera de Anteiku enseña a Kaneki a desenvolverse como ghoul?",
+    "answer": "Touka Kirishima",
+    "options": [
+      "Touka Kirishima",
+      "Rize Kamishiro",
+      "Hinami Fueguchi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-231",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Quién dirige la cafetería Anteiku?",
+    "answer": "Yoshimura",
+    "options": [
+      "Yoshimura",
+      "Renji Yomo",
+      "Uta"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-232",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Cómo se llama el amigo de infancia humano de Kaneki?",
+    "answer": "Hideyoshi Nagachika",
+    "options": [
+      "Hideyoshi Nagachika",
+      "Nishiki Nishio",
+      "Shu Tsukiyama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-233",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué organización investiga y combate a los ghouls?",
+    "answer": "CCG",
+    "options": [
+      "CCG",
+      "Seguridad Pública",
+      "Gotei 13"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-234",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Cómo se llama el apéndice o arma biológica que pueden desplegar los ghouls?",
+    "answer": "Kagune",
+    "options": [
+      "Kagune",
+      "Quinque",
+      "Zanpakuto"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-235",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué nombre reciben las armas de los investigadores fabricadas a partir de órganos de ghouls?",
+    "answer": "Quinque",
+    "options": [
+      "Quinque",
+      "Kagune",
+      "Kakugan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-236",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué investigador trabaja inicialmente junto a Kureo Mado?",
+    "answer": "Koutarou Amon",
+    "options": [
+      "Koutarou Amon",
+      "Juuzou Suzuya",
+      "Kishou Arima"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-237",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué joven investigador destaca por sus puntadas corporales y su comportamiento imprevisible?",
+    "answer": "Juuzou Suzuya",
+    "options": [
+      "Juuzou Suzuya",
+      "Koutarou Amon",
+      "Hideyoshi Nagachika"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-238",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué personaje fabrica máscaras para ocultar la identidad de los ghouls?",
+    "answer": "Uta",
+    "options": [
+      "Uta",
+      "Yoshimura",
+      "Nishiki Nishio"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-239",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué ghoul aristócrata es conocido como el Gourmet?",
+    "answer": "Shu Tsukiyama",
+    "options": [
+      "Shu Tsukiyama",
+      "Renji Yomo",
+      "Nishiki Nishio"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-240",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "question": "¿Qué joven ghoul pierde a sus padres y es protegida por Kaneki y Touka?",
+    "answer": "Hinami Fueguchi",
+    "options": [
+      "Hinami Fueguchi",
+      "Kimi Nishino",
+      "Akira Mado"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Tokyo_Ghoul_characters"
+  },
+  {
+    "id": "anime-241",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué estudiante de Karakura adquiere poderes de shinigami al comienzo de la serie?",
+    "answer": "Ichigo Kurosaki",
+    "options": [
+      "Ichigo Kurosaki",
+      "Uryu Ishida",
+      "Yasutora Sado"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-242",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué shinigami transfiere sus poderes a Ichigo?",
+    "answer": "Rukia Kuchiki",
+    "options": [
+      "Rukia Kuchiki",
+      "Rangiku Matsumoto",
+      "Soi Fon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-243",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Cómo se llama el mundo espiritual al que son conducidas muchas almas tras morir?",
+    "answer": "Sociedad de Almas",
+    "options": [
+      "Sociedad de Almas",
+      "Hueco Mundo",
+      "Seireitei"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-244",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué nombre reciben los espíritus monstruosos que devoran almas?",
+    "answer": "Hollows",
+    "options": [
+      "Hollows",
+      "Arrancar",
+      "Quincys"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-245",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Cómo se llama la Zanpakutō de Ichigo?",
+    "answer": "Zangetsu",
+    "options": [
+      "Zangetsu",
+      "Zabimaru",
+      "Senbonzakura"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-246",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué compañero de Ichigo pertenece al linaje Quincy?",
+    "answer": "Uryu Ishida",
+    "options": [
+      "Uryu Ishida",
+      "Yasutora Sado",
+      "Keigo Asano"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-247",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué compañera de Ichigo utiliza el poder llamado Shun Shun Rikka?",
+    "answer": "Orihime Inoue",
+    "options": [
+      "Orihime Inoue",
+      "Rukia Kuchiki",
+      "Tatsuki Arisawa"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-248",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué amigo de Ichigo es conocido como Chad?",
+    "answer": "Yasutora Sado",
+    "options": [
+      "Yasutora Sado",
+      "Uryu Ishida",
+      "Renji Abarai"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-249",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué shinigami pelirrojo utiliza la Zanpakutō Zabimaru?",
+    "answer": "Renji Abarai",
+    "options": [
+      "Renji Abarai",
+      "Byakuya Kuchiki",
+      "Ikkaku Madarame"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-250",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué capitán utiliza las cuchillas de aspecto floral de Senbonzakura?",
+    "answer": "Byakuya Kuchiki",
+    "options": [
+      "Byakuya Kuchiki",
+      "Kenpachi Zaraki",
+      "Toshiro Hitsugaya"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-251",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué antiguo capitán regenta una tienda en Karakura y ayuda a Ichigo?",
+    "answer": "Kisuke Urahara",
+    "options": [
+      "Kisuke Urahara",
+      "Shunsui Kyoraku",
+      "Mayuri Kurotsuchi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-252",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué mujer puede adoptar la forma de un gato negro?",
+    "answer": "Yoruichi Shihoin",
+    "options": [
+      "Yoruichi Shihoin",
+      "Soi Fon",
+      "Rangiku Matsumoto"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-253",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué antiguo capitán de la Quinta División esconde sus auténticas intenciones durante el rescate de Rukia?",
+    "answer": "Sosuke Aizen",
+    "options": [
+      "Sosuke Aizen",
+      "Gin Ichimaru",
+      "Kaname Tosen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-254",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Cómo se llama el alma modificada que suele habitar un león de peluche?",
+    "answer": "Kon",
+    "options": [
+      "Kon",
+      "Zangetsu",
+      "Pesche"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-255",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "question": "¿Qué nombre recibe la segunda gran liberación de una Zanpakutō?",
+    "answer": "Bankai",
+    "options": [
+      "Bankai",
+      "Shikai",
+      "Resurrección"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters"
+  },
+  {
+    "id": "anime-256",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Quién es el Dios de la Destrucción del universo 7?",
+    "answer": "Beerus",
+    "options": [
+      "Beerus",
+      "Champa",
+      "Belmod"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-257",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Qué ángel entrena a Goku y Vegeta?",
+    "answer": "Whis",
+    "options": [
+      "Whis",
+      "Vados",
+      "Merus"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-258",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Cuántos saiyans puros de corazón se necesitan en total para el ritual del Super Saiyan Dios?",
+    "answer": "Seis",
+    "options": [
+      "Seis",
+      "Cuatro",
+      "Ocho"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-259",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Qué transformación presenta Freezer tras entrenarse para su regreso?",
+    "answer": "Golden Freezer",
+    "options": [
+      "Golden Freezer",
+      "Super Freezer Azul",
+      "Freezer Instinto Superior"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-260",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿De qué universo es Dios de la Destrucción Champa?",
+    "answer": "Universo 6",
+    "options": [
+      "Universo 6",
+      "Universo 11",
+      "Universo 2"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-261",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Qué técnica temporal caracteriza a Hit?",
+    "answer": "Salto temporal",
+    "options": [
+      "Salto temporal",
+      "Teletransportación",
+      "Onda destructora"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-262",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Qué joven saiyan del universo 6 recibe consejos de Vegeta?",
+    "answer": "Cabba",
+    "options": [
+      "Cabba",
+      "Goten",
+      "Bardock"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-263",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Quién tiene autoridad para borrar universos enteros?",
+    "answer": "Zen-Oh",
+    "options": [
+      "Zen-Oh",
+      "Shin",
+      "Kaiosama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-264",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Quién ocupó el cuerpo de Goku para convertirse en Goku Black?",
+    "answer": "Zamasu",
+    "options": [
+      "Zamasu",
+      "Dabura",
+      "Babidi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-265",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Qué personaje vuelve del futuro para pedir ayuda contra Goku Black?",
+    "answer": "Trunks del futuro",
+    "options": [
+      "Trunks del futuro",
+      "Gohan del futuro",
+      "Pan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-266",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿A qué universo representa Jiren en el Torneo del Poder?",
+    "answer": "Universo 11",
+    "options": [
+      "Universo 11",
+      "Universo 7",
+      "Universo 6"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-267",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Qué estado permite a Goku reaccionar instintivamente sin pensar cada movimiento?",
+    "answer": "Ultra Instinto",
+    "options": [
+      "Ultra Instinto",
+      "Kaioken",
+      "Super Saiyan 3"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-268",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Quién es el último combatiente que queda en la plataforma del Torneo del Poder?",
+    "answer": "Androide 17",
+    "options": [
+      "Androide 17",
+      "Vegeta",
+      "Gohan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-269",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Qué desea Androide 17 al ganar el Torneo del Poder?",
+    "answer": "Restaurar los universos eliminados",
+    "options": [
+      "Restaurar los universos eliminados",
+      "Convertirse en un dios",
+      "Obtener la inmortalidad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-270",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "question": "¿Cómo se llama la fusión de Goku y Vegeta mediante los pendientes Pothala?",
+    "answer": "Vegetto",
+    "options": [
+      "Vegetto",
+      "Gogeta",
+      "Gotenks"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dragon_Ball_Super"
+  },
+  {
+    "id": "anime-271",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Cómo se llama el héroe conocido por vencer enemigos de un solo puñetazo?",
+    "answer": "Saitama",
+    "options": [
+      "Saitama",
+      "Genos",
+      "Garou"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-272",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué distancia corre Saitama cada día según su rutina de entrenamiento?",
+    "answer": "10 kilómetros",
+    "options": [
+      "10 kilómetros",
+      "2 kilómetros",
+      "50 kilómetros"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-273",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué clase de cuerpo tiene Genos?",
+    "answer": "Cíborg",
+    "options": [
+      "Cíborg",
+      "Fantasma",
+      "Mutante elástico"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-274",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué héroe adquiere fama por victorias que en realidad consiguió Saitama?",
+    "answer": "King",
+    "options": [
+      "King",
+      "Bang",
+      "Amai Mask"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-275",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué combatiente ninja considera a Saitama su rival?",
+    "answer": "Speed-o'-Sound Sonic",
+    "options": [
+      "Speed-o'-Sound Sonic",
+      "Metal Bat",
+      "Tanktop Master"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-276",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué poder utiliza Tatsumaki?",
+    "answer": "Telequinesis",
+    "options": [
+      "Telequinesis",
+      "Manipulación del fuego",
+      "Invisibilidad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-277",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Cómo se llama la hermana menor de Tatsumaki?",
+    "answer": "Fubuki",
+    "options": [
+      "Fubuki",
+      "Suiko",
+      "Mizuki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-278",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué medio de transporte caracteriza a Mumen Rider?",
+    "answer": "Bicicleta",
+    "options": [
+      "Bicicleta",
+      "Motocicleta",
+      "Patinete eléctrico"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-279",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué héroe es conocido como Silver Fang?",
+    "answer": "Bang",
+    "options": [
+      "Bang",
+      "Bomb",
+      "King"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-280",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Quién dirige a los invasores alienígenas que atacan la Tierra en la primera temporada?",
+    "answer": "Boros",
+    "options": [
+      "Boros",
+      "Carnage Kabuto",
+      "Deep Sea King"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-281",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Quién se dedica a cazar héroes tras abandonar el dojo de Bang?",
+    "answer": "Garou",
+    "options": [
+      "Garou",
+      "Genos",
+      "Amai Mask"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-282",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué clase ocupa el nivel más alto de la Asociación de Héroes?",
+    "answer": "Clase S",
+    "options": [
+      "Clase S",
+      "Clase B",
+      "Clase A"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-283",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué héroe infantil destaca por sus inventos y tecnología?",
+    "answer": "Child Emperor",
+    "options": [
+      "Child Emperor",
+      "Metal Knight",
+      "Pig God"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-284",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué arma usa habitualmente Metal Bat?",
+    "answer": "Un bate metálico",
+    "options": [
+      "Un bate metálico",
+      "Una lanza",
+      "Un arco"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-285",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "question": "¿Qué tipo de combate domina Atomic Samurai?",
+    "answer": "Esgrima",
+    "options": [
+      "Esgrima",
+      "Boxeo",
+      "Lucha libre"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+  },
+  {
+    "id": "anime-286",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Cuál es el nombre real de Mob?",
+    "answer": "Shigeo Kageyama",
+    "options": [
+      "Shigeo Kageyama",
+      "Ritsu Hanazawa",
+      "Arataka Kageyama"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-287",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Quién dirige la consulta donde trabaja Mob?",
+    "answer": "Arataka Reigen",
+    "options": [
+      "Arataka Reigen",
+      "Toichiro Suzuki",
+      "Tome Kurata"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-288",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Cómo se llama el hermano menor de Mob?",
+    "answer": "Ritsu",
+    "options": [
+      "Ritsu",
+      "Teruki",
+      "Sho"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-289",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Qué espíritu verde acompaña frecuentemente a Mob?",
+    "answer": "Dimple",
+    "options": [
+      "Dimple",
+      "Mogami",
+      "Matsuo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-290",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Qué joven psíquico rival de Mob recibe el apodo de Teru?",
+    "answer": "Teruki Hanazawa",
+    "options": [
+      "Teruki Hanazawa",
+      "Sho Suzuki",
+      "Tenga Onigawara"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-291",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿De quién está enamorado Mob desde niño?",
+    "answer": "Tsubomi Takane",
+    "options": [
+      "Tsubomi Takane",
+      "Tome Kurata",
+      "Mezato Ichi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-292",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Quién capitanea el Club de Mejora Física?",
+    "answer": "Musashi Goda",
+    "options": [
+      "Musashi Goda",
+      "Reigen",
+      "Ritsu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-293",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Cómo se llama la organización de psíquicos que pretende dominar el mundo?",
+    "answer": "Garra",
+    "options": [
+      "Garra",
+      "Asociación de Héroes",
+      "Escuadrón Ginyu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-294",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Quién dirige la organización Garra?",
+    "answer": "Toichiro Suzuki",
+    "options": [
+      "Toichiro Suzuki",
+      "Keiji Mogami",
+      "Musashi Goda"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-295",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Cómo se llama el hijo de Toichiro Suzuki?",
+    "answer": "Sho",
+    "options": [
+      "Sho",
+      "Teru",
+      "Ritsu"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-296",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Quién lidera inicialmente el Club de Telepatía?",
+    "answer": "Tome Kurata",
+    "options": [
+      "Tome Kurata",
+      "Tsubomi Takane",
+      "Emi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-297",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Qué porcentaje indica que las emociones acumuladas de Mob llegan normalmente a su límite?",
+    "answer": "100 %",
+    "options": [
+      "100 %",
+      "50 %",
+      "25 %"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-298",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Qué tipo de poder sobrenatural posee Mob?",
+    "answer": "Poderes psíquicos",
+    "options": [
+      "Poderes psíquicos",
+      "Magia de fuego",
+      "Transformación en dragón"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-299",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Qué profesión afirma ejercer Reigen en su negocio?",
+    "answer": "Especialista en espíritus",
+    "options": [
+      "Especialista en espíritus",
+      "Profesor de matemáticas",
+      "Médico"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-300",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "question": "¿Qué verdura gigante se transforma en el Árbol Divino?",
+    "answer": "Brócoli",
+    "options": [
+      "Brócoli",
+      "Coliflor",
+      "Zanahoria"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+  },
+  {
+    "id": "anime-301",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Cuál es el nombre real de Kirito?",
+    "answer": "Kazuto Kirigaya",
+    "options": [
+      "Kazuto Kirigaya",
+      "Akihiko Kayaba",
+      "Ryotaro Tsuboi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-302",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Cuál es el apellido real de Asuna?",
+    "answer": "Yuuki",
+    "options": [
+      "Yuuki",
+      "Kirigaya",
+      "Asada"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-303",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Cómo se llama el castillo flotante de Sword Art Online?",
+    "answer": "Aincrad",
+    "options": [
+      "Aincrad",
+      "Alfheim",
+      "Underworld"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-304",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué dispositivo permite entrar al primer juego de realidad virtual?",
+    "answer": "NerveGear",
+    "options": [
+      "NerveGear",
+      "Augma",
+      "AmuSphere"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-305",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Quién crea el juego Sword Art Online y encierra a los jugadores?",
+    "answer": "Akihiko Kayaba",
+    "options": [
+      "Akihiko Kayaba",
+      "Nobuyuki Sugou",
+      "Klein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-306",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué les sucede a los jugadores si sus puntos de vida llegan a cero en el primer juego?",
+    "answer": "Mueren también en la vida real",
+    "options": [
+      "Mueren también en la vida real",
+      "Vuelven al inicio",
+      "Pierden su inventario"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-307",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿A qué gremio pertenece Asuna durante la aventura en Aincrad?",
+    "answer": "Caballeros de la Hermandad de Sangre",
+    "options": [
+      "Caballeros de la Hermandad de Sangre",
+      "Moonlit Black Cats",
+      "Laughing Coffin"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-308",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué habilidad de combate secreta recibe Kirito en SAO?",
+    "answer": "Espadas dobles",
+    "options": [
+      "Espadas dobles",
+      "Magia curativa",
+      "Tiro de precisión"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-309",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué es Yui originalmente?",
+    "answer": "Una inteligencia artificial",
+    "options": [
+      "Una inteligencia artificial",
+      "Una jugadora profesional",
+      "Una administradora humana"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-310",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué espadachín pelirrojo conoce Kirito al comienzo del primer juego?",
+    "answer": "Klein",
+    "options": [
+      "Klein",
+      "Agil",
+      "Heathcliff"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-311",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué personaje regenta un negocio de artículos en Aincrad?",
+    "answer": "Agil",
+    "options": [
+      "Agil",
+      "Kibaou",
+      "Klein"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-312",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Quién está detrás del avatar Leafa?",
+    "answer": "Suguha Kirigaya",
+    "options": [
+      "Suguha Kirigaya",
+      "Shino Asada",
+      "Rika Shinozaki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-313",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿En qué videojuego aparecen razas de hadas capaces de volar?",
+    "answer": "ALfheim Online",
+    "options": [
+      "ALfheim Online",
+      "Gun Gale Online",
+      "Sword Art Online"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-314",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué arma caracteriza a Sinon en Gun Gale Online?",
+    "answer": "Rifle de francotirador",
+    "options": [
+      "Rifle de francotirador",
+      "Espada de dos manos",
+      "Ballesta"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-315",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "question": "¿Qué apodo recibe Yuuki Konno por su destreza en combate?",
+    "answer": "Absolute Sword",
+    "options": [
+      "Absolute Sword",
+      "Black Swordsman",
+      "Lightning Flash"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Sword_Art_Online_characters"
+  },
+  {
+    "id": "anime-316",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué elemento utiliza Natsu como Dragon Slayer?",
+    "answer": "Fuego",
+    "options": [
+      "Fuego",
+      "Agua",
+      "Hierro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-317",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué magia permite a Lucy invocar aliados mediante llaves?",
+    "answer": "Magia de espíritus celestiales",
+    "options": [
+      "Magia de espíritus celestiales",
+      "Magia de hielo",
+      "Magia de sombras"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-318",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Cómo se llama el Exceed azul que acompaña a Natsu?",
+    "answer": "Happy",
+    "options": [
+      "Happy",
+      "Panther Lily",
+      "Carla"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-319",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué material moldea Gray con su magia?",
+    "answer": "Hielo",
+    "options": [
+      "Hielo",
+      "Madera",
+      "Acero"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-320",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué magia utiliza Erza para cambiar rápidamente de armadura?",
+    "answer": "Requip",
+    "options": [
+      "Requip",
+      "Take Over",
+      "Ice-Make"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-321",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿De qué elemento es Dragon Slayer Wendy Marvell?",
+    "answer": "Aire",
+    "options": [
+      "Aire",
+      "Fuego",
+      "Hierro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-322",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Cómo se llama la Exceed blanca que acompaña a Wendy?",
+    "answer": "Carla",
+    "options": [
+      "Carla",
+      "Marl",
+      "Lisanna"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-323",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Quién dirige Fairy Tail al inicio del anime?",
+    "answer": "Makarov Dreyar",
+    "options": [
+      "Makarov Dreyar",
+      "Gildarts Clive",
+      "Jose Porla"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-324",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué Dragon Slayer puede alimentarse de hierro?",
+    "answer": "Gajeel Redfox",
+    "options": [
+      "Gajeel Redfox",
+      "Sting Eucliffe",
+      "Rogue Cheney"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-325",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué elemento controla Juvia Lockser?",
+    "answer": "Agua",
+    "options": [
+      "Agua",
+      "Arena",
+      "Rayo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-326",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿En qué ciudad se encuentra la sede principal de Fairy Tail?",
+    "answer": "Magnolia",
+    "options": [
+      "Magnolia",
+      "Crocus",
+      "Hargeon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-327",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué dragón crio a Natsu?",
+    "answer": "Igneel",
+    "options": [
+      "Igneel",
+      "Metalicana",
+      "Grandine"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-328",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué elemento caracteriza la magia de Laxus Dreyar?",
+    "answer": "Rayo",
+    "options": [
+      "Rayo",
+      "Hielo",
+      "Oscuridad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-329",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Qué transformación demoníaca emplea Mirajane?",
+    "answer": "Satan Soul",
+    "options": [
+      "Satan Soul",
+      "Dragon Force",
+      "Ice Shell"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-330",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "question": "¿Quién es el abuelo de Laxus?",
+    "answer": "Makarov",
+    "options": [
+      "Makarov",
+      "Gildarts",
+      "Precht"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Fairy_Tail_characters"
+  },
+  {
+    "id": "anime-331",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Quién protagoniza Blue Lock?",
+    "answer": "Yoichi Isagi",
+    "options": [
+      "Yoichi Isagi",
+      "Rin Itoshi",
+      "Reo Mikage"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-332",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Quién dirige el entrenamiento del proyecto Blue Lock?",
+    "answer": "Jinpachi Ego",
+    "options": [
+      "Jinpachi Ego",
+      "Anri Teieri",
+      "Sae Itoshi"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-333",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Qué representante impulsa el proyecto dentro de la federación japonesa?",
+    "answer": "Anri Teieri",
+    "options": [
+      "Anri Teieri",
+      "Jinpachi Ego",
+      "Reo Mikage"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-334",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Qué posición busca perfeccionar el proyecto Blue Lock?",
+    "answer": "Delantero",
+    "options": [
+      "Delantero",
+      "Portero",
+      "Árbitro"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-335",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿En qué equipo empieza Isagi la primera selección?",
+    "answer": "Equipo Z",
+    "options": [
+      "Equipo Z",
+      "Equipo X",
+      "Equipo V"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-336",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Qué jugador habla de un monstruo interior y destaca por su regate?",
+    "answer": "Meguru Bachira",
+    "options": [
+      "Meguru Bachira",
+      "Jingo Raichi",
+      "Gin Gagamaru"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-337",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Quién destaca por su extraordinaria velocidad de carrera?",
+    "answer": "Hyoma Chigiri",
+    "options": [
+      "Hyoma Chigiri",
+      "Shoei Barou",
+      "Ikki Niko"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-338",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Qué jugador pelirrojo destaca por su potente disparo de zurda?",
+    "answer": "Rensuke Kunigami",
+    "options": [
+      "Rensuke Kunigami",
+      "Wataru Kuon",
+      "Asahi Naruhaya"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-339",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Qué delantero se autoproclama rey?",
+    "answer": "Shoei Barou",
+    "options": [
+      "Shoei Barou",
+      "Seishiro Nagi",
+      "Rin Itoshi"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-340",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Quién sobresale por su control del balón al recibir pases difíciles?",
+    "answer": "Seishiro Nagi",
+    "options": [
+      "Seishiro Nagi",
+      "Jingo Raichi",
+      "Gurimu Igarashi"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-341",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Qué joven heredero rico convence a Nagi para jugar al fútbol?",
+    "answer": "Reo Mikage",
+    "options": [
+      "Reo Mikage",
+      "Zantetsu Tsurugi",
+      "Yoichi Isagi"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-342",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Cómo se llama el hermano menor de Sae Itoshi?",
+    "answer": "Rin",
+    "options": [
+      "Rin",
+      "Jyubei",
+      "Tabito"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-343",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿En qué país europeo juega Sae Itoshi durante su etapa de formación internacional?",
+    "answer": "España",
+    "options": [
+      "España",
+      "Italia",
+      "Inglaterra"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-344",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Quién actúa como portero de Blue Lock contra la selección sub-20?",
+    "answer": "Gin Gagamaru",
+    "options": [
+      "Gin Gagamaru",
+      "Ikki Niko",
+      "Meguru Bachira"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-345",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "question": "¿Qué delantero de temperamento explosivo juega junto a Sae en el partido contra Blue Lock?",
+    "answer": "Ryusei Shidou",
+    "options": [
+      "Ryusei Shidou",
+      "Hyoma Chigiri",
+      "Seishiro Nagi"
+    ],
+    "source": "https://us.oricon-group.com/news/2320/"
+  },
+  {
+    "id": "anime-346",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué rango tiene Sung Jinwoo cuando comienza el anime?",
+    "answer": "E",
+    "options": [
+      "E",
+      "S",
+      "C"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-347",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué figura gigantesca preside el templo de la doble mazmorra?",
+    "answer": "Una estatua divina",
+    "options": [
+      "Una estatua divina",
+      "Un dragón",
+      "Un gigante de hielo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-348",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué mecanismo permite a Jinwoo subir de nivel mediante misiones?",
+    "answer": "El Sistema",
+    "options": [
+      "El Sistema",
+      "El Gremio Blanco",
+      "La Asociación de Cazadores"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-349",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Cómo se llama el compañero adinerado que se une a Jinwoo?",
+    "answer": "Yoo Jinho",
+    "options": [
+      "Yoo Jinho",
+      "Woo Jinchul",
+      "Baek Yoonho"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-350",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué cazadora de rango S destaca como espadachina?",
+    "answer": "Cha Hae-In",
+    "options": [
+      "Cha Hae-In",
+      "Lee Joohee",
+      "Sung Jinah"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-351",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Cómo se llama el caballero de armadura roja convertido en sombra?",
+    "answer": "Igris",
+    "options": [
+      "Igris",
+      "Iron",
+      "Tank"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-352",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué cazador veterano pierde un brazo en la doble mazmorra?",
+    "answer": "Song Chi-yul",
+    "options": [
+      "Song Chi-yul",
+      "Go Gunhee",
+      "Choi Jong-In"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-353",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué especialidad tiene Lee Joohee?",
+    "answer": "Curación",
+    "options": [
+      "Curación",
+      "Invocación",
+      "Combate con arco"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-354",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Cómo se llama la hermana pequeña de Jinwoo?",
+    "answer": "Jinah",
+    "options": [
+      "Jinah",
+      "Joohee",
+      "Hae-In"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-355",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Quién preside la Asociación Coreana de Cazadores?",
+    "answer": "Go Gunhee",
+    "options": [
+      "Go Gunhee",
+      "Baek Yoonho",
+      "Yoo Jinho"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-356",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Quién dirige el gremio Tigre Blanco?",
+    "answer": "Baek Yoonho",
+    "options": [
+      "Baek Yoonho",
+      "Choi Jong-In",
+      "Go Gunhee"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-357",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué cazador de rango S domina la magia de fuego y dirige el gremio de Cazadores?",
+    "answer": "Choi Jong-In",
+    "options": [
+      "Choi Jong-In",
+      "Woo Jinchul",
+      "Song Chi-yul"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-358",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Quién trabaja como inspector de la Asociación de Cazadores?",
+    "answer": "Woo Jinchul",
+    "options": [
+      "Woo Jinchul",
+      "Yoo Jinho",
+      "Igris"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-359",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué tipo de ejército puede formar Jinwoo con los enemigos derrotados?",
+    "answer": "Un ejército de sombras",
+    "options": [
+      "Un ejército de sombras",
+      "Un ejército de robots",
+      "Un ejército de golems"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-360",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "question": "¿Qué título está vinculado a la nueva clase de Jinwoo tras su misión de cambio de profesión?",
+    "answer": "Monarca de las Sombras",
+    "options": [
+      "Monarca de las Sombras",
+      "Monarca de las Llamas",
+      "Monarca de los Dragones"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Solo_Leveling"
+  },
+  {
+    "id": "anime-361",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿A qué raza pertenece Frieren?",
+    "answer": "Elfos",
+    "options": [
+      "Elfos",
+      "Enanos",
+      "Humanos"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-362",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Cómo se llama el héroe que lideró el grupo original que derrotó al Rey Demonio?",
+    "answer": "Himmel",
+    "options": [
+      "Himmel",
+      "Stark",
+      "Eisen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-363",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué miembro del grupo original ejercía de sacerdote?",
+    "answer": "Heiter",
+    "options": [
+      "Heiter",
+      "Himmel",
+      "Eisen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-364",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué raza tiene Eisen?",
+    "answer": "Enano",
+    "options": [
+      "Enano",
+      "Elfo",
+      "Humano"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-365",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿A quién crio Heiter antes de que se convirtiera en aprendiz de Frieren?",
+    "answer": "Fern",
+    "options": [
+      "Fern",
+      "Übel",
+      "Lawine"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-366",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Quién entrenó a Stark para convertirse en guerrero?",
+    "answer": "Eisen",
+    "options": [
+      "Eisen",
+      "Himmel",
+      "Heiter"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-367",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué maga fue maestra de Frieren siglos atrás?",
+    "answer": "Flamme",
+    "options": [
+      "Flamme",
+      "Fern",
+      "Aura"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-368",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Cómo se llama la poderosa elfa que fue maestra de Flamme?",
+    "answer": "Serie",
+    "options": [
+      "Serie",
+      "Sense",
+      "Lernen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-369",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué demonio emplea una balanza para controlar a sus víctimas?",
+    "answer": "Aura",
+    "options": [
+      "Aura",
+      "Qual",
+      "Lügner"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-370",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué sacerdote se une temporalmente al grupo de Frieren?",
+    "answer": "Sein",
+    "options": [
+      "Sein",
+      "Heiter",
+      "Denken"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-371",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿A qué destino viaja Frieren para intentar reencontrarse con las almas de los difuntos?",
+    "answer": "Aureole",
+    "options": [
+      "Aureole",
+      "Äußerst",
+      "Graf Granat"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-372",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué demonio desarrolló originalmente el hechizo Zoltraak?",
+    "answer": "Qual",
+    "options": [
+      "Qual",
+      "Aura",
+      "Draht"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-373",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué monstruo suele engañar a Frieren simulando ser un cofre?",
+    "answer": "Un mímico",
+    "options": [
+      "Un mímico",
+      "Un gólem",
+      "Una quimera"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-374",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿Qué hechizo de Flamme aprecia especialmente Frieren?",
+    "answer": "Crear un campo de flores",
+    "options": [
+      "Crear un campo de flores",
+      "Transformar piedra en oro",
+      "Invocar rayos"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-375",
+    "series": "Frieren",
+    "badge": "🪄",
+    "question": "¿A qué categoría aspira Fern en el examen de magia de Äußerst?",
+    "answer": "Maga de primera clase",
+    "options": [
+      "Maga de primera clase",
+      "Maga de tercera clase",
+      "Guerrera de rango S"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Frieren"
+  },
+  {
+    "id": "anime-376",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿A qué se dedica Kafka Hibino antes de incorporarse a la Fuerza de Defensa?",
+    "answer": "Limpiar restos de kaiju",
+    "options": [
+      "Limpiar restos de kaiju",
+      "Diseñar armas",
+      "Pilotar aviones"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-377",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué amiga de la infancia de Kafka dirige la tercera división?",
+    "answer": "Mina Ashiro",
+    "options": [
+      "Mina Ashiro",
+      "Kikoru Shinomiya",
+      "Konomi Okonogi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-378",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué joven compañero de limpieza decide ingresar en la Fuerza de Defensa?",
+    "answer": "Reno Ichikawa",
+    "options": [
+      "Reno Ichikawa",
+      "Haruichi Izumo",
+      "Gen Narumi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-379",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué recluta prodigio es hija de Isao Shinomiya?",
+    "answer": "Kikoru",
+    "options": [
+      "Kikoru",
+      "Mina",
+      "Konomi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-380",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué armas utiliza principalmente el vicecapitán Hoshina en combate cercano?",
+    "answer": "Espadas",
+    "options": [
+      "Espadas",
+      "Cañones",
+      "Arcos"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-381",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿En qué tipo de combate destaca Mina Ashiro?",
+    "answer": "Ataques a larga distancia",
+    "options": [
+      "Ataques a larga distancia",
+      "Combate con látigos",
+      "Artes marciales sin armas"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-382",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué cargo tiene Isao Shinomiya?",
+    "answer": "Director general de la Fuerza de Defensa",
+    "options": [
+      "Director general de la Fuerza de Defensa",
+      "Capitán de la tercera división",
+      "Jefe del equipo de limpieza"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-383",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Quién es el capitán de la primera división?",
+    "answer": "Gen Narumi",
+    "options": [
+      "Gen Narumi",
+      "Soshiro Hoshina",
+      "Reno Ichikawa"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-384",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿En qué kaiju se transforma Kafka?",
+    "answer": "Kaiju n.º 8",
+    "options": [
+      "Kaiju n.º 8",
+      "Kaiju n.º 9",
+      "Kaiju n.º 10"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-385",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué kaiju inteligente puede adoptar apariencias humanas y hablar?",
+    "answer": "Kaiju n.º 9",
+    "options": [
+      "Kaiju n.º 9",
+      "Kaiju n.º 6",
+      "Kaiju n.º 10"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-386",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué kaiju lidera el ataque a la base de Tachikawa durante la primera temporada?",
+    "answer": "Kaiju n.º 10",
+    "options": [
+      "Kaiju n.º 10",
+      "Kaiju n.º 4",
+      "Kaiju n.º 2"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-387",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué recluta rivaliza especialmente con Reno?",
+    "answer": "Iharu Furuhashi",
+    "options": [
+      "Iharu Furuhashi",
+      "Aoi Kaguragi",
+      "Haruichi Izumo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-388",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué recluta pertenece a la familia de un fabricante de armas antikaiju?",
+    "answer": "Haruichi Izumo",
+    "options": [
+      "Haruichi Izumo",
+      "Reno Ichikawa",
+      "Iharu Furuhashi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-389",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Qué recluta formó parte de las Fuerzas de Autodefensa japonesas?",
+    "answer": "Aoi Kaguragi",
+    "options": [
+      "Aoi Kaguragi",
+      "Kafka Hibino",
+      "Reno Ichikawa"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-390",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "question": "¿Quién coordina operaciones como operadora de la tercera división?",
+    "answer": "Konomi Okonogi",
+    "options": [
+      "Konomi Okonogi",
+      "Kikoru Shinomiya",
+      "Mina Ashiro"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Kaiju_No._8_characters"
+  },
+  {
+    "id": "anime-391",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Cómo se llama el protagonista científico de Dr. Stone?",
+    "answer": "Senku Ishigami",
+    "options": [
+      "Senku Ishigami",
+      "Taiju Oki",
+      "Chrome"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-392",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Cuánto tiempo transcurre aproximadamente desde la petrificación inicial hasta que Senku despierta?",
+    "answer": "3700 años",
+    "options": [
+      "3700 años",
+      "370 años",
+      "37 años"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-393",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué amigo de Senku destaca por su fuerza y resistencia física?",
+    "answer": "Taiju",
+    "options": [
+      "Taiju",
+      "Gen",
+      "Chrome"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-394",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué amiga de Senku destaca por su habilidad con las manualidades?",
+    "answer": "Yuzuriha",
+    "options": [
+      "Yuzuriha",
+      "Kohaku",
+      "Suika"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-395",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué luchador es conocido como el estudiante de instituto más fuerte?",
+    "answer": "Tsukasa Shishio",
+    "options": [
+      "Tsukasa Shishio",
+      "Kinro",
+      "Magma"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-396",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué habitante de la aldea se considera hechicero antes de aprender ciencia con Senku?",
+    "answer": "Chrome",
+    "options": [
+      "Chrome",
+      "Kaseki",
+      "Ginro"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-397",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué guerrera es hermana menor de Ruri?",
+    "answer": "Kohaku",
+    "options": [
+      "Kohaku",
+      "Suika",
+      "Nikki"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-398",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué función ocupa Ruri en la aldea Ishigami?",
+    "answer": "Sacerdotisa",
+    "options": [
+      "Sacerdotisa",
+      "Herrera",
+      "Guardiana del puente"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-399",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué fruta utiliza Suika como casco característico?",
+    "answer": "Sandía",
+    "options": [
+      "Sandía",
+      "Melón",
+      "Calabaza"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-400",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué personaje es un mentalista profesional?",
+    "answer": "Gen Asagiri",
+    "options": [
+      "Gen Asagiri",
+      "Ryusui Nanami",
+      "Tsukasa Shishio"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-401",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué anciano artesano ayuda a fabricar los inventos de Senku?",
+    "answer": "Kaseki",
+    "options": [
+      "Kaseki",
+      "Byakuya",
+      "Kokuyo"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-402",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué guardián de la aldea necesita gafas por su mala visión?",
+    "answer": "Kinro",
+    "options": [
+      "Kinro",
+      "Ginro",
+      "Magma"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-403",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Cómo se llama el hermano menor de Kinro?",
+    "answer": "Ginro",
+    "options": [
+      "Ginro",
+      "Chrome",
+      "Taiju"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-404",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Qué navegante se despetrifica para ayudar a construir un barco?",
+    "answer": "Ryusui Nanami",
+    "options": [
+      "Ryusui Nanami",
+      "Ukyo Saionji",
+      "Gen Asagiri"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-405",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "question": "¿Cómo se llama el bando que Senku funda para reconstruir la civilización mediante la ciencia?",
+    "answer": "Reino de la Ciencia",
+    "options": [
+      "Reino de la Ciencia",
+      "Imperio de Tsukasa",
+      "Reino de Petrificación"
+    ],
+    "source": "https://www.crunchyroll.com/news/guides/2025/2/22/dr-stone-character-guide"
+  },
+  {
+    "id": "anime-406",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué niña pelirroja lidera el plan para salvar a todos los niños?",
+    "answer": "Emma",
+    "options": [
+      "Emma",
+      "Gilda",
+      "Anna"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-407",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué niño de cabello blanco sobresale por su inteligencia estratégica?",
+    "answer": "Norman",
+    "options": [
+      "Norman",
+      "Ray",
+      "Don"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-408",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué niño de cabello negro es uno de los tres mayores de Grace Field?",
+    "answer": "Ray",
+    "options": [
+      "Ray",
+      "Phil",
+      "Nat"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-409",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Cómo se llama la cuidadora a la que los niños llaman Mamá?",
+    "answer": "Isabella",
+    "options": [
+      "Isabella",
+      "Krone",
+      "Carol"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-410",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Cómo se llama el orfanato en el que viven al principio?",
+    "answer": "Grace Field House",
+    "options": [
+      "Grace Field House",
+      "Goldy Pond",
+      "Hope Field Academy"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-411",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿En qué parte del cuerpo tienen los niños un número identificativo?",
+    "answer": "Cuello",
+    "options": [
+      "Cuello",
+      "Muñeca",
+      "Espalda"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-412",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Para quién crían realmente a los niños del orfanato?",
+    "answer": "Demonios",
+    "options": [
+      "Demonios",
+      "Científicos",
+      "Gigantes"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-413",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué juguete lleva Conny y origina el descubrimiento de la verdad?",
+    "answer": "Un conejo de peluche",
+    "options": [
+      "Un conejo de peluche",
+      "Un oso de madera",
+      "Una muñeca"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-414",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué mujer llega para ayudar a Isabella a vigilar a los niños?",
+    "answer": "Hermana Krone",
+    "options": [
+      "Hermana Krone",
+      "Hermana Anna",
+      "Hermana Carol"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-415",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué niño impulsivo ayuda en los preparativos de la fuga junto a Gilda?",
+    "answer": "Don",
+    "options": [
+      "Don",
+      "Lannion",
+      "Thoma"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-416",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué niña con gafas colabora en el plan de huida?",
+    "answer": "Gilda",
+    "options": [
+      "Gilda",
+      "Emma",
+      "Conny"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-417",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué niño de cuatro años recibe la confianza de Emma durante la huida?",
+    "answer": "Phil",
+    "options": [
+      "Phil",
+      "Nat",
+      "Don"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-418",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué autor deja mensajes codificados en libros de la biblioteca?",
+    "answer": "William Minerva",
+    "options": [
+      "William Minerva",
+      "Peter Ratri",
+      "James Moriarty"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-419",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué objeto con tecnología oculta consiguen gracias a Krone antes de escapar?",
+    "answer": "Un bolígrafo",
+    "options": [
+      "Un bolígrafo",
+      "Un reloj",
+      "Una brújula"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-420",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "question": "¿Qué actividad académica realizan los niños regularmente para evaluar su capacidad?",
+    "answer": "Pruebas de inteligencia",
+    "options": [
+      "Pruebas de inteligencia",
+      "Competiciones de baile",
+      "Exámenes de natación"
+    ],
+    "source": "https://neverland-animeusa.com/1st/character/"
+  },
+  {
+    "id": "anime-421",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Cómo se llama el joven transportado a otro mundo?",
+    "answer": "Subaru Natsuki",
+    "options": [
+      "Subaru Natsuki",
+      "Reinhard van Astrea",
+      "Otto Suwen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-422",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué habilidad devuelve a Subaru a un punto previo tras morir?",
+    "answer": "Retorno por muerte",
+    "options": [
+      "Retorno por muerte",
+      "Viaje astral",
+      "Teletransporte"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-423",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿A qué raza pertenece Emilia?",
+    "answer": "Semielfa",
+    "options": [
+      "Semielfa",
+      "Enana",
+      "Oni"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-424",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Cómo se llama el espíritu de aspecto felino que acompaña a Emilia?",
+    "answer": "Puck",
+    "options": [
+      "Puck",
+      "Packard",
+      "Patrasche"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-425",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué sirvienta oni tiene el cabello azul?",
+    "answer": "Rem",
+    "options": [
+      "Rem",
+      "Ram",
+      "Frederica"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-426",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué hermana gemela tiene el cabello rosa?",
+    "answer": "Ram",
+    "options": [
+      "Ram",
+      "Rem",
+      "Petra"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-427",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Quién custodia la biblioteca prohibida de la mansión?",
+    "answer": "Beatrice",
+    "options": [
+      "Beatrice",
+      "Emilia",
+      "Priscilla"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-428",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué excéntrico noble es dueño de la mansión donde trabaja Subaru?",
+    "answer": "Roswaal",
+    "options": [
+      "Roswaal",
+      "Crusch",
+      "Reinhard"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-429",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Quién ostenta el título de Santo de la Espada?",
+    "answer": "Reinhard van Astrea",
+    "options": [
+      "Reinhard van Astrea",
+      "Julius Juukulius",
+      "Wilhelm van Astrea"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-430",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué joven ladrona roba la insignia de Emilia al principio?",
+    "answer": "Felt",
+    "options": [
+      "Felt",
+      "Rem",
+      "Anastasia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-431",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿A qué aspira Emilia al participar en la selección real de Lugunica?",
+    "answer": "Convertirse en gobernante",
+    "options": [
+      "Convertirse en gobernante",
+      "Dirigir el culto de la bruja",
+      "Ser sacerdotisa"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-432",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Cómo se llama la Bruja de la Envidia?",
+    "answer": "Satella",
+    "options": [
+      "Satella",
+      "Echidna",
+      "Minerva"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-433",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué pecado representa Petelgeuse en el Culto de la Bruja?",
+    "answer": "Pereza",
+    "options": [
+      "Pereza",
+      "Orgullo",
+      "Avaricia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-434",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué candidata real lleva el apellido Karsten?",
+    "answer": "Crusch",
+    "options": [
+      "Crusch",
+      "Priscilla",
+      "Anastasia"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-435",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "question": "¿Qué habilidad especial posee Otto Suwen?",
+    "answer": "Comunicarse con animales",
+    "options": [
+      "Comunicarse con animales",
+      "Detener el tiempo",
+      "Crear clones"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_Re%3AZero_characters"
+  },
+  {
+    "id": "anime-436",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Cómo llaman los alumnos a su profesor amarillo de tentáculos?",
+    "answer": "Koro-sensei",
+    "options": [
+      "Koro-sensei",
+      "Karasuma",
+      "Takaoka"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-437",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué velocidad máxima anuncia Koro-sensei?",
+    "answer": "Mach 20",
+    "options": [
+      "Mach 20",
+      "Mach 5",
+      "Mach 2"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-438",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿A qué clase imparte lecciones Koro-sensei?",
+    "answer": "3-E",
+    "options": [
+      "3-E",
+      "3-A",
+      "2-B"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-439",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Cómo se llama el centro educativo de los protagonistas?",
+    "answer": "Kunugigaoka",
+    "options": [
+      "Kunugigaoka",
+      "Shuchiin",
+      "Karasuno"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-440",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué alumno de cabello azul destaca por su talento para asesinar?",
+    "answer": "Nagisa Shiota",
+    "options": [
+      "Nagisa Shiota",
+      "Karma Akabane",
+      "Yuma Isogai"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-441",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué alumno pelirrojo regresa tras una suspensión disciplinaria?",
+    "answer": "Karma Akabane",
+    "options": [
+      "Karma Akabane",
+      "Tomohito Sugino",
+      "Ryoma Terasaka"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-442",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué alumna es conocida por su cabello verde al inicio?",
+    "answer": "Kaede Kayano",
+    "options": [
+      "Kaede Kayano",
+      "Rio Nakamura",
+      "Yukiko Kanzaki"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-443",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué agente del gobierno enseña educación física a la clase?",
+    "answer": "Tadaomi Karasuma",
+    "options": [
+      "Tadaomi Karasuma",
+      "Gakuho Asano",
+      "Akira Takaoka"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-444",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué asesina extranjera se convierte en profesora de idiomas?",
+    "answer": "Irina Jelavic",
+    "options": [
+      "Irina Jelavic",
+      "Aguri Yukimura",
+      "Kaede Kayano"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-445",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué alumna es en realidad una inteligencia artificial?",
+    "answer": "Ritsu",
+    "options": [
+      "Ritsu",
+      "Hinano Kurahashi",
+      "Megu Kataoka"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-446",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué alumno transferido posee tentáculos para combatir a Koro-sensei?",
+    "answer": "Itona Horibe",
+    "options": [
+      "Itona Horibe",
+      "Yuma Isogai",
+      "Ryunosuke Chiba"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-447",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿En qué mes deben culminar los alumnos su misión antes de la graduación?",
+    "answer": "Marzo",
+    "options": [
+      "Marzo",
+      "Julio",
+      "Diciembre"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-448",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué porcentaje aproximado de la Luna desaparece antes del inicio de las clases?",
+    "answer": "70 %",
+    "options": [
+      "70 %",
+      "10 %",
+      "40 %"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-449",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Qué tipo de armas pueden dañar eficazmente los tentáculos de Koro-sensei?",
+    "answer": "Armas antisensei de material especial",
+    "options": [
+      "Armas antisensei de material especial",
+      "Espadas de acero normales",
+      "Pistolas de agua"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  },
+  {
+    "id": "anime-450",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "question": "¿Quién es el padre de Gakushu Asano y dirige la escuela?",
+    "answer": "Gakuho Asano",
+    "options": [
+      "Gakuho Asano",
+      "Tadaomi Karasuma",
+      "Akira Takaoka"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+  }
+]

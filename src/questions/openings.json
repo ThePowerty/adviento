@@ -1,0 +1,548 @@
+[
+  {
+    "id": "openings-001",
+    "series": "One Piece",
+    "badge": "☠️",
+    "youtubeId": "YoeP9w5UIlg",
+    "start": 5,
+    "end": 18,
+    "options": [
+      "One Piece",
+      "Naruto",
+      "Hunter × Hunter"
+    ],
+    "song": "We Are!"
+  },
+  {
+    "id": "openings-002",
+    "series": "Naruto",
+    "badge": "🍥",
+    "youtubeId": "2upuBiEiXDk",
+    "start": 4,
+    "end": 17,
+    "options": [
+      "Black Clover",
+      "Kimetsu no Yaiba",
+      "Naruto"
+    ],
+    "song": "Blue Bird"
+  },
+  {
+    "id": "openings-003",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "youtubeId": "U_rWZK_8vUY",
+    "start": 7,
+    "end": 20,
+    "options": [
+      "Spy × Family",
+      "El diario de la boticaria",
+      "Mashle"
+    ],
+    "song": "Mixed Nuts"
+  },
+  {
+    "id": "openings-004",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "youtubeId": "pmanD_s7G3U",
+    "start": 5,
+    "end": 18,
+    "options": [
+      "My Hero Academia",
+      "Kimetsu no Yaiba",
+      "Black Clover"
+    ],
+    "song": "Gurenge"
+  },
+  {
+    "id": "openings-005",
+    "series": "Hunter × Hunter",
+    "badge": "🎣",
+    "youtubeId": "sN_DBDSol6o",
+    "start": 5,
+    "end": 18,
+    "options": [
+      "Hunter × Hunter",
+      "One Piece",
+      "Naruto"
+    ]
+  },
+  {
+    "id": "openings-006",
+    "series": "My Hero Academia",
+    "badge": "💥",
+    "youtubeId": "9aJVr5tTTWk",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Black Clover",
+      "My Hero Academia",
+      "Mashle"
+    ],
+    "song": "Peace Sign"
+  },
+  {
+    "id": "openings-007",
+    "series": "Black Clover",
+    "badge": "🍀",
+    "youtubeId": "XMeQeIG_rQg",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Kimetsu no Yaiba",
+      "Black Clover",
+      "My Hero Academia"
+    ],
+    "song": "Black Catcher"
+  },
+  {
+    "id": "openings-008",
+    "series": "Naruto",
+    "badge": "🍥",
+    "youtubeId": "zVgKnfN9i34",
+    "start": 7,
+    "end": 20,
+    "options": [
+      "Naruto",
+      "Hunter × Hunter",
+      "One Piece"
+    ],
+    "song": "Silhouette"
+  },
+  {
+    "id": "openings-010",
+    "series": "One Piece",
+    "badge": "☠️",
+    "youtubeId": "PwVT67T5Xt4",
+    "song": "OVER THE TOP",
+    "start": 9,
+    "end": 22,
+    "options": [
+      "One Piece",
+      "Black Clover",
+      "My Hero Academia"
+    ],
+    "source": "https://www.youtube.com/watch?v=PwVT67T5Xt4"
+  },
+  {
+    "id": "openings-012",
+    "series": "Naruto",
+    "badge": "🍥",
+    "youtubeId": "GBE1VkrL8b0",
+    "song": "GO!!!",
+    "start": 9,
+    "end": 22,
+    "options": [
+      "Naruto",
+      "Black Clover",
+      "My Hero Academia"
+    ],
+    "source": "https://www.youtube.com/watch?v=GBE1VkrL8b0"
+  },
+  {
+    "id": "openings-021",
+    "series": "Spy × Family",
+    "badge": "🥜",
+    "youtubeId": "gz--GkzpAf8",
+    "song": "Kura Kura",
+    "start": 9,
+    "end": 22,
+    "options": [
+      "Spy × Family",
+      "Mashle",
+      "My Hero Academia"
+    ],
+    "source": "https://www.youtube.com/watch?v=gz--GkzpAf8"
+  },
+  {
+    "id": "openings-024",
+    "series": "Kimetsu no Yaiba",
+    "badge": "🎋",
+    "youtubeId": "Jb6Zlg30rgk",
+    "song": "Kizuna no Kiseki",
+    "start": 13,
+    "end": 26,
+    "options": [
+      "Kimetsu no Yaiba",
+      "My Hero Academia",
+      "Black Clover"
+    ],
+    "source": "https://www.youtube.com/watch?v=Jb6Zlg30rgk"
+  },
+  {
+    "id": "openings-031",
+    "series": "El diario de la boticaria",
+    "badge": "🌿",
+    "youtubeId": "29pmd1QiK-4",
+    "song": "Ambivalent",
+    "start": 9,
+    "end": 22,
+    "options": [
+      "El diario de la boticaria",
+      "Spy × Family",
+      "That Time I Got Reincarnated as a Slime"
+    ],
+    "source": "https://www.youtube.com/watch?v=29pmd1QiK-4"
+  },
+  {
+    "id": "openings-034",
+    "series": "Mashle",
+    "badge": "🥐",
+    "youtubeId": "9rVKos-oGnQ",
+    "song": "Bling-Bang-Bang-Born",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Mashle",
+      "Black Clover",
+      "Spy × Family"
+    ],
+    "source": "https://www.youtube.com/watch?v=9rVKos-oGnQ"
+  },
+  {
+    "id": "openings-035",
+    "series": "Mashle",
+    "badge": "🥐",
+    "youtubeId": "jV39oijHOpk",
+    "song": "Knock Out",
+    "start": 16,
+    "end": 29,
+    "options": [
+      "Mashle",
+      "My Hero Academia",
+      "Naruto"
+    ],
+    "source": "https://www.youtube.com/watch?v=jV39oijHOpk"
+  },
+  {
+    "id": "openings-036",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "youtubeId": "ZhvUomsfG8o",
+    "song": "Nameless Story",
+    "start": 9,
+    "end": 22,
+    "options": [
+      "That Time I Got Reincarnated as a Slime",
+      "Black Clover",
+      "Hunter × Hunter"
+    ],
+    "source": "https://www.youtube.com/watch?v=ZhvUomsfG8o"
+  },
+  {
+    "id": "openings-038",
+    "series": "That Time I Got Reincarnated as a Slime",
+    "badge": "💧",
+    "youtubeId": "XQqQqK9ufo8",
+    "song": "Storyteller",
+    "start": 10,
+    "end": 23,
+    "options": [
+      "That Time I Got Reincarnated as a Slime",
+      "Kimetsu no Yaiba",
+      "Mashle"
+    ],
+    "source": "https://www.youtube.com/watch?v=XQqQqK9ufo8"
+  },
+  {
+    "id": "openings-040",
+    "series": "Sargento Keroro",
+    "badge": "🐸",
+    "youtubeId": "px8sOSAKspQ",
+    "song": "Kero! to March",
+    "start": 9,
+    "end": 22,
+    "options": [
+      "Sargento Keroro",
+      "Spy × Family",
+      "One Piece"
+    ],
+    "source": "https://www.youtube.com/watch?v=px8sOSAKspQ"
+  },
+  {
+    "id": "openings-041",
+    "series": "Attack on Titan",
+    "badge": "⚔️",
+    "youtubeId": "8OkpRK2_gVs",
+    "song": "Guren no Yumiya",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Attack on Titan",
+      "Fullmetal Alchemist: Brotherhood",
+      "Vinland Saga"
+    ],
+    "source": "https://www.youtube.com/watch?v=8OkpRK2_gVs"
+  },
+  {
+    "id": "openings-042",
+    "series": "Death Note",
+    "badge": "📓",
+    "youtubeId": "D7MMMNTQ7H0",
+    "song": "The WORLD",
+    "start": 18,
+    "end": 31,
+    "options": [
+      "Death Note",
+      "Tokyo Ghoul",
+      "Code Geass"
+    ],
+    "source": "https://www.youtube.com/watch?v=D7MMMNTQ7H0"
+  },
+  {
+    "id": "openings-044",
+    "series": "Jujutsu Kaisen",
+    "badge": "🔮",
+    "youtubeId": "1tk1pqwrOys",
+    "song": "Kaikai Kitan",
+    "start": 14,
+    "end": 27,
+    "options": [
+      "Jujutsu Kaisen",
+      "Chainsaw Man",
+      "Kimetsu no Yaiba"
+    ],
+    "source": "https://www.youtube.com/watch?v=1tk1pqwrOys"
+  },
+  {
+    "id": "openings-045",
+    "series": "Chainsaw Man",
+    "badge": "🪚",
+    "youtubeId": "dFlDRhvM4L0",
+    "song": "KICK BACK",
+    "start": 7,
+    "end": 20,
+    "options": [
+      "Chainsaw Man",
+      "Tokyo Ghoul",
+      "Jujutsu Kaisen"
+    ],
+    "source": "https://www.youtube.com/watch?v=dFlDRhvM4L0"
+  },
+  {
+    "id": "openings-046",
+    "series": "Tokyo Ghoul",
+    "badge": "👁️",
+    "youtubeId": "7aMOurgDB-o",
+    "song": "Unravel",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Tokyo Ghoul",
+      "Death Note",
+      "Parasyte"
+    ],
+    "source": "https://www.youtube.com/watch?v=7aMOurgDB-o"
+  },
+  {
+    "id": "openings-047",
+    "series": "Bleach",
+    "badge": "⚔️",
+    "youtubeId": "wW9TwZdWpjw",
+    "song": "Asterisk",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Bleach",
+      "Naruto",
+      "Hunter × Hunter"
+    ],
+    "source": "https://www.youtube.com/watch?v=wW9TwZdWpjw"
+  },
+  {
+    "id": "openings-049",
+    "series": "Dragon Ball Super",
+    "badge": "🐉",
+    "youtubeId": "S7QsHpLU1Sw",
+    "song": "Limit Break x Survivor",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Dragon Ball Super",
+      "Dragon Ball Z",
+      "One Punch Man"
+    ],
+    "source": "https://www.youtube.com/watch?v=S7QsHpLU1Sw"
+  },
+  {
+    "id": "openings-050",
+    "series": "One Punch Man",
+    "badge": "👊",
+    "youtubeId": "QImBolnTVH8",
+    "song": "THE HERO!!",
+    "start": 20,
+    "end": 33,
+    "options": [
+      "One Punch Man",
+      "My Hero Academia",
+      "Mob Psycho 100"
+    ],
+    "source": "https://www.youtube.com/watch?v=QImBolnTVH8"
+  },
+  {
+    "id": "openings-051",
+    "series": "Mob Psycho 100",
+    "badge": "👻",
+    "youtubeId": "Bw-5Lka7gPE",
+    "song": "99",
+    "start": 7,
+    "end": 20,
+    "options": [
+      "Mob Psycho 100",
+      "One Punch Man",
+      "Jujutsu Kaisen"
+    ],
+    "source": "https://www.youtube.com/watch?v=Bw-5Lka7gPE"
+  },
+  {
+    "id": "openings-052",
+    "series": "Sword Art Online",
+    "badge": "🗡️",
+    "youtubeId": "1aPOj0ERTEc",
+    "song": "Crossing Field",
+    "start": 15,
+    "end": 28,
+    "options": [
+      "Sword Art Online",
+      "Re:Zero",
+      "Solo Leveling"
+    ],
+    "source": "https://www.youtube.com/watch?v=1aPOj0ERTEc"
+  },
+  {
+    "id": "openings-053",
+    "series": "Fairy Tail",
+    "badge": "🔥",
+    "youtubeId": "sCxyiE1pI0k",
+    "song": "Snow Fairy",
+    "start": 12,
+    "end": 25,
+    "options": [
+      "Fairy Tail",
+      "Black Clover",
+      "One Piece"
+    ],
+    "source": "https://www.youtube.com/watch?v=sCxyiE1pI0k"
+  },
+  {
+    "id": "openings-055",
+    "series": "Blue Lock",
+    "badge": "⚽",
+    "youtubeId": "ejzfqXA-bYY",
+    "song": "Chaos ga Kiwamaru",
+    "start": 18,
+    "end": 31,
+    "options": [
+      "Blue Lock",
+      "Haikyuu!!",
+      "Solo Leveling"
+    ],
+    "source": "https://www.youtube.com/watch?v=ejzfqXA-bYY"
+  },
+  {
+    "id": "openings-056",
+    "series": "Solo Leveling",
+    "badge": "🌘",
+    "youtubeId": "9KBl_UurkEc",
+    "song": "LEveL",
+    "start": 9,
+    "end": 22,
+    "options": [
+      "Solo Leveling",
+      "Sword Art Online",
+      "Kaiju No. 8"
+    ],
+    "source": "https://www.youtube.com/watch?v=9KBl_UurkEc"
+  },
+  {
+    "id": "openings-057",
+    "series": "Frieren",
+    "badge": "🪄",
+    "youtubeId": "QoGM9hCxr4k",
+    "song": "Yuusha",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Frieren",
+      "Violet Evergarden",
+      "El diario de la boticaria"
+    ],
+    "source": "https://www.youtube.com/watch?v=QoGM9hCxr4k"
+  },
+  {
+    "id": "openings-059",
+    "series": "Kaiju No. 8",
+    "badge": "🐲",
+    "youtubeId": "CFjI21M9wZs",
+    "song": "Abyss",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Kaiju No. 8",
+      "Attack on Titan",
+      "Solo Leveling"
+    ],
+    "source": "https://www.youtube.com/watch?v=CFjI21M9wZs"
+  },
+  {
+    "id": "openings-061",
+    "series": "Dr. Stone",
+    "badge": "🧪",
+    "youtubeId": "yQEUGxngQN4",
+    "song": "Good Morning World!",
+    "start": 20,
+    "end": 33,
+    "options": [
+      "Dr. Stone",
+      "One Piece",
+      "The Promised Neverland"
+    ],
+    "source": "https://www.youtube.com/watch?v=yQEUGxngQN4"
+  },
+  {
+    "id": "openings-062",
+    "series": "The Promised Neverland",
+    "badge": "🔑",
+    "youtubeId": "iIH38n1o6Kg",
+    "song": "Touch Off",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "The Promised Neverland",
+      "Death Note",
+      "Attack on Titan"
+    ],
+    "source": "https://www.youtube.com/watch?v=iIH38n1o6Kg"
+  },
+  {
+    "id": "openings-063",
+    "series": "Re:Zero",
+    "badge": "⌛",
+    "youtubeId": "0Vwwr3VGsYg",
+    "song": "Redo",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Re:Zero",
+      "Sword Art Online",
+      "That Time I Got Reincarnated as a Slime"
+    ],
+    "source": "https://www.youtube.com/watch?v=0Vwwr3VGsYg"
+  },
+  {
+    "id": "openings-068",
+    "series": "Assassination Classroom",
+    "badge": "🐙",
+    "youtubeId": "iug12DnMNHQ",
+    "song": "QUESTION",
+    "start": 8,
+    "end": 21,
+    "options": [
+      "Assassination Classroom",
+      "My Hero Academia",
+      "Spy × Family"
+    ],
+    "source": "https://www.youtube.com/watch?v=iug12DnMNHQ"
+  }
+]

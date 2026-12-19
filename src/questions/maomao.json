@@ -1,0 +1,642 @@
+[
+  {
+    "id": "maomao-001",
+    "clue": "A ti y una nota forman una infusión calmante (4)",
+    "answer": "TILA",
+    "definition": "infusión calmante",
+    "mechanism": "Charada: TI + LA (una nota musical)",
+    "letters": "L · A · I · T"
+  },
+  {
+    "id": "maomao-002",
+    "clue": "Tema con norte revuelto, planta digestiva (5)",
+    "answer": "MENTA",
+    "definition": "planta digestiva",
+    "mechanism": "Anagrama: TEMA + N, indicado por «revuelto»",
+    "letters": "A · T · N · E · M"
+  },
+  {
+    "id": "maomao-003",
+    "clue": "Planta para la piel oculta en una señAL O Etiqueta (4)",
+    "answer": "ALOE",
+    "definition": "planta para la piel",
+    "mechanism": "Palabra oculta en señAL O Etiqueta",
+    "letters": "O · E · A · L"
+  },
+  {
+    "id": "maomao-004",
+    "clue": "Ven, este, norte y oeste forman una sustancia tóxica (6)",
+    "answer": "VENENO",
+    "definition": "sustancia tóxica",
+    "mechanism": "Charada: VEN + E + N + O",
+    "letters": "N · O · E · V · N · E"
+  },
+  {
+    "id": "maomao-005",
+    "clue": "En contra, una nota y todo sin sus dos últimas letras forman el remedio del veneno (8)",
+    "answer": "ANTIDOTO",
+    "definition": "remedio del veneno",
+    "mechanism": "Charada: ANTI + DO + TO (TODO sin sus dos últimas letras)",
+    "letters": "O · T · I · D · A · O · T · N"
+  },
+  {
+    "id": "maomao-006",
+    "clue": "Raíz comestible oculta en una RABA NOcturna (6)",
+    "answer": "RABANO",
+    "definition": "raíz comestible",
+    "mechanism": "Palabra oculta en RABA NOcturna",
+    "letters": "A · O · B · N · R · A"
+  },
+  {
+    "id": "maomao-007",
+    "clue": "Remo y oro sin su última letra, revueltos, forman una planta aromática (6)",
+    "answer": "ROMERO",
+    "definition": "planta aromática",
+    "mechanism": "Anagrama de REMO + OR (ORO sin su última letra)",
+    "letters": "M · O · E · R · O · R"
+  },
+  {
+    "id": "maomao-008",
+    "clue": "Salón sin sus dos últimas letras da un condimento (3)",
+    "answer": "SAL",
+    "definition": "condimento",
+    "mechanism": "SALÓN sin sus dos últimas letras (ÓN)",
+    "letters": "L · S · A"
+  },
+  {
+    "id": "maomao-009",
+    "clue": "Lino con M revuelto, fruto ácido (5)",
+    "answer": "LIMON",
+    "definition": "fruta ácida",
+    "mechanism": "Anagrama de LINO + M, indicado por «revuelto»",
+    "letters": "O · L · N · I · M"
+  },
+  {
+    "id": "maomao-010",
+    "clue": "Planta con rosas: sol y ar revueltos (5)",
+    "answer": "ROSAL",
+    "definition": "planta con rosas",
+    "mechanism": "Anagrama de SOL + AR.",
+    "letters": "S · R · O · L · A"
+  },
+  {
+    "id": "maomao-011",
+    "clue": "Aroma de especia escondido en una grAN ISla (4)",
+    "answer": "ANIS",
+    "definition": "especia aromática",
+    "mechanism": "Palabra oculta en grAN ISla.",
+    "letters": "S · N · I · A"
+  },
+  {
+    "id": "maomao-012",
+    "clue": "Laca y EN revueltas forman una especia aromática (6)",
+    "answer": "CANELA",
+    "definition": "especia aromática",
+    "mechanism": "Anagrama de LACA + EN.",
+    "letters": "N · L · E · C · A · A"
+  },
+  {
+    "id": "maomao-013",
+    "clue": "VA, ANDA y L, en desorden, dan una planta de flores aromáticas (7)",
+    "answer": "LAVANDA",
+    "definition": "planta de flores aromáticas",
+    "mechanism": "Anagrama de VA + ANDA + L.",
+    "letters": "V · N · L · D · A · A · A"
+  },
+  {
+    "id": "maomao-014",
+    "clue": "YO y una nota musical dan un elemento químico (4)",
+    "answer": "YODO",
+    "definition": "elemento químico",
+    "mechanism": "Charada de YO + DO.",
+    "letters": "Y · O · O · D"
+  },
+  {
+    "id": "maomao-015",
+    "clue": "Dios con O revuelto, elemento presente en la sal común (5)",
+    "answer": "SODIO",
+    "definition": "elemento presente en la sal común",
+    "mechanism": "Anagrama de DIOS + O.",
+    "letters": "S · O · O · I · D"
+  },
+  {
+    "id": "maomao-016",
+    "clue": "Vida en latín y una excavación forman un nutriente (8)",
+    "answer": "VITAMINA",
+    "definition": "nutriente",
+    "mechanism": "Charada de VITA (vida en latín) + MINA.",
+    "letters": "V · T · N · M · I · I · A · A"
+  },
+  {
+    "id": "maomao-017",
+    "clue": "Uso con RE revuelto, líquido de laboratorio (5)",
+    "answer": "SUERO",
+    "definition": "líquido de laboratorio",
+    "mechanism": "Anagrama de USO + RE.",
+    "letters": "U · S · R · O · E"
+  },
+  {
+    "id": "maomao-018",
+    "clue": "VEN y DA juntos sirven para envolver una herida (5)",
+    "answer": "VENDA",
+    "definition": "tira que envuelve una herida",
+    "mechanism": "Charada de VEN + DA.",
+    "letters": "V · N · E · D · A"
+  },
+  {
+    "id": "maomao-019",
+    "clue": "Preparado líquido escondido en deJAR A BEber (6)",
+    "answer": "JARABE",
+    "definition": "preparado líquido",
+    "mechanism": "Palabra oculta en deJAR A BEber.",
+    "letters": "R · J · E · B · A · A"
+  },
+  {
+    "id": "maomao-020",
+    "clue": "Tapas revueltas dan una mezcla de consistencia espesa (5)",
+    "answer": "PASTA",
+    "definition": "mezcla espesa",
+    "mechanism": "Anagrama de TAPAS.",
+    "letters": "T · S · P · A · A"
+  },
+  {
+    "id": "maomao-021",
+    "clue": "Faros con C revueltos, recipiente de boticaria (6)",
+    "answer": "FRASCO",
+    "definition": "recipiente de boticaria",
+    "mechanism": "Anagrama de FAROS + C.",
+    "letters": "S · R · O · F · C · A"
+  },
+  {
+    "id": "maomao-022",
+    "clue": "Remoto con R revuelto, utensilio para triturar (7)",
+    "answer": "MORTERO",
+    "definition": "utensilio para triturar",
+    "mechanism": "Anagrama de REMOTO + R.",
+    "letters": "T · R · R · O · O · M · E"
+  },
+  {
+    "id": "maomao-023",
+    "clue": "Las primeras dos letras de barro y una lanza forman un instrumento para pesar (7)",
+    "answer": "BALANZA",
+    "definition": "instrumento para pesar",
+    "mechanism": "Charada de BA (inicio de BARRO) + LANZA.",
+    "letters": "Z · N · L · B · A · A · A"
+  },
+  {
+    "id": "maomao-024",
+    "clue": "Agua con J revuelta, instrumento puntiagudo (5)",
+    "answer": "AGUJA",
+    "definition": "instrumento puntiagudo",
+    "mechanism": "Anagrama de AGUA + J.",
+    "letters": "U · J · G · A · A"
+  },
+  {
+    "id": "maomao-025",
+    "clue": "Gol y dona revueltos, fibra vegetal (7)",
+    "answer": "ALGODON",
+    "definition": "fibra vegetal",
+    "mechanism": "Anagrama de GOL + DONA.",
+    "letters": "O · O · N · L · G · D · A"
+  },
+  {
+    "id": "maomao-026",
+    "clue": "VAS y LÍNEA mezclados, sustancia semisólida de uso cosmético (8)",
+    "answer": "VASELINA",
+    "definition": "sustancia semisólida de uso cosmético",
+    "mechanism": "Anagrama de VAS + LINEA.",
+    "letters": "V · S · N · L · I · E · A · A"
+  },
+  {
+    "id": "maomao-027",
+    "clue": "Bajo con norte revuelto da un producto de limpieza (5)",
+    "answer": "JABON",
+    "definition": "producto de limpieza",
+    "mechanism": "Anagrama de BAJO + N.",
+    "letters": "O · N · J · B · A"
+  },
+  {
+    "id": "maomao-028",
+    "clue": "Dulce producto de las abejas oculto en coMI EL pan (4)",
+    "answer": "MIEL",
+    "definition": "producto de las abejas",
+    "mechanism": "Palabra oculta en coMI EL pan.",
+    "letters": "M · L · I · E"
+  },
+  {
+    "id": "maomao-029",
+    "clue": "Acre revuelto, sustancia con la que se hacen velas (4)",
+    "answer": "CERA",
+    "definition": "sustancia con la que se hacen velas",
+    "mechanism": "Anagrama de ACRE.",
+    "letters": "R · E · C · A"
+  },
+  {
+    "id": "maomao-030",
+    "clue": "Cita y dos letras E revueltas dan un líquido graso (6)",
+    "answer": "ACEITE",
+    "definition": "líquido graso",
+    "mechanism": "Anagrama de CITA + E + E.",
+    "letters": "T · I · E · E · C · A"
+  },
+  {
+    "id": "maomao-031",
+    "clue": "Sirena revuelta, sustancia que producen ciertas plantas (6)",
+    "answer": "RESINA",
+    "definition": "sustancia que producen ciertas plantas",
+    "mechanism": "Anagrama de SIRENA.",
+    "letters": "S · R · N · I · E · A"
+  },
+  {
+    "id": "maomao-032",
+    "clue": "Viola revuelta, fruto del olivo (5)",
+    "answer": "OLIVA",
+    "definition": "fruto del olivo",
+    "mechanism": "Anagrama de VIOLA.",
+    "letters": "V · O · L · I · A"
+  },
+  {
+    "id": "maomao-033",
+    "clue": "Grito revuelto, cereal utilizado para hacer harina (5)",
+    "answer": "TRIGO",
+    "definition": "cereal",
+    "mechanism": "Anagrama de GRITO.",
+    "letters": "T · R · O · I · G"
+  },
+  {
+    "id": "maomao-034",
+    "clue": "Nave y A revueltas, cereal de desayuno (5)",
+    "answer": "AVENA",
+    "definition": "cereal",
+    "mechanism": "Anagrama de NAVE + A.",
+    "letters": "V · N · E · A · A"
+  },
+  {
+    "id": "maomao-035",
+    "clue": "Zorra revuelta, cereal de grano pequeño (5)",
+    "answer": "ARROZ",
+    "definition": "cereal de grano pequeño",
+    "mechanism": "Anagrama de ZORRA.",
+    "letters": "Z · R · R · O · A"
+  },
+  {
+    "id": "maomao-036",
+    "clue": "UNE y Z revueltos, fruto seco (4)",
+    "answer": "NUEZ",
+    "definition": "fruto seco",
+    "mechanism": "Anagrama de UNE + Z.",
+    "letters": "Z · U · N · E"
+  },
+  {
+    "id": "maomao-037",
+    "clue": "Cerdo revuelto, árbol de madera aromática (5)",
+    "answer": "CEDRO",
+    "definition": "árbol de madera aromática",
+    "mechanism": "Anagrama de CERDO.",
+    "letters": "R · O · E · D · C"
+  },
+  {
+    "id": "maomao-038",
+    "clue": "Libro sin la I, con E y revuelto, árbol de bellotas (5)",
+    "answer": "ROBLE",
+    "definition": "árbol de bellotas",
+    "mechanism": "Anagrama de LBRO + E.",
+    "letters": "R · O · L · E · B"
+  },
+  {
+    "id": "maomao-039",
+    "clue": "Las iniciales de Agua, Rosa, Nube, Isla, Cal y Arena forman el nombre de una planta (6)",
+    "answer": "ARNICA",
+    "definition": "nombre de una planta",
+    "mechanism": "Acróstico de Agua, Rosa, Nube, Isla, Cal y Arena.",
+    "letters": "N · A · C · R · I · A"
+  },
+  {
+    "id": "maomao-040",
+    "clue": "Flor ornamental escondida en «local agradable» (4)",
+    "answer": "CALA",
+    "definition": "flor ornamental de espata vistosa",
+    "mechanism": "Palabra escondida entre las letras consecutivas de «local agradable».",
+    "letters": "C · L · A · A"
+  },
+  {
+    "id": "maomao-041",
+    "clue": "Hierba aromática que se esconde en «sal viajera» (6)",
+    "answer": "SALVIA",
+    "definition": "hierba aromática",
+    "mechanism": "Palabra escondida entre las letras consecutivas de «sal viajera».",
+    "letters": "L · V · A · I · S · A"
+  },
+  {
+    "id": "maomao-042",
+    "clue": "Cambia una A de CAUSA por E y revuelve las letras para hallar un árbol (5)",
+    "answer": "SAUCE",
+    "definition": "árbol de ramas flexibles",
+    "mechanism": "Sustituye una A de CAUSA por E y ordena las letras de nuevo.",
+    "letters": "U · C · E · A · S"
+  },
+  {
+    "id": "maomao-043",
+    "clue": "Las iniciales de Luna, Aceite, Uvas, Raíz, Especias y Loto forman un árbol de hojas aromáticas (6)",
+    "answer": "LAUREL",
+    "definition": "un árbol de hojas aromáticas",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "L · A · E · R · U · L"
+  },
+  {
+    "id": "maomao-044",
+    "clue": "Las iniciales de Tierra, Olla, Menta, Isla, Loto, Lavanda y Oro forman una hierba aromática (7)",
+    "answer": "TOMILLO",
+    "definition": "una hierba aromática",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "L · I · L · T · M · O · O"
+  },
+  {
+    "id": "maomao-045",
+    "clue": "Las iniciales de Aceite, Zumo, Agua, Fruta, Romero, Anís y Nuez forman una especia de color rojizo (7)",
+    "answer": "AZAFRAN",
+    "definition": "una especia de color rojizo",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "Z · A · N · R · F · A · A"
+  },
+  {
+    "id": "maomao-046",
+    "clue": "Al pimiento cámbiale la última vocal por A y obtendrás una especia (8)",
+    "answer": "PIMIENTA",
+    "definition": "especia en grano",
+    "mechanism": "Sustitución de la O final de PIMIENTO por A.",
+    "letters": "T · N · I · P · I · M · A · E"
+  },
+  {
+    "id": "maomao-047",
+    "clue": "Las iniciales de Jarabe, Enebro, Nuez, Gasa, Infusión, Brote, Raíz y Espiga forman un rizoma aromático (8)",
+    "answer": "JENGIBRE",
+    "definition": "un rizoma aromático",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "I · N · R · J · G · E · E · B"
+  },
+  {
+    "id": "maomao-048",
+    "clue": "Introduce NO dentro de HIJO y saldrá una planta de aroma anisado (6)",
+    "answer": "HINOJO",
+    "definition": "planta de aroma anisado",
+    "mechanism": "Inserta NO entre HI y JO.",
+    "letters": "H · I · N · J · O · O"
+  },
+  {
+    "id": "maomao-049",
+    "clue": "Camino cambia su primera A por O y se convierte en especia (6)",
+    "answer": "COMINO",
+    "definition": "especia de semillas aromáticas",
+    "mechanism": "Sustitución de la A de CAMINO por O.",
+    "letters": "C · O · I · N · O · M"
+  },
+  {
+    "id": "maomao-050",
+    "clue": "Especia aromática y pieza que fija dos tablas (5)",
+    "answer": "CLAVO",
+    "definition": "especia y pieza metálica puntiaguda",
+    "mechanism": "Doble definición: ambas partes describen la misma palabra.",
+    "letters": "A · C · O · L · V"
+  },
+  {
+    "id": "maomao-051",
+    "clue": "Las iniciales de Cal, Agua, Corteza, Tierra, Uva y Sal forman una planta suculenta (6)",
+    "answer": "CACTUS",
+    "definition": "una planta suculenta",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "U · S · A · C · T · C"
+  },
+  {
+    "id": "maomao-052",
+    "clue": "Planta acuática escondida en «voló todo» (4)",
+    "answer": "LOTO",
+    "definition": "planta acuática",
+    "mechanism": "Palabra escondida entre las letras consecutivas de «voló todo».",
+    "letters": "T · O · L · O"
+  },
+  {
+    "id": "maomao-053",
+    "clue": "Lomo revuelto da un árbol (4)",
+    "answer": "OLMO",
+    "definition": "árbol caducifolio",
+    "mechanism": "Anagrama de LOMO.",
+    "letters": "O · M · L · O"
+  },
+  {
+    "id": "maomao-054",
+    "clue": "Cambia la E de PONE por I y revuelve, árbol de acículas (4)",
+    "answer": "PINO",
+    "definition": "árbol de acículas",
+    "mechanism": "Anagrama de PONE tras sustituir E por I.",
+    "letters": "P · I · O · N"
+  },
+  {
+    "id": "maomao-055",
+    "clue": "Conífera escondida en «sabe todo» (5)",
+    "answer": "ABETO",
+    "definition": "conífera",
+    "mechanism": "Palabra escondida entre las letras consecutivas de «sabe todo».",
+    "letters": "E · T · B · O · A"
+  },
+  {
+    "id": "maomao-056",
+    "clue": "HE y una cama antigua forman una planta sin flores (7)",
+    "answer": "HELECHO",
+    "definition": "planta con frondes",
+    "mechanism": "Charada de HE + LECHO (cama).",
+    "letters": "H · H · L · C · E · O · E"
+  },
+  {
+    "id": "maomao-057",
+    "clue": "Da vueltas y el astro del día forman una planta de gran flor amarilla (7)",
+    "answer": "GIRASOL",
+    "definition": "planta de grandes flores amarillas",
+    "mechanism": "Charada de GIRA + SOL.",
+    "letters": "I · A · L · G · S · R · O"
+  },
+  {
+    "id": "maomao-058",
+    "clue": "Planta de flores violetas en «animal valioso» (5)",
+    "answer": "MALVA",
+    "definition": "planta de flores violetas",
+    "mechanism": "Palabra escondida entre las letras consecutivas de «animal valioso».",
+    "letters": "A · A · L · M · V"
+  },
+  {
+    "id": "maomao-059",
+    "clue": "Gota más I y R revueltas producen una planta urticante (6)",
+    "answer": "ORTIGA",
+    "definition": "planta de pelos urticantes",
+    "mechanism": "Anagrama de GOTA + I + R.",
+    "letters": "A · O · R · T · I · G"
+  },
+  {
+    "id": "maomao-060",
+    "clue": "Tarea con M revuelta, arbusto de flores amarillas (6)",
+    "answer": "RETAMA",
+    "definition": "arbusto de flores amarillas",
+    "mechanism": "Anagrama de TAREA + M.",
+    "letters": "R · T · M · A · A · E"
+  },
+  {
+    "id": "maomao-061",
+    "clue": "Bulbo comestible al final de «trabajo» (3)",
+    "answer": "AJO",
+    "definition": "bulbo comestible",
+    "mechanism": "Palabra escondida entre las letras consecutivas de «trabajo».",
+    "letters": "A · J · O"
+  },
+  {
+    "id": "maomao-062",
+    "clue": "Lucir con E y A, en desorden, da un fruto de hueso (7)",
+    "answer": "CIRUELA",
+    "definition": "fruto de hueso",
+    "mechanism": "Anagrama de LUCIR + E + A.",
+    "letters": "A · I · C · L · E · R · U"
+  },
+  {
+    "id": "maomao-063",
+    "clue": "Fruta del peral que está en «esperado» (4)",
+    "answer": "PERA",
+    "definition": "fruto del peral",
+    "mechanism": "Palabra escondida entre las letras consecutivas de «esperado».",
+    "letters": "R · P · E · A"
+  },
+  {
+    "id": "maomao-064",
+    "clue": "Las iniciales de Urna, Viento y Agua forman un fruto de la vid (3)",
+    "answer": "UVA",
+    "definition": "un fruto de la vid",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "V · A · U"
+  },
+  {
+    "id": "maomao-065",
+    "clue": "Polo y ME revueltos, un cítrico (6)",
+    "answer": "POMELO",
+    "definition": "fruto cítrico",
+    "mechanism": "Anagrama de POLO + ME.",
+    "letters": "E · L · M · O · O · P"
+  },
+  {
+    "id": "maomao-066",
+    "clue": "Fruta llena de granos y un objeto explosivo del mismo nombre (7)",
+    "answer": "GRANADA",
+    "definition": "fruta de granos rojos",
+    "mechanism": "Doble definición: ambas partes describen la misma palabra.",
+    "letters": "A · D · R · N · A · G · A"
+  },
+  {
+    "id": "maomao-067",
+    "clue": "Fruta tropical y parte por la que se sujeta una herramienta (5)",
+    "answer": "MANGO",
+    "definition": "fruta tropical y asa de una herramienta",
+    "mechanism": "Doble definición: ambas partes describen la misma palabra.",
+    "letters": "G · A · O · N · M"
+  },
+  {
+    "id": "maomao-068",
+    "clue": "Tilda revuelta, fruto de la palmera (5)",
+    "answer": "DATIL",
+    "definition": "fruto de la palmera",
+    "mechanism": "Anagrama de TILDA.",
+    "letters": "I · L · D · A · T"
+  },
+  {
+    "id": "maomao-069",
+    "clue": "Hogar pierde AR, gana I y se revuelve para dar un fruto (4)",
+    "answer": "HIGO",
+    "definition": "fruto de la higuera",
+    "mechanism": "Quita AR de HOGAR, añade I y reordena.",
+    "letters": "O · G · I · H"
+  },
+  {
+    "id": "maomao-070",
+    "clue": "Las iniciales de Luna, Espiga, Nuez, Té, Enebro, Jarabe y Agua forman una legumbre (7)",
+    "answer": "LENTEJA",
+    "definition": "una legumbre",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "N · L · A · E · J · E · T"
+  },
+  {
+    "id": "maomao-071",
+    "clue": "Las iniciales de Menta, Agua, Isla y Zumo forman un cereal (4)",
+    "answer": "MAIZ",
+    "definition": "un cereal",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "I · A · Z · M"
+  },
+  {
+    "id": "maomao-072",
+    "clue": "Haría con N revuelto, polvo obtenido de moler cereal (6)",
+    "answer": "HARINA",
+    "definition": "polvo de cereal molido",
+    "mechanism": "Anagrama de HARIA + N.",
+    "letters": "A · R · I · H · A · N"
+  },
+  {
+    "id": "maomao-073",
+    "clue": "Las iniciales de Aceite, Luna, Miel, Espiga, Nuez, Dátil, Raíz y Agua forman un fruto seco (8)",
+    "answer": "ALMENDRA",
+    "definition": "un fruto seco",
+    "mechanism": "Acróstico: toma la primera letra de cada palabra.",
+    "letters": "A · M · A · E · R · N · L · D"
+  },
+  {
+    "id": "maomao-074",
+    "clue": "Pipa y TE revueltas, instrumento para medir o transferir pequeñas cantidades de líquido (6)",
+    "answer": "PIPETA",
+    "definition": "instrumento de laboratorio",
+    "mechanism": "Anagrama de PIPA + TE.",
+    "letters": "A · P · T · P · E · I"
+  },
+  {
+    "id": "maomao-075",
+    "clue": "A favor y la segunda letra griega forman un cilindro graduado (7)",
+    "answer": "PROBETA",
+    "definition": "cilindro graduado de laboratorio",
+    "mechanism": "Charada de PRO + BETA.",
+    "letters": "O · P · T · E · A · B · R"
+  },
+  {
+    "id": "maomao-076",
+    "clue": "Saga revuelta da un tejido ligero (4)",
+    "answer": "GASA",
+    "definition": "tejido ligero",
+    "mechanism": "Anagrama de SAGA.",
+    "letters": "A · S · A · G"
+  },
+  {
+    "id": "maomao-077",
+    "clue": "Pan con Z e I revueltos, utensilio para agarrar cosas pequeñas (5)",
+    "answer": "PINZA",
+    "definition": "utensilio para agarrar objetos pequeños",
+    "mechanism": "Anagrama de PAN + Z + I.",
+    "letters": "P · N · I · A · Z"
+  },
+  {
+    "id": "maomao-078",
+    "clue": "Recipiente para beber y parte superior de un árbol (4)",
+    "answer": "COPA",
+    "definition": "recipiente y parte alta de un árbol",
+    "mechanism": "Doble definición: ambas partes describen la misma palabra.",
+    "letters": "P · O · A · C"
+  },
+  {
+    "id": "maomao-079",
+    "clue": "Abertura oscura del ojo y alumna de una tutora (6)",
+    "answer": "PUPILA",
+    "definition": "abertura del iris o alumna",
+    "mechanism": "Doble definición: ambas partes describen la misma palabra.",
+    "letters": "P · P · A · U · L · I"
+  },
+  {
+    "id": "maomao-080",
+    "clue": "Virgen y A revueltas producen un líquido ácido de cocina (7)",
+    "answer": "VINAGRE",
+    "definition": "líquido ácido de cocina",
+    "mechanism": "Anagrama de VIRGEN + A.",
+    "letters": "R · G · V · N · I · E · A"
+  }
+]

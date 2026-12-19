@@ -1,12 +1,17 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import confetti from 'canvas-confetti'
-import { ArrowRight, Check, ChevronRight, Eye, EyeOff, Gift, Heart, LockKeyhole, Play, RotateCcw, Rocket, Star, Trophy, Volume2, VolumeX } from 'lucide-react'
-import { animeQuestions, marvelMovies, memoryCards, openingQuestions, story } from './content'
+import { ArrowLeft, ArrowRight, Check, ChevronRight, Eye, EyeOff, Gift, Heart, LockKeyhole, RotateCcw, Rocket, Star, Trophy, Volume2, VolumeX } from 'lucide-react'
+import { memoryCards, story } from './content'
+import { animeQuestionCount, animeSeriesCount, questionLibrary, quizLimits, selectQuestions } from './questions'
 import { EscapeGame, JutsuGame, KeroroGame, MaomaoGame, NinjaGame, UltraHeroGame, extraInstructions, extraSuccess } from './extraGames'
 import './styles.css'
 
-const steps = ['Luna', 'Marvel', 'Anime', 'Opening', 'Memoria', 'Ninja', 'Jutsus', 'Maomao', 'Keroro', 'Ultrahéroe', 'Murdles']
+const openingAudio = import.meta.glob('./openings/*.mp3', { eager: true, query: '?url', import: 'default' })
+const playableOpeningIds = new Set(questionLibrary.openings
+  .filter((question) => openingAudio[`./openings/${question.youtubeId}.mp3`])
+  .map((question) => question.youtubeId))
+const openingRoundCount = Math.min(playableOpeningIds.size, quizLimits.openings)
 
 const ACCESS_SALT = 'adviento-gate-v1:'
 const ACCESS_DIGEST = '360fe53b1854e0fe7d36e55777cb15766e9ff277bda043a5a3923fdeca3de23d'
@@ -126,44 +131,54 @@ function ShinChan({ message, mood = 'happy', compact = false }) {
   )
 }
 
-function Progress({ current }) {
+function WorldMenu({ completed, onSelect, onPrize }) {
   return (
-    <nav className="progress" aria-label="Progreso de la misión">
-      {steps.map((label, index) => (
-        <div className={`progress-item ${index < current ? 'done' : ''} ${index === current ? 'active' : ''}`} key={label}>
-          <span>{index < current ? <Check size={14} /> : index + 1}</span><small>{label}</small>
+    <section className="world-menu" aria-labelledby="world-menu-title">
+      <header className="world-menu-header">
+        <div>
+          <p className="eyebrow">{story.eyebrow}</p>
+          <h1 id="world-menu-title" tabIndex={-1}>Rumbo a <em>la luna</em></h1>
+          <p>Una aventura para {story.recipient}</p>
         </div>
-      ))}
-    </nav>
-  )
-}
+        <div className="menu-moon" aria-hidden="true">★</div>
+      </header>
+      <div className="world-menu-body">
+        <div className="world-menu-heading">
+          <h2>Elige un mundo</h2>
+          <p>{completed.size} de {worldIds.length} mundos completados</p>
+        </div>
+        <ul className="world-list">
+          {worldIds.map((id) => {
+            const { icon, iconImage, title, subtitle } = instructionData[id]
+            const isCompleted = completed.has(id)
 
-function Intro({ onStart }) {
-  return (
-    <section className="intro">
-      <div className="intro-copy">
-        <p className="eyebrow">{story.eyebrow}</p>
-        <h1>Rumbo a<br /><em>la luna</em></h1>
-        <p className="for">Una aventura para {story.recipient}</p>
-        <p className="intro-text">{story.intro}</p>
-        <button className="primary" onClick={onStart}>Aceptar la misión <ArrowRight size={18} /></button>
+            return (
+              <li key={id}>
+                <button className="world-option" onClick={() => onSelect(id)}>
+                  <span className="world-option-icon" aria-hidden="true">
+                    {iconImage ? <img src={`${import.meta.env.BASE_URL}${iconImage}`} alt="" /> : icon}
+                  </span>
+                  <span className="world-option-copy"><strong>{title}</strong><small>{subtitle}</small></span>
+                  {isCompleted ? <Check className="world-option-completed" size={20} role="img" aria-label="Completado" /> : <ChevronRight size={20} aria-hidden="true" />}
+                </button>
+              </li>
+            )
+          })}
+        </ul>
+        {completed.size === worldIds.length && (
+          <button className="primary world-prize" onClick={onPrize}><Gift size={18} /> Ver regalo final</button>
+        )}
       </div>
-      <div className="intro-visual">
-        <div className="big-moon"><span>★</span></div>
-        <ShinChan message="¡Yo soy el narrador! No toques nada raro... salvo el botón grande, claro." />
-      </div>
-      <div className="mission-strip"><span>11 mundos</span><span>Una aventura completa</span><span>1 regalo secreto</span></div>
     </section>
   )
 }
 
-function GameLayout({ current, title, kicker, narrator, mood, children }) {
+function GameLayout({ title, kicker, narrator, mood, children }) {
   return (
     <section className="game-page">
-      <Progress current={current} />
       <div className="game-layout">
         <div className="game-main">
-          <p className="eyebrow">{kicker}</p><h2>{title}</h2>
+          <p className="eyebrow">{kicker}</p><h2 tabIndex={-1}>{title}</h2>
           {children}
         </div>
         <ShinChan message={narrator} mood={mood} compact />
@@ -174,35 +189,35 @@ function GameLayout({ current, title, kicker, narrator, mood, children }) {
 
 const instructionData = {
   bunny: {
-    current: 0, number: '01', icon: '🐇', title: 'El conejo saltarín', subtitle: 'Plataformas verticales',
+    number: '01', icon: '🐇', title: 'El conejo saltarín', subtitle: 'Plataformas verticales',
     objective: 'Guía al conejo durante veinticinco saltos desde la casa de Sin Chan hasta la luna, atravesando el barrio, el cielo y el espacio. Él salta automáticamente: tú decides dónde cae.',
     controls: ['Ordenador: mantén pulsadas ← y →', 'Móvil: usa los botones inferiores', 'Aterriza dentro de la siguiente plataforma'],
     tip: 'Empieza a moverte mientras el conejo sube y corrige la trayectoria antes de que baje.',
     narration: 'Este conejo salta solo. Como yo cuando mamá menciona los deberes.',
   },
   marvel: {
-    current: 1, number: '02', icon: '🎬', title: 'Marvel en imágenes', subtitle: 'Doce películas ocultas',
+    number: '02', icon: '🎬', title: 'Marvel en imágenes', subtitle: `${quizLimits.marvel} películas al azar`,
     objective: 'Descifra cada película de Marvel observando tres imágenes y una pista. Puedes equivocarte y volver a intentarlo.',
     controls: ['Observa los tres símbolos', 'Lee la pista bajo el fotograma', 'Elige una de las tres películas'],
     tip: 'Los símbolos representan al héroe, su poder o un momento muy reconocible de la película.',
     narration: 'Yo pedí salir en una película de Marvel, pero dicen que ya tienen demasiado caos.',
   },
   anime: {
-    current: 2, number: '03', icon: '🍥', title: 'El gran quiz del anime', subtitle: 'Once series, veintidós preguntas',
-    objective: 'Supera dos preguntas de cada una de tus series favoritas. No hay vidas ni penalizaciones: solo conocimiento otaku.',
+    number: '03', icon: '🍥', title: 'El gran quiz del anime', subtitle: `${animeQuestionCount} preguntas al azar de una biblioteca de ${animeSeriesCount} series`,
+    objective: 'Supera dos preguntas al azar de cada una de tus series favoritas. No hay vidas ni penalizaciones: solo conocimiento otaku.',
     controls: ['Lee el nombre de la serie', 'Escoge una respuesta', 'Si fallas, prueba otra opción'],
-    tip: 'Aparecerán las once series de la lista, así que ninguna se queda fuera.',
+    tip: 'Aparecerán todas las series de la biblioteca, así que ninguna se queda fuera.',
     narration: 'Yo me sé todos los openings. La letra no, pero hago muy bien los sonidos.',
   },
   opening: {
-    current: 3, number: '04', icon: '🎧', title: 'El opening misterioso', subtitle: 'Ocho fragmentos musicales',
-    objective: 'Escucha un fragmento de cada opening y descubre a qué anime pertenece. Puedes repetirlo todas las veces que necesites.',
+    number: '04', icon: '🎧', title: 'El opening misterioso', subtitle: `${openingRoundCount} por partida · ${playableOpeningIds.size} disponibles`,
+    objective: 'Escucha los openings seleccionados al azar y descubre a qué anime pertenecen. Puedes repetir cada fragmento todas las veces que necesites.',
     controls: ['Pulsa el botón de reproducción', 'Escucha hasta el final', 'Elige el anime correcto'],
     tip: 'Cada fragmento tiene un ritmo y un carácter inspirado en la energía de su serie.',
     narration: 'Yo canto los openings en japonés perfecto. Nadie puede demostrar lo contrario.',
   },
   memory: {
-    current: 4, number: '05', icon: '🃏', title: 'Memoria otaku', subtitle: 'Ocho parejas ocultas',
+    number: '05', icon: '🃏', title: 'Memoria otaku', subtitle: 'Ocho parejas ocultas',
     objective: 'Encuentra las ocho parejas escondidas entre frutas fantásticas y rostros de personajes de anime. Solo puedes descubrir dos cartas cada vez.',
     controls: ['Gira una carta y memoriza su imagen', 'Busca otra carta con la misma ilustración', 'Empareja las dieciséis cartas para continuar'],
     tip: 'Las cartas que no coincidan volverán a ocultarse. Fíjate bien en su posición antes de probar otra pareja.',
@@ -215,11 +230,10 @@ function Instructions({ kind, onStart }) {
   const data = instructionData[kind]
   return (
     <section className="instruction-page">
-      <Progress current={data.current} />
       <div className="instruction-card">
         <div className="instruction-copy">
           <p className="eyebrow">Manual de misión · Mundo {data.number}</p>
-          <div className="instruction-title"><span>{data.iconImage ? <img src={`${import.meta.env.BASE_URL}${data.iconImage}`} alt="" /> : data.icon}</span><div><small>{data.subtitle}</small><h2>{data.title}</h2></div></div>
+          <div className="instruction-title"><span aria-hidden="true">{data.iconImage ? <img src={`${import.meta.env.BASE_URL}${data.iconImage}`} alt="" /> : data.icon}</span><div><small>{data.subtitle}</small><h2 tabIndex={-1}>{data.title}</h2></div></div>
           <div className="objective"><strong>Tu objetivo</strong><p>{data.objective}</p></div>
           <div className="how-to"><strong>Cómo se juega</strong>{data.controls.map((control, index) => <p key={control}><b>{index + 1}</b>{control}</p>)}</div>
           <div className="tip"><Star size={18} fill="currentColor" /><span><strong>Consejo:</strong> {data.tip}</span></div>
@@ -332,7 +346,7 @@ function BunnyGame({ onComplete, sound }) {
   const zone = level < 6 ? 'neighborhood' : level < 16 ? 'sky' : 'space'
 
   return (
-    <GameLayout current={0} kicker="Mundo 01 · Plataformas" title="Salto a la luna" narrator={message} mood={level === platforms.length - 1 ? 'wow' : 'happy'}>
+    <GameLayout kicker="Mundo 01 · Plataformas" title="Salto a la luna" narrator={message} mood={level === platforms.length - 1 ? 'wow' : 'happy'}>
       <p className="instructions">El conejo salta automáticamente. Muévelo con <kbd>←</kbd> <kbd>→</kbd> o con los botones para aterrizar en la siguiente plataforma.</p>
       <div className={`bunny-world vertical ${zone}`}>
         <div className="space-dots" />
@@ -358,7 +372,7 @@ function BunnyGame({ onComplete, sound }) {
   )
 }
 
-function ChoiceGame({ type, current, title, kicker, questions, onComplete, sound }) {
+function ChoiceGame({ type, title, kicker, questions, onComplete, sound }) {
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState(null)
   const [wrong, setWrong] = useState(null)
@@ -381,7 +395,7 @@ function ChoiceGame({ type, current, title, kicker, questions, onComplete, sound
   }
 
   return (
-    <GameLayout current={current} kicker={kicker} title={title} narrator={message} mood={wrong ? 'oops' : selected ? 'wow' : 'happy'}>
+    <GameLayout kicker={kicker} title={title} narrator={message} mood={wrong ? 'oops' : selected ? 'wow' : 'happy'}>
       <div className="round-meta"><span>Pregunta {index + 1} de {questions.length}</span><div><i style={{ width: `${((index + (selected ? 1 : 0)) / questions.length) * 100}%` }} /></div></div>
       <article className={`question-card ${type}`}>
         {type === 'marvel' && <><div className="movie-frame">{question.visual.map((emoji, i) => <span key={i}>{emoji}</span>)}</div><p className="clue">“{question.clue}”</p></>}
@@ -401,39 +415,33 @@ function ChoiceGame({ type, current, title, kicker, questions, onComplete, sound
   )
 }
 
-const openingAudio = import.meta.glob('./openings/*.mp3', { eager: true, query: '?url', import: 'default' })
-
 function OpeningPlayer({ question, index }) {
   const [failed, setFailed] = useState(false)
-  const [showVideo, setShowVideo] = useState(false)
   const audioUrl = openingAudio[`./openings/${question.youtubeId}.mp3`]
+  const audioRef = useRef(null)
 
   return (
     <div className="opening-player">
-      {audioUrl && !failed && (
-        <audio controls preload="metadata" src={audioUrl} onError={() => setFailed(true)} aria-label={`Fragmento de opening ${index + 1}`} />
-      )}
-      {failed && <p role="status">El audio no se ha podido cargar. Puedes escuchar el fragmento en YouTube.</p>}
-      <details onToggle={(event) => setShowVideo(event.currentTarget.open)}>
-        <summary>{audioUrl && !failed ? 'Alternativa en YouTube' : 'Escuchar en YouTube'}</summary>
-        <p>El vídeo puede revelar la respuesta.</p>
-        {showVideo && (
-          <>
-            <iframe src={`https://www.youtube-nocookie.com/embed/${question.youtubeId}?start=${question.start}&end=${question.end}&playsinline=1&rel=0`} title={`Vídeo del fragmento ${index + 1}`} allow="encrypted-media; picture-in-picture" />
-            <a href={`https://www.youtube.com/watch?v=${question.youtubeId}&t=${question.start}s`} target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>
-          </>
-        )}
-      </details>
+      {audioUrl && <audio ref={audioRef} controls preload="metadata" src={audioUrl} onError={() => setFailed(true)} aria-label={`Fragmento de opening ${index + 1}`} />}
+      {!audioUrl && <p role="status">Este fragmento de audio aún no está disponible.</p>}
+      {failed && <>
+        <p role="status">El audio no se ha podido cargar.</p>
+        <button className="primary" onClick={() => { setFailed(false); audioRef.current?.load() }}>Reintentar audio</button>
+      </>}
     </div>
   )
 }
 
-function OpeningGame({ onComplete, sound }) {
+function OpeningGame({ questions: openingQuestions, onComplete, sound }) {
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState(null)
   const [wrong, setWrong] = useState(null)
   const [message, setMessage] = useState('Sube el volumen. Yo haré los coros aunque nadie me los haya pedido.')
   const question = openingQuestions[index]
+
+  if (!question) {
+    return <GameLayout kicker="Mundo 04 · Música" title="¿De qué anime es?" narrator="Estamos preparando los fragmentos."><p role="status">Todavía no hay archivos de audio disponibles.</p></GameLayout>
+  }
 
   const choose = (option) => {
     if (selected) return
@@ -451,7 +459,7 @@ function OpeningGame({ onComplete, sound }) {
   }
 
   return (
-    <GameLayout current={3} kicker="Mundo 04 · Música" title="¿De qué anime es?" narrator={message} mood={wrong ? 'oops' : selected ? 'wow' : 'happy'}>
+    <GameLayout kicker="Mundo 04 · Música" title="¿De qué anime es?" narrator={message} mood={wrong ? 'oops' : selected ? 'wow' : 'happy'}>
       <div className="round-meta"><span>Opening {index + 1} de {openingQuestions.length}</span><div><i style={{ width: `${((index + (selected ? 1 : 0)) / openingQuestions.length) * 100}%` }} /></div></div>
       <article className="question-card opening-card">
         {!selected && <OpeningPlayer key={question.youtubeId} question={question} index={index} />}
@@ -521,7 +529,7 @@ function MemoryGame({ onComplete, sound }) {
   }
 
   return (
-    <GameLayout current={4} kicker="Mundo 05 · Memoria" title="Parejas otaku" narrator={message} mood={matched.length === memoryCards.length ? 'wow' : locked ? 'oops' : 'happy'}>
+    <GameLayout kicker="Mundo 05 · Memoria" title="Parejas otaku" narrator={message} mood={matched.length === memoryCards.length ? 'wow' : locked ? 'oops' : 'happy'}>
       <div className="memory-meta">
         <span><strong>{matched.length}</strong> / {memoryCards.length} parejas</span>
         <span><strong>{moves}</strong> movimientos</span>
@@ -546,33 +554,35 @@ function MemoryGame({ onComplete, sound }) {
 }
 
 const successData = {
-  bunny: { current: 1, icon: '🌙', eyebrow: 'Trayecto completado', title: '¡De casa a la luna!', text: 'Veinticinco saltos, nubes, cielo y espacio. El conejo ya puede presumir de ser astronauta.' },
-  marvel: { current: 2, icon: '🦸', eyebrow: 'Universo salvado', title: '¡Experta en Marvel!', text: 'Ni las gemas del infinito han podido ocultarte esas doce películas.' },
-  anime: { current: 3, icon: '🏆', eyebrow: 'Torneo superado', title: '¡Nivel otaku legendario!', text: 'Once series y veintidós respuestas. Sin Chan ya quiere que seas su sensei.' },
-  opening: { current: 4, icon: '🎧', eyebrow: 'Oído absoluto', title: '¡Reconoces hasta el opening!', text: 'Ocho openings originales identificados. Ese oído merece un bis.' },
-  memory: { current: 5, icon: '🃏', eyebrow: 'Tablero completado', title: '¡Memoria otaku perfecta!', text: 'Ocho parejas encontradas entre frutas fantásticas y caras de anime. Sin Chan sospecha que tienes superpoderes.' },
+  bunny: { icon: '🌙', eyebrow: 'Trayecto completado', title: '¡De casa a la luna!', text: 'Veinticinco saltos, nubes, cielo y espacio. El conejo ya puede presumir de ser astronauta.' },
+  marvel: { icon: '🦸', eyebrow: 'Universo salvado', title: '¡Experta en Marvel!', text: 'Ni las gemas del infinito han podido ocultarte esas doce películas.' },
+  anime: { icon: '🏆', eyebrow: 'Torneo superado', title: '¡Nivel otaku legendario!', text: `${animeQuestionCount} preguntas completadas. Sin Chan ya quiere que seas su sensei.` },
+  opening: { icon: '🎧', eyebrow: 'Oído absoluto', title: '¡Reconoces hasta el opening!', text: `${openingRoundCount} openings originales identificados. Ese oído merece un bis.` },
+  memory: { icon: '🃏', eyebrow: 'Tablero completado', title: '¡Memoria otaku perfecta!', text: 'Ocho parejas encontradas entre frutas fantásticas y caras de anime. Sin Chan sospecha que tienes superpoderes.' },
   ...extraSuccess,
 }
 
-function SuccessScreen({ kind, onContinue }) {
+function SuccessScreen({ kind, onReplay, onMenu }) {
   const data = successData[kind]
   useEffect(() => {
     confetti({ particleCount: 85, spread: 75, origin: { y: .25 }, colors: ['#f45252', '#ffd84d', '#42b8b2', '#ffffff'] })
   }, [])
   return (
     <section className="success-page">
-      <Progress current={data.current} />
       <div className="success-card">
         <div className="success-badge"><span>{data.iconImage ? <img src={`${import.meta.env.BASE_URL}${data.iconImage}`} alt="" /> : data.icon}</span><Trophy size={26} /></div>
-        <p className="eyebrow">{data.eyebrow}</p><h2>{data.title}</h2><p>{data.text}</p>
+        <p className="eyebrow">{data.eyebrow}</p><h2 tabIndex={-1}>{data.title}</h2><p>{data.text}</p>
         <ShinChan message="Yo sabía que lo conseguirías. Bueno… tenía un 83% de confianza." mood="wow" />
-        <button className="primary" onClick={onContinue}>Continuar la aventura <ArrowRight size={18} /></button>
+        <div className="success-actions">
+          <button className="primary" onClick={onReplay}><RotateCcw size={18} /> Jugar otra vez</button>
+          <button className="primary secondary" onClick={onMenu}><ArrowLeft size={18} /> Volver al menú</button>
+        </div>
       </div>
     </section>
   )
 }
 
-function Finale({ onRestart }) {
+function Finale({ onMenu }) {
   useEffect(() => {
     const end = Date.now() + 2300
     const colors = ['#ff5d5d', '#ffd84d', '#fff4dd', '#50c7c7']
@@ -586,74 +596,92 @@ function Finale({ onRestart }) {
   return (
     <section className="finale">
       <div className="final-moon"><Rocket size={32} /><span>✓</span></div>
-      <p className="eyebrow">Misión completada</p><h2>{story.finalTitle}</h2>
+      <p className="eyebrow">Misión completada</p><h2 tabIndex={-1}>{story.finalTitle}</h2>
       <p>{story.finalMessage}</p>
       <div className="final-grid">
         <ShinChan message="El regalo es para ti, pero las galletas podemos compartirlas. Soy un narrador muy generoso." mood="wow" />
         <article className="gift-ticket"><span>Premio desbloqueado</span><Gift size={28} /><h3>{story.gift}</h3><p>{story.giftDetail}</p><Heart fill="currentColor" /></article>
       </div>
-      <button className="text-button" onClick={onRestart}><RotateCcw size={16} /> Jugar otra vez</button>
+      <button className="text-button" onClick={onMenu}><ArrowLeft size={16} /> Volver al menú</button>
     </section>
   )
 }
 
+const worldGames = {
+  bunny: BunnyGame,
+  marvel: (props) => <ChoiceGame type="marvel" kicker="Mundo 02 · Cine" title="Marvel en imágenes" {...props} />,
+  anime: (props) => <ChoiceGame type="anime" kicker="Mundo 03 · Gran torneo" title="El quiz del anime" {...props} />,
+  opening: OpeningGame,
+  memory: MemoryGame,
+  ninja: NinjaGame,
+  jutsu: JutsuGame,
+  maomao: MaomaoGame,
+  keroro: KeroroGame,
+  ultra: UltraHeroGame,
+  escape: EscapeGame,
+}
+const worldIds = Object.keys(worldGames)
+const worldQuizKinds = {
+  marvel: 'marvel',
+  anime: 'anime',
+  opening: 'openings',
+  maomao: 'maomao',
+  escape: 'murdles',
+}
+const previewStages = ['menu', ...worldIds.flatMap((id) => [`${id}-info`, id, `${id}-success`]), 'finale']
+
 function App() {
-  const stageMap = [
-    'intro', 'bunny-info', 'bunny', 'bunny-success',
-    'marvel-info', 'marvel', 'marvel-success',
-    'anime-info', 'anime', 'anime-success',
-    'opening-info', 'opening', 'opening-success',
-    'memory-info', 'memory', 'memory-success',
-    'ninja-info', 'ninja', 'ninja-success',
-    'jutsu-info', 'jutsu', 'jutsu-success',
-    'maomao-info', 'maomao', 'maomao-success',
-    'keroro-info', 'keroro', 'keroro-success',
-    'ultra-info', 'ultra', 'ultra-success',
-    'escape-info', 'escape', 'escape-success', 'finale',
-  ]
-  const testStage = Math.min(stageMap.length - 1, Math.max(0, Number(new URLSearchParams(window.location.search).get('stage')) || 0))
-  const [screen, setScreen] = useState(stageMap[testStage])
+  const [session, setSession] = useState(() => {
+    const stage = import.meta.env.DEV ? Number(new URLSearchParams(window.location.search).get('stage')) : 0
+    const screen = previewStages[stage] ?? 'menu'
+    const quiz = worldQuizKinds[screen]
+    return {
+      screen,
+      completed: new Set(),
+      rounds: quiz ? { [quiz]: selectQuestions(quiz, [], playableOpeningIds) } : {},
+    }
+  })
   const [soundOn, setSoundOn] = useState(true)
   const sound = useSound(soundOn)
+  const shellRef = useRef(null)
+  const { screen, completed, rounds } = session
+  const [kind, phase] = screen.split('-')
+  const Game = worldGames[kind]
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+    shellRef.current?.querySelector('h1, h2')?.focus({ preventScroll: true })
+  }, [screen])
+
+  const goTo = (screen) => setSession((active) => ({ ...active, screen }))
+  const openMenu = () => goTo('menu')
+  const startWorld = () => {
+    const quiz = worldQuizKinds[kind]
+    const questions = quiz ? selectQuestions(quiz, rounds[quiz], playableOpeningIds) : undefined
+    setSession((active) => ({
+      ...active,
+      screen: kind,
+      rounds: quiz ? { ...active.rounds, [quiz]: questions } : active.rounds,
+    }))
+  }
+  const completeWorld = useCallback(() => {
+    // A delayed finish from a previous attempt must not interrupt the current screen.
+    setSession((active) => active === session
+      ? { ...active, screen: `${kind}-success`, completed: new Set([...active.completed, kind]) }
+      : active)
+  }, [kind, session])
+
   return (
     <main>
-      <div className="noise" /><button className="sound-toggle" onClick={() => setSoundOn((value) => !value)} aria-label={soundOn ? 'Silenciar sonidos' : 'Activar sonidos'}>{soundOn ? <Volume2 size={18} /> : <VolumeX size={18} />}</button>
-      <div className="shell" key={screen}>
-        {screen === 'intro' && <Intro onStart={() => { sound(650); setScreen('bunny-info') }} />}
-        {screen === 'bunny-info' && <Instructions kind="bunny" onStart={() => setScreen('bunny')} />}
-        {screen === 'bunny' && <BunnyGame onComplete={() => setScreen('bunny-success')} sound={sound} />}
-        {screen === 'bunny-success' && <SuccessScreen kind="bunny" onContinue={() => setScreen('marvel-info')} />}
-        {screen === 'marvel-info' && <Instructions kind="marvel" onStart={() => setScreen('marvel')} />}
-        {screen === 'marvel' && <ChoiceGame type="marvel" current={1} kicker="Mundo 02 · Cine" title="Marvel en imágenes" questions={marvelMovies} onComplete={() => setScreen('marvel-success')} sound={sound} />}
-        {screen === 'marvel-success' && <SuccessScreen kind="marvel" onContinue={() => setScreen('anime-info')} />}
-        {screen === 'anime-info' && <Instructions kind="anime" onStart={() => setScreen('anime')} />}
-        {screen === 'anime' && <ChoiceGame type="anime" current={2} kicker="Mundo 03 · Gran torneo" title="El quiz del anime" questions={animeQuestions} onComplete={() => setScreen('anime-success')} sound={sound} />}
-        {screen === 'anime-success' && <SuccessScreen kind="anime" onContinue={() => setScreen('opening-info')} />}
-        {screen === 'opening-info' && <Instructions kind="opening" onStart={() => setScreen('opening')} />}
-        {screen === 'opening' && <OpeningGame onComplete={() => setScreen('opening-success')} sound={sound} />}
-        {screen === 'opening-success' && <SuccessScreen kind="opening" onContinue={() => setScreen('memory-info')} />}
-        {screen === 'memory-info' && <Instructions kind="memory" onStart={() => setScreen('memory')} />}
-        {screen === 'memory' && <MemoryGame onComplete={() => setScreen('memory-success')} sound={sound} />}
-        {screen === 'memory-success' && <SuccessScreen kind="memory" onContinue={() => setScreen('ninja-info')} />}
-        {screen === 'ninja-info' && <Instructions kind="ninja" onStart={() => setScreen('ninja')} />}
-        {screen === 'ninja' && <NinjaGame Layout={GameLayout} onComplete={() => setScreen('ninja-success')} sound={sound} />}
-        {screen === 'ninja-success' && <SuccessScreen kind="ninja" onContinue={() => setScreen('jutsu-info')} />}
-        {screen === 'jutsu-info' && <Instructions kind="jutsu" onStart={() => setScreen('jutsu')} />}
-        {screen === 'jutsu' && <JutsuGame Layout={GameLayout} onComplete={() => setScreen('jutsu-success')} sound={sound} />}
-        {screen === 'jutsu-success' && <SuccessScreen kind="jutsu" onContinue={() => setScreen('maomao-info')} />}
-        {screen === 'maomao-info' && <Instructions kind="maomao" onStart={() => setScreen('maomao')} />}
-        {screen === 'maomao' && <MaomaoGame Layout={GameLayout} onComplete={() => setScreen('maomao-success')} sound={sound} />}
-        {screen === 'maomao-success' && <SuccessScreen kind="maomao" onContinue={() => setScreen('keroro-info')} />}
-        {screen === 'keroro-info' && <Instructions kind="keroro" onStart={() => setScreen('keroro')} />}
-        {screen === 'keroro' && <KeroroGame Layout={GameLayout} onComplete={() => setScreen('keroro-success')} sound={sound} />}
-        {screen === 'keroro-success' && <SuccessScreen kind="keroro" onContinue={() => setScreen('ultra-info')} />}
-        {screen === 'ultra-info' && <Instructions kind="ultra" onStart={() => setScreen('ultra')} />}
-        {screen === 'ultra' && <UltraHeroGame Layout={GameLayout} onComplete={() => setScreen('ultra-success')} sound={sound} />}
-        {screen === 'ultra-success' && <SuccessScreen kind="ultra" onContinue={() => setScreen('escape-info')} />}
-        {screen === 'escape-info' && <Instructions kind="escape" onStart={() => setScreen('escape')} />}
-        {screen === 'escape' && <EscapeGame Layout={GameLayout} onComplete={() => setScreen('escape-success')} sound={sound} />}
-        {screen === 'escape-success' && <SuccessScreen kind="escape" onContinue={() => setScreen('finale')} />}
-        {screen === 'finale' && <Finale onRestart={() => setScreen('intro')} />}
+      <div className="noise" />
+      <button className="sound-toggle" onClick={() => setSoundOn((value) => !value)} aria-label={soundOn ? 'Silenciar sonidos' : 'Activar sonidos'}>{soundOn ? <Volume2 size={18} /> : <VolumeX size={18} />}</button>
+      <div className="shell" key={screen} ref={shellRef}>
+        {screen === 'menu' && <WorldMenu completed={completed} onSelect={(id) => { sound(650); goTo(`${id}-info`) }} onPrize={() => goTo('finale')} />}
+        {Game && phase !== 'success' && <button className="text-button menu-back" onClick={openMenu}><ArrowLeft size={16} /> Volver al menú</button>}
+        {Game && phase === 'info' && <Instructions kind={kind} onStart={startWorld} />}
+        {Game && !phase && <Game Layout={GameLayout} questions={rounds[worldQuizKinds[kind]]} onComplete={completeWorld} sound={sound} />}
+        {Game && phase === 'success' && <SuccessScreen kind={kind} onReplay={startWorld} onMenu={openMenu} />}
+        {screen === 'finale' && <Finale onMenu={openMenu} />}
       </div>
     </main>
   )
